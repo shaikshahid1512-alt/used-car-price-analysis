@@ -1,0 +1,1545 @@
+car_name,make_year,price,mileage_in_km,fuel_type,transmission,car_number,no_of_owners,location,emi_per_month
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2015,376000.0,86002,petrol,manual,TS11,2,"DSL Virtue Mall, Uppal",6844.0
+Honda Jazz ZX CVT,2022,899000.0,13805,petrol,automatic,TS07,2,"D-Mart, Madhapur",14352.0
+Tata Nexon XZ Plus Diesel,2020,797000.0,81513,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",13572.0
+Hyundai Grand i10 Nios Asta AMT 1.2 Kappa VTVT,2020,649000.0,54909,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",11052.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,582000.0,61932,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",9911.0
+Mahindra Thar LX 4 STR Hard Top Petrol MT 4WD,2022,1334113.0,21139,petrol,manual,TS10,1,"D-Mart, Madhapur",22719.0
+Hyundai Venue SX 1.0  Turbo,2020,846000.0,25926,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",14406.0
+Maruti Suzuki Baleno Zeta 1.2,2018,630000.0,35194,petrol,manual,AP16,1,"Phoenix Trivium, Hafeezpet",10728.0
+Maruti Suzuki Baleno Zeta,2019,614000.0,11345,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",10456.0
+Hyundai Elite i20 Asta (O) CVT,2019,653000.0,72327,petrol,automatic,TS03,2,"Phoenix Trivium, Hafeezpet",11120.0
+Maruti Suzuki Ritz VXI AT,2015,365000.0,38376,petrol,automatic,TS09,2,"DSL Virtue Mall, Uppal",6228.0
+Honda Civic 1.8V AT,2010,365000.0,64360,petrol,automatic,AP09,2,"D-Mart, Madhapur",
+Hyundai Creta 1.6 E+ Petrol,2016,574000.0,132373,petrol,manual,TS12,1,"DSL Virtue Mall, Uppal",9774.0
+Nissan Micra XV CVT,2014,326000.0,65587,petrol,automatic,TS10,2,"DSL Virtue Mall, Uppal",6559.0
+Maruti Suzuki Alto LXI CNG,2012,195000.0,21652,petrol+cng,manual,AP29,2,"DSL Virtue Mall, Uppal",7416.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2020,495000.0,68794,petrol,manual,TN06,1,"The Ark, OMR, Sholinganallur",8429.0
+Renault Kwid 1.0L RXT(O) AMT,2019,379000.0,26819,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",6454.0
+Maruti Suzuki Swift VDi,2017,494000.0,95528,diesel,manual,TN02,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8412.0
+Renault Kwid 1.0 RXT AMT Opt,2017,337000.0,62903,petrol,automatic,TS29,1,"D-Mart, Madhapur",5738.0
+Mercedes-Benz CLA 200 CDI Sport,2016,1716858.0,38656,diesel,automatic,TN07,2,"The Ark, OMR, Sholinganallur",29237.0
+Mercedes-Benz B-Class B 200 Sport Diesel,2015,1464358.0,62553,diesel,automatic,TN01,2,"The Ark, OMR, Sholinganallur",26654.0
+BMW 5 Series 520d Luxury Line,2018,2878358.0,66109,diesel,automatic,TN33,2,"The Ark, OMR, Sholinganallur",49016.0
+Hyundai Elite i20 Asta (O) CVT,2019,653000.0,72327,petrol,automatic,TS03,2,"Phoenix Trivium, Hafeezpet",11120.0
+Maruti Suzuki Alto K10 VXI AMT,2015,317000.0,39018,petrol,automatic,TS07,1,"D-Mart, Madhapur",5770.0
+Maruti Suzuki Celerio ZXI Plus AMT,2024,695000.0,2377,petrol,automatic,TN23,1,"The Ark, OMR, Sholinganallur",11835.0
+Honda WR-V VX i-VTEC,2018,679000.0,47845,petrol,manual,TN13,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",11562.0
+Hyundai i20 Active 1.2 SX,2018,666000.0,48096,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",11341.0
+Mahindra TUV300 T8 mHAWK100,2016,629000.0,64505,diesel,manual,TN02,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",10711.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,569000.0,25115,petrol,manual,TS08,2,"D-Mart, Madhapur",9689.0
+Hyundai Elite i20 Asta 1.2,2016,538000.0,73432,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",9161.0
+Hyundai New Santro 1.1 Sportz AMT,2019,442000.0,43661,petrol,automatic,AP39,1,"DSL Virtue Mall, Uppal",7056.0
+Renault Kwid 1.0 RXT AMT Opt,2017,337000.0,62903,petrol,automatic,TS29,1,"D-Mart, Madhapur",5738.0
+Kia Seltos HTX Plus D,2019,1102778.0,92284,diesel,manual,TS08,1,"Forum Sujana Mall, KPHB",18779.0
+Hyundai Grand i10 Sportz (O) 1.2 kappa VTVT,2017,432000.0,121954,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",7356.0
+Hyundai Grand i10 Nios Sportz AMT 1.2 Kappa VTVT,2022,621000.0,30391,petrol,automatic,TN64,2,"The Ark, OMR, Sholinganallur",10575.0
+Hyundai Grand i10 Nios Sportz 1.0 Turbo GDI,2022,619000.0,51103,petrol,manual,TS08,2,"D-Mart, Madhapur",10541.0
+Hyundai Creta 1.6 S Plus Auto,2017,936000.0,90006,diesel,automatic,TS07,1,"DSL Virtue Mall, Uppal",15939.0
+Maruti Suzuki Alto 800 Lxi,2016,280000.0,84309,petrol,manual,TN91,1,"The Ark, OMR, Sholinganallur",5004.0
+Hyundai Eon Magna +,2017,250000.0,98467,petrol,manual,TS10,3,"DSL Virtue Mall, Uppal",3991.0
+Jeep Compass Longitude (O) 2.0 Diesel,2022,1716858.0,10732,diesel,manual,TS07,1,"Forum Sujana Mall, KPHB",29237.0
+Mercedes-Benz E-Class E220d Expression,2020,4140858.0,48571,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",70516.0
+Jeep Compass Trailhawk (O) 2.0 4x4,2020,2019858.0,31232,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",34397.0
+Hyundai Venue SX (O) 1.0 Turbo DCT,2022,1150264.0,19029,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",19588.0
+Maruti Suzuki Baleno Alpha Petrol,2023,868000.0,17845,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",14781.0
+Honda Jazz V CVT,2016,550000.0,41812,petrol,automatic,TN11,1,"The Ark, OMR, Sholinganallur",8780.0
+Maruti Suzuki Ciaz Alpha 1.5 Diesel,2019,839000.0,62761,diesel,manual,TN11,1,"The Ark, OMR, Sholinganallur",14287.0
+Maruti Suzuki Celerio VXI,2016,396000.0,16638,petrol,manual,TN13,1,"The Ark, OMR, Sholinganallur",6743.0
+Tata Nexon XZA Plus AMT S,2021,944000.0,18930,petrol,automatic,TS08,2,"D-Mart, Madhapur",16075.0
+Tata Nexon XZ Plus Diesel S,2021,1051268.0,34704,diesel,manual,TS07,1,"Forum Sujana Mall, KPHB",17902.0
+Maruti Suzuki XL6 Alpha AT Petrol,2020,964000.0,95432,petrol,automatic,TN14,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",16416.0
+Ford EcoSport Trend 1.5 TDCi,2013,428000.0,58548,diesel,manual,TN22,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",11536.0
+Honda Civic VX CVT Petrol,2019,1264423.0,37857,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",21532.0
+Hyundai Venue SX 1.5 CRDI,2020,865000.0,57546,diesel,manual,TS11,1,"DSL Virtue Mall, Uppal",14730.0
+Maruti Suzuki Swift VXI,2013,396000.0,35595,petrol,manual,AP31,1,"D-Mart, Madhapur",10674.0
+Hyundai i20 Magna 1.4 CRDI,2012,332000.0,38607,diesel,manual,AP31,1,"Phoenix Trivium, Hafeezpet",12627.0
+Tata Nexon XZ Plus Dual Tone Roof Diesel S,2022,957000.0,84039,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",16297.0
+Honda City VX CVT,2014,517000.0,82662,petrol,automatic,TN01,3,"Nexus Vijaya Mall, Vadapalani",11095.0
+Citroen C5 Aircross Feel 2.0 Diesel AT,2021,1645095.0,47851,diesel,automatic,TN20,2,"Nexus Vijaya Mall, Vadapalani",28015.0
+Maruti Suzuki Ritz Vxi BS-IV,2013,304000.0,72519,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",7682.0
+Jeep Compass Model S (O) 1.4 Petrol DCT,2022,2045108.0,17755,petrol,automatic,TS08,2,"Forum Sujana Mall, KPHB",34826.0
+Jeep Compass Model S (O) 1.4 Petrol DCT,2023,2393558.0,15638,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",40760.0
+Mercedes-Benz GLA 220d,2021,3635858.0,41103,diesel,automatic,TS08,1,"Forum Sujana Mall, KPHB",61916.0
+Skoda Superb L&K TDI AT,2017,1585524.0,69073,diesel,automatic,TS04,2,"Forum Sujana Mall, KPHB",28337.0
+Maruti Suzuki Wagon R 1.2 ZXI,2021,504000.0,48186,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",8582.0
+Ford EcoSport Titanium 1.5L TDCi,2017,614000.0,66927,diesel,manual,TS07,2,"D-Mart, Madhapur",10456.0
+Maruti Suzuki Wagon R 1.0 VXI (O) AMT,2018,432000.0,66297,petrol,automatic,TS13,1,"DSL Virtue Mall, Uppal",7720.0
+MG Motors Hector Sharp 2.0 Diesel Turbo MT,2021,1544193.0,42255,diesel,manual,AP39,1,"Forum Sujana Mall, KPHB",26296.0
+Honda Jazz SV Petrol,2017,498000.0,67594,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",7950.0
+Maruti Suzuki Dzire ZXI Plus AMT,2022,841000.0,12789,petrol,automatic,TS13,1,"DSL Virtue Mall, Uppal",14321.0
+Maruti Suzuki Ciaz Alpha Petrol,2020,759000.0,88095,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",12925.0
+Maruti Suzuki Ritz Vxi BS-IV,2015,344000.0,58815,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",5870.0
+Mahindra KUV100 NXT K4+ D 6 STR,2018,347000.0,108893,diesel,manual,TS18,3,"DSL Virtue Mall, Uppal",5909.0
+Hyundai i20 Sportz 1.2,2011,279000.0,67122,petrol,manual,AP12,2,"Phoenix Trivium, Hafeezpet",19935.0
+Kia Seltos HTX G,2020,923000.0,87783,petrol,manual,TS09,2,"Phoenix Trivium, Hafeezpet",15718.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2019,508000.0,40875,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",8650.0
+Renault Kiger RXZ AMT Dual Tone,2021,678000.0,23850,petrol,automatic,TS10,2,"Phoenix Trivium, Hafeezpet",11545.0
+Maruti Suzuki Alto 800 VXi (O),2017,275000.0,22614,petrol,manual,AP07,3,"DSL Virtue Mall, Uppal",4914.0
+Volkswagen Polo Comfortline 1.0L (P),2018,515000.0,61965,petrol,manual,TS08,2,"D-Mart, Madhapur",8222.0
+Maruti Suzuki Baleno Delta 1.2,2016,463000.0,109266,petrol,manual,AP27,1,"DSL Virtue Mall, Uppal",7884.0
+Mercedes-Benz GLA 200 CGI Sport,2015,1413858.0,56331,petrol,automatic,TN10,1,"The Ark, OMR, Sholinganallur",25735.0
+BMW X1 sDrive20d xLine,2018,2322858.0,61985,diesel,automatic,TS07,2,"Forum Sujana Mall, KPHB",39556.0
+Jeep Compass Limited Plus 2.0 Diesel 4x4 AT,2020,1898658.0,55959,diesel,automatic,TS10,1,"Forum Sujana Mall, KPHB",32333.0
+Ford EcoSport Titanium 1.5 Diesel,2021,943000.0,24481,diesel,manual,TS07,1,"Forum Sujana Mall, KPHB",16058.0
+Tata Nexon XZ Plus HS Petrol,2022,997000.0,18236,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",16978.0
+Maruti Suzuki Alto 800 LXi,2018,284000.0,36022,petrol,manual,TS11,2,"D-Mart, Madhapur",5075.0
+Maruti Suzuki Vitara Brezza ZXi,2020,819000.0,28410,petrol,manual,TS08,1,"D-Mart, Madhapur",13947.0
+Maruti Suzuki Baleno Zeta,2021,668000.0,40869,petrol,manual,TS11,1,"D-Mart, Madhapur",11375.0
+Maruti Suzuki Alto 800 Vxi,2015,288000.0,6910,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",5481.0
+Renault Kwid RXT 1.0 SCE Special,2017,317000.0,38582,petrol,manual,TS07,1,"D-Mart, Madhapur",5398.0
+Hyundai i10 magna 1.1,2016,370000.0,42883,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",6300.0
+Tata Nexon XZ Plus (O),2020,861000.0,55628,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",14662.0
+Maruti Suzuki Alto 800 Lxi,2014,238000.0,36251,petrol,manual,TS07,2,"D-Mart, Madhapur",5298.0
+Maruti Suzuki Alto K10 VXi,2015,229000.0,114234,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",4295.0
+Honda WR-V VX i-VTEC,2017,582000.0,100907,petrol,manual,TN09,1,"Nexus Vijaya Mall, Vadapalani",9911.0
+Maruti Suzuki Alto K10 VXi,2017,259000.0,94438,petrol,manual,TS35,3,"DSL Virtue Mall, Uppal",4410.0
+Renault Kwid 1.0 RXT SCE,2023,481000.0,17833,petrol,manual,TN18,1,"Nexus Vijaya Mall, Vadapalani",8191.0
+Hyundai Xcent S (O) Diesel,2014,391000.0,103971,diesel,manual,TN09,1,"The Ark, OMR, Sholinganallur",7867.0
+Tata Zest XT Petrol,2016,392000.0,60013,petrol,manual,TN10,2,"The Ark, OMR, Sholinganallur",6675.0
+Ford Figo Duratec Petrol Titanium 1.2,2012,247000.0,29270,petrol,manual,AP29,1,"D-Mart, Madhapur",
+Mercedes-Benz GLA 200d Sport,2018,1969358.0,56518,diesel,automatic,TN04,2,"The Ark, OMR, Sholinganallur",33537.0
+Audi A6 35 TFSI Premium Matrix,2016,2070358.0,63379,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",35256.0
+Mercedes-Benz GLA 200 CDI Sport,2015,1666358.0,52657,diesel,automatic,TS07,2,"Forum Sujana Mall, KPHB",30331.0
+Maruti Suzuki S-Cross Sigma,2021,724000.0,26615,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",12329.0
+Volkswagen Vento Highline 1.0L TSI,2021,897000.0,22029,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",14320.0
+Honda Brio VX MT,2015,386000.0,55898,petrol,manual,TS08,1,"D-Mart, Madhapur",6587.0
+Maruti Suzuki Ignis Delta MT Petrol,2018,436000.0,68083,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7424.0
+Maruti Suzuki S-Cross Zeta,2021,829000.0,35828,petrol,manual,TS09,1,"DSL Virtue Mall, Uppal",14117.0
+Hyundai i20 N Line N8 1.0 Turbo iMT,2022,939000.0,28610,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",15990.0
+Maruti Suzuki Alto 800 LXi,2018,331000.0,17569,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",5915.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,534000.0,44775,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",9093.0
+Hyundai Aura SX 1.2 (O) Petrol,2021,668000.0,54958,petrol,manual,TS09,1,"D-Mart, Madhapur",11375.0
+Honda Jazz VX Petrol,2017,478000.0,100579,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",7631.0
+Maruti Suzuki Wagon R 1.0 VXI,2014,299000.0,72226,petrol,manual,AP23,1,"DSL Virtue Mall, Uppal",6657.0
+Renault Kwid RXL,2019,308000.0,43840,petrol,manual,TS07,2,"D-Mart, Madhapur",5245.0
+Maruti Suzuki Baleno Zeta,2020,623000.0,43893,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",10609.0
+Maruti Suzuki Alto 800 Vxi,2014,237000.0,105412,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",5276.0
+Maruti Suzuki Alto K10 VXi,2013,205000.0,86363,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",5525.0
+Hyundai Eon Magna +,2014,239000.0,69372,petrol,manual,AP28,2,"D-Mart, Madhapur",4808.0
+Nissan Micra Active XV,2013,292000.0,42900,petrol,manual,AP05,2,"DSL Virtue Mall, Uppal",7870.0
+Jeep Compass Limited 1.4 Petrol AT,2018,1060358.0,51324,petrol,automatic,TN04,2,"The Ark, OMR, Sholinganallur",18057.0
+Mercedes-Benz GLA 200 CDI Sport,2015,1767358.0,59951,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",32170.0
+Mercedes-Benz CLA 200 CDI Style,2019,2322858.0,67116,diesel,automatic,TS07,1,"Forum Sujana Mall, KPHB",39556.0
+Maruti Suzuki Celerio X ZXI,2020,461000.0,41355,petrol,manual,TS07,2,"D-Mart, Madhapur",7724.0
+Renault Kwid RXL,2019,316000.0,44718,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",5381.0
+Hyundai New i20 Magna 1.2 MT,2022,565000.0,89004,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",9621.0
+Maruti Suzuki Alto 800 LXi,2019,307000.0,24177,petrol,manual,TS07,2,"D-Mart, Madhapur",5486.0
+Maruti Suzuki Alto 800 VXi,2018,321000.0,56504,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",5737.0
+Hyundai New i20 Asta (O) 1.2 MT,2023,956000.0,1603,petrol,manual,TN14,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",16280.0
+Volkswagen Taigun Topline 1.0 TSI AT,2022,1372000.0,42010,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",23364.0
+Skoda Slavia Style 1.5L TSI MT,2022,1501728.0,10734,petrol,manual,TN73,1,"The Ark, OMR, Sholinganallur",25573.0
+Maruti Suzuki Alto 800 Vxi,2014,259000.0,48168,petrol,manual,TS08,1,"D-Mart, Madhapur",5766.0
+Maruti Suzuki S-Presso VXi Plus AMT,2020,388000.0,83096,petrol,automatic,AP39,1,"Phoenix Trivium, Hafeezpet",6607.0
+Maruti Suzuki XL6 Alpha AT Petrol,2019,862000.0,96506,petrol,automatic,TS08,1,"D-Mart, Madhapur",14679.0
+Hyundai i10 Magna 1.2 Petrol,2010,225000.0,51864,petrol,manual,AP10,1,"D-Mart, Madhapur",
+Honda Brio S MT,2012,273000.0,63744,petrol,manual,AP11,2,"DSL Virtue Mall, Uppal",9734.0
+Maruti Suzuki Alto 800 Lxi CNG,2013,263000.0,40853,petrol+cng,manual,AP28,1,"Phoenix Trivium, Hafeezpet",7293.0
+Maruti Suzuki Alto 800 Lxi,2013,206000.0,81502,petrol,manual,AP29,2,"DSL Virtue Mall, Uppal",5712.0
+Renault Triber RXZ,2021,562000.0,69746,petrol,manual,TS11,2,"Phoenix Trivium, Hafeezpet",9570.0
+Maruti Suzuki Wagon R 1.0 VXI,2016,341000.0,53296,petrol,manual,TS11,2,"DSL Virtue Mall, Uppal",6094.0
+Renault Kwid CLIMBER 1.0 Opt,2021,406000.0,38487,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",6913.0
+Hyundai Aura SX 1.2 Petrol,2022,711000.0,18990,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",12107.0
+Hyundai Elite i20 Asta 1.2,2017,614000.0,55509,petrol,manual,TS28,1,"Phoenix Trivium, Hafeezpet",10456.0
+Hyundai Aura SX 1.2 Petrol,2020,608000.0,31219,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",10353.0
+Maruti Suzuki Alto K10 VXi,2019,373000.0,39139,petrol,manual,TS29,1,"D-Mart, Madhapur",6351.0
+Maruti Suzuki Alto 800 Vxi,2016,265000.0,70539,petrol,manual,TS07,2,"D-Mart, Madhapur",4736.0
+Renault Triber RXT AMT,2020,605000.0,22468,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",10302.0
+Kia Sonet HTX 1.0 iMT,2021,862000.0,75053,petrol,manual,TS28,1,"DSL Virtue Mall, Uppal",14679.0
+Honda Jazz V Petrol,2016,520000.0,47374,petrol,manual,TS07,1,"D-Mart, Madhapur",8301.0
+Maruti Suzuki Ignis Alpha AMT Petrol,2017,508000.0,52163,petrol,automatic,AP31,1,"DSL Virtue Mall, Uppal",8650.0
+Datsun Redi-GO S 1.0,2019,282000.0,67800,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",6052.0
+Kia Seltos HTX G,2020,1042223.0,47322,petrol,manual,AP39,2,"Forum Sujana Mall, KPHB",17748.0
+Maruti Suzuki Alto 800 Lxi,2013,240000.0,21055,petrol,manual,AP29,1,"DSL Virtue Mall, Uppal",6655.0
+Maruti Suzuki Alto K10 VXi (O),2017,305000.0,30924,petrol,manual,TS13,2,"DSL Virtue Mall, Uppal",5193.0
+Maruti Suzuki Ciaz Alpha Petrol,2021,859000.0,14772,petrol,manual,TN01,2,"Nexus Vijaya Mall, Vadapalani",14628.0
+Ford Figo Duratec Petrol ZXI 1.2,2011,220000.0,35280,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",
+Toyota Glanza V CVT,2021,757000.0,40202,petrol,automatic,AP39,2,"DSL Virtue Mall, Uppal",12891.0
+Hyundai New i20 Asta 1.0 Turbo IMT,2021,817000.0,28507,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",13913.0
+Maruti Suzuki Alto 800 Lxi,2014,228000.0,57106,petrol,manual,AP03,1,"D-Mart, Madhapur",5076.0
+Hyundai Elite i20 Asta 1.2,2016,576000.0,34570,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",9808.0
+Renault Duster 110 PS RXZ MT Diesel,2019,795000.0,78646,diesel,manual,TN52,1,"Nexus Vijaya Mall, Vadapalani",13538.0
+Mahindra Scorpio N Z8 L Petrol 7 STR,2022,1890525.0,18223,petrol,manual,TN04,1,"Nexus Vijaya Mall, Vadapalani",32194.0
+Maruti Suzuki Ignis Zeta MT Petrol,2022,580000.0,31111,petrol,manual,TS08,1,"D-Mart, Madhapur",9877.0
+Renault Triber RXZ,2021,591000.0,53475,petrol,manual,TS10,1,"D-Mart, Madhapur",10064.0
+Honda City VX Petrol,2021,1066000.0,21835,petrol,manual,TN18,1,"The Ark, OMR, Sholinganallur",18153.0
+Renault Kwid RXT 1.0 SCE Special (O),2018,357000.0,29371,petrol,manual,TS11,1,"D-Mart, Madhapur",6079.0
+Hyundai Elite i20 Sportz 1.2,2015,461000.0,97831,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",8391.0
+Hyundai New Santro 1.1 Sportz MT,2019,402000.0,57299,petrol,manual,AP39,2,"DSL Virtue Mall, Uppal",6417.0
+Honda Jazz V Petrol,2017,479000.0,104060,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",7647.0
+Hyundai New Santro 1.1 Asta MT,2021,466000.0,39933,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",7439.0
+Maruti Suzuki Wagon R 1.0 VXI AMT,2017,409000.0,55763,petrol,automatic,TS13,2,"Phoenix Trivium, Hafeezpet",7309.0
+Hyundai i10 Era Petrol,2013,264000.0,65074,petrol,manual,AP29,1,"DSL Virtue Mall, Uppal",7116.0
+Maruti Suzuki Ignis Delta MT Petrol,2018,373000.0,121574,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",6351.0
+Kia Seltos GTX Plus DCT,2020,1187618.0,79677,petrol,automatic,TS08,2,"Phoenix Trivium, Hafeezpet",20224.0
+Maruti Suzuki Baleno Alpha 1.2,2016,590000.0,39911,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",10047.0
+Renault Kwid RXT,2017,307000.0,28657,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",5228.0
+Hyundai Venue SX 1.2 Petrol,2022,965000.0,29446,petrol,manual,TS12,1,"DSL Virtue Mall, Uppal",16433.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2018,510000.0,41157,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",8685.0
+Maruti Suzuki Alto K10 VXi,2016,288000.0,86191,petrol,manual,TS07,1,"D-Mart, Madhapur",4904.0
+Toyota Urban Cruiser Hyryder V Hybrid Dual Tone,2022,1776493.0,55312,hybrid,automatic,TN06,1,"Nexus Vijaya Mall, Vadapalani",30252.0
+Renault Kwid CLIMBER 1.0 Opt,2021,468000.0,13598,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",7969.0
+Hyundai Aura SX 1.2 (O) Petrol,2021,701000.0,28000,petrol,manual,TS13,1,"DSL Virtue Mall, Uppal",11937.0
+Honda Jazz ZX,2021,748000.0,46998,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",11941.0
+Maruti Suzuki Swift VXI,2012,346000.0,28137,petrol,manual,AP13,2,"Phoenix Trivium, Hafeezpet",13159.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,282000.0,31151,petrol,manual,AP29,1,"DSL Virtue Mall, Uppal",20149.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,524000.0,99088,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8923.0
+Hyundai i10 Magna 1.2,2010,210000.0,92131,petrol,manual,AP13,2,"D-Mart, Madhapur",
+Nissan Micra Active XV Safety Pack,2016,330000.0,96619,petrol,manual,TS07,1,"D-Mart, Madhapur",5619.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,249000.0,83104,petrol,manual,AP28,1,"DSL Virtue Mall, Uppal",17792.0
+Maruti Suzuki Wagon R 1.0 LXI CNG,2011,243000.0,106548,petrol+cng,manual,AP28,1,"D-Mart, Madhapur",17363.0
+Hyundai i10 Sportz 1.2 Kappa2,2010,210000.0,71043,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",
+Maruti Suzuki Alto 800 Vxi Plus,2021,403000.0,30749,petrol,manual,TS06,1,"Phoenix Trivium, Hafeezpet",7202.0
+Maruti Suzuki Alto 800 Lxi,2016,267000.0,60640,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",4771.0
+Hyundai Elite i20 Sportz Plus 1.2,2019,599000.0,47794,petrol,manual,TS03,1,"Phoenix Trivium, Hafeezpet",10200.0
+Kia Sonet GTX Plus 1.0 DCT,2020,1042223.0,24439,petrol,automatic,TN72,2,"Nexus Vijaya Mall, Vadapalani",17748.0
+Maruti Suzuki Alto 800 LXi (O),2019,351000.0,11737,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",6273.0
+Maruti Suzuki S-Presso VXI Plus,2024,546000.0,9163,petrol,manual,TN21,1,"Nexus Vijaya Mall, Vadapalani",9298.0
+Kia Seltos GTX Plus,2022,1510000.0,29429,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",25714.0
+Maruti Suzuki Alto K10 VXi,2017,312000.0,57484,petrol,manual,TS08,1,"D-Mart, Madhapur",5313.0
+Maruti Suzuki Swift VXI,2015,443000.0,52955,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",8063.0
+Maruti Suzuki Swift VXI,2011,292000.0,65925,petrol,manual,AP28,1,"D-Mart, Madhapur",20864.0
+Hyundai i10 Sportz 1.2 Kappa2,2012,273000.0,80341,petrol,manual,AP09,2,"Phoenix Trivium, Hafeezpet",10383.0
+Hyundai i10 Sportz 1.1 Petrol,2015,310000.0,85641,petrol,manual,TS13,2,"DSL Virtue Mall, Uppal",5642.0
+Hyundai i10 Sportz 1.2 Kappa2,2012,261000.0,97588,petrol,manual,AP10,2,"DSL Virtue Mall, Uppal",9926.0
+Maruti Suzuki Alto K10 VXi,2013,218000.0,93318,petrol,manual,AP15,1,"Phoenix Trivium, Hafeezpet",5876.0
+Honda Brio VX MT,2015,372000.0,76257,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",6348.0
+Maruti Suzuki Alto K10 VXi,2017,296000.0,41384,petrol,manual,TS07,3,"Phoenix Trivium, Hafeezpet",5040.0
+Maruti Suzuki XL6 Zeta AT Petrol,2022,1023000.0,95189,petrol,automatic,TS08,1,"Forum Sujana Mall, KPHB",17421.0
+Maruti Suzuki S-Presso VXI Plus,2020,424000.0,18919,petrol,manual,TS15,1,"D-Mart, Madhapur",7220.0
+Renault Kwid 1.0 RXT Opt,2021,429000.0,33105,petrol,manual,TN70,1,"The Ark, OMR, Sholinganallur",7305.0
+Maruti Suzuki Alto 800 LXi,2018,270000.0,26456,petrol,manual,AP31,2,"DSL Virtue Mall, Uppal",4825.0
+Kia Sonet GTX Plus 1.0 DCT,2020,998000.0,73242,petrol,automatic,TN11,1,"The Ark, OMR, Sholinganallur",16995.0
+Maruti Suzuki Swift ZXI Plus AMT,2019,639000.0,74734,petrol,automatic,TS07,1,"D-Mart, Madhapur",10881.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2021,580000.0,54817,petrol,manual,TS04,1,"Phoenix Trivium, Hafeezpet",9877.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2021,1043233.0,27850,petrol,automatic,TS28,1,"DSL Virtue Mall, Uppal",17765.0
+Volkswagen Vento 1.0LHighline Plus Petrol,2021,878000.0,40078,petrol,manual,TS09,1,"D-Mart, Madhapur",14017.0
+Honda City ZX CVT,2018,872000.0,58780,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",14849.0
+Nissan Sunny XL,2015,409000.0,34699,petrol,manual,TN09,2,"The Ark, OMR, Sholinganallur",6979.0
+Maruti Suzuki Alto K10 VXi,2011,150000.0,91509,petrol,manual,AP28,3,"Phoenix Trivium, Hafeezpet",10718.0
+Maruti Suzuki Ignis Alpha 1.3 AMT Diesel,2018,514000.0,117966,diesel,automatic,TN19,1,"The Ark, OMR, Sholinganallur",8753.0
+Volkswagen Polo Trendline 1.0 (P),2019,498000.0,62038,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7950.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,210000.0,75662,petrol,manual,AP09,3,"Phoenix Trivium, Hafeezpet",15005.0
+Maruti Suzuki Wagon R 1.0 LXI CNG,2012,269000.0,70981,petrol+cng,manual,AP28,2,"D-Mart, Madhapur",10231.0
+Maruti Suzuki Wagon R 1.0 VXI,2016,349000.0,60005,petrol,manual,TS09,2,"Phoenix Trivium, Hafeezpet",6237.0
+Kia Sonet HTK Plus 1.5 AT,2021,875000.0,109996,diesel,automatic,TS08,1,"DSL Virtue Mall, Uppal",14900.0
+Honda Amaze 1.2 VX CVT i-VTEC,2023,912000.0,8788,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",15530.0
+Hyundai Eon Era +,2015,269000.0,50320,petrol,manual,AP31,1,"DSL Virtue Mall, Uppal",4590.0
+Maruti Suzuki Wagon R 1.2 ZXI Plus,2024,673000.0,14661,petrol,manual,TG07,1,"DSL Virtue Mall, Uppal",11460.0
+Maruti Suzuki Alto 800 VXi,2017,316000.0,29693,petrol,manual,TS22,1,"DSL Virtue Mall, Uppal",5647.0
+Tata Altroz XZ 1.2 MT Dual tone,2022,721000.0,20117,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",12278.0
+Mahindra Thar LX 4 STR Hard Top Petrol AT 4WD,2021,1299675.0,13368,petrol,automatic,TS11,2,"Forum Sujana Mall, KPHB",22132.0
+Honda Jazz V Petrol,2016,527000.0,42110,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",8413.0
+Mahindra XUV 300 W8 Petrol,2021,906000.0,34985,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",15428.0
+Maruti Suzuki S-Cross Zeta,2021,866000.0,18861,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",14747.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,248000.0,66128,petrol,manual,AP09,2,"D-Mart, Madhapur",17720.0
+Datsun Redi-GO S 1.0,2017,255000.0,42669,petrol,manual,TS13,2,"Phoenix Trivium, Hafeezpet",9698.0
+Honda Brio S MT,2012,229000.0,110306,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",8165.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,481000.0,109970,petrol,manual,TS29,1,"DSL Virtue Mall, Uppal",8191.0
+Honda Jazz VX Petrol,2017,512000.0,111953,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",8174.0
+Hyundai i20 Magna 1.4 CRDI,2012,330000.0,111964,diesel,manual,AP09,1,"Phoenix Trivium, Hafeezpet",12551.0
+Nissan Micra Active XV,2018,348000.0,78019,petrol,manual,TS09,3,"DSL Virtue Mall, Uppal",5926.0
+Maruti Suzuki Ciaz Alpha Petrol,2021,752000.0,90945,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",12806.0
+Maruti Suzuki S-Cross Zeta,2022,944000.0,16940,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",16075.0
+Hyundai i20 Active 1.2 SX,2017,648000.0,58803,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",11035.0
+Maruti Suzuki Alto 800 LXi (O),2021,358000.0,22953,petrol,manual,TS30,1,"DSL Virtue Mall, Uppal",6398.0
+Maruti Suzuki Wagon R 1.0 VXI AMT,2016,386000.0,53854,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",6898.0
+Tata Tiago Revotron XZA AMT,2018,490000.0,39959,petrol,automatic,TN02,1,"Nexus Vijaya Mall, Vadapalani",8344.0
+Renault Kwid RXT 1.0 SCE Special (O),2019,359000.0,51693,petrol,manual,TS10,1,"D-Mart, Madhapur",6113.0
+Honda Jazz V Diesel,2015,528000.0,76800,diesel,manual,TN22,1,"The Ark, OMR, Sholinganallur",9010.0
+Maruti Suzuki Wagon R 1.2 VXI (O),2021,512000.0,22913,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",8719.0
+Hyundai i20 N Line N8 1.0 Turbo DCT,2022,1044214.0,29903,petrol,automatic,TS15,1,"DSL Virtue Mall, Uppal",17782.0
+Skoda Kushaq Style 1.0L TSI AT,2021,1160393.0,67224,petrol,automatic,TN12,1,"The Ark, OMR, Sholinganallur",19760.0
+Maruti Suzuki Wagon R 1.0 LXI,2011,239000.0,65129,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",17257.0
+Hyundai Elite i20 Sportz Plus 1.4 CRDI,2020,759000.0,81030,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",12925.0
+Honda Amaze 1.2L SX,2015,417000.0,63995,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7590.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2015,383000.0,103040,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",6971.0
+Hyundai i10 Sportz 1.2 Kappa2,2010,210000.0,99018,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",
+Maruti Suzuki Alto K10 VXi,2014,252000.0,109303,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",5408.0
+Mahindra XUV500 W7,2020,1106000.0,94266,diesel,manual,TS07,1,"Forum Sujana Mall, KPHB",19767.0
+Maruti Suzuki Wagon R 1.0 VXI,2017,405000.0,41438,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",7238.0
+Maruti Suzuki Alto 800 VXi,2021,350000.0,30515,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",6255.0
+Renault Kwid CLIMBER 1.0 AMT,2022,529000.0,28794,petrol,automatic,TS36,1,"DSL Virtue Mall, Uppal",9008.0
+Maruti Suzuki S-Presso VXI Plus,2020,421000.0,25549,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",7169.0
+Renault Triber RXZ,2022,566000.0,80362,petrol,manual,TS15,1,"Phoenix Trivium, Hafeezpet",9638.0
+Kia Seltos HTX IVT G,2019,999000.0,88784,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",17012.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2021,964000.0,38726,petrol,automatic,TN13,1,"Nexus Vijaya Mall, Vadapalani",16416.0
+Hyundai i20 N Line N8 1.0 Turbo DCT,2023,1135114.0,28221,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",19330.0
+Maruti Suzuki Ciaz Alpha 1.4 AT,2018,708000.0,64673,petrol,automatic,TS09,2,"Phoenix Trivium, Hafeezpet",12056.0
+Maruti Suzuki Swift ZXI Plus Dual Tone,2022,691000.0,41366,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",11767.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2018,447000.0,103166,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",7612.0
+Maruti Suzuki Alto K10 VXi,2011,178000.0,80369,petrol,manual,AP03,1,"Phoenix Trivium, Hafeezpet",12718.0
+Maruti Suzuki Swift VXI,2012,369000.0,62582,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",14034.0
+Hyundai Santro Xing GLS,2011,227000.0,38324,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",15206.0
+Kia Seltos HTX IVT G,2020,1130048.0,51159,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",19244.0
+Hyundai i10 Sportz 1.2 AT Kappa2,2013,336000.0,75852,petrol,automatic,AP24,2,"DSL Virtue Mall, Uppal",9056.0
+Hyundai Venue SX 1.5 CRDI,2022,1008000.0,42049,diesel,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",17165.0
+Maruti Suzuki Swift VXI AMT,2019,551000.0,39547,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",9383.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,583000.0,22859,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",9928.0
+Maruti Suzuki Swift ZXI AMT,2023,811000.0,18301,petrol,automatic,TN09,1,"The Ark, OMR, Sholinganallur",13810.0
+Tata Safari XZ,2021,1564393.0,37336,diesel,manual,TN07,1,"The Ark, OMR, Sholinganallur",26640.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2017,490000.0,37830,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",8344.0
+Maruti Suzuki Vitara Brezza ZDi Plus,2018,818000.0,77566,diesel,manual,TS08,1,"D-Mart, Madhapur",13930.0
+Hyundai Eon Era +,2015,256000.0,72223,petrol,manual,TS08,1,"D-Mart, Madhapur",4368.0
+Maruti Suzuki Alto 800 Lxi,2014,243000.0,67122,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",5410.0
+Renault Kwid 1.0 RXT AMT,2018,395000.0,24324,petrol,automatic,TS15,1,"DSL Virtue Mall, Uppal",6726.0
+Hyundai i10 Magna 1.2,2010,198000.0,113411,petrol,manual,AP23,1,"Phoenix Trivium, Hafeezpet",
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2014,353000.0,115130,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",7576.0
+Honda City VX,2014,571000.0,139818,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",12254.0
+Maruti Suzuki Alto 800 Vxi,2013,218000.0,40123,petrol,manual,AP29,2,"D-Mart, Madhapur",6045.0
+Hyundai i20 Asta 1.4 CRDI,2013,423000.0,106342,diesel,manual,AP21,1,"D-Mart, Madhapur",11402.0
+Volkswagen Polo Highline1.2L (P),2015,417000.0,147638,petrol,manual,TN10,2,"Nexus Vijaya Mall, Vadapalani",7116.0
+Maruti Suzuki Celerio VXI,2014,254000.0,102596,petrol,manual,AP31,3,"D-Mart, Madhapur",5451.0
+Maruti Suzuki Alto 800 VXi (O),2019,312000.0,98503,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",5576.0
+Volkswagen Polo Highline1.2L (P),2015,494000.0,71600,petrol,manual,TN02,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8430.0
+Honda City VX,2015,557000.0,90070,petrol,manual,TS05,1,"DSL Virtue Mall, Uppal",10138.0
+Maruti Suzuki Ciaz Alpha Petrol,2022,964000.0,26315,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",16416.0
+Mahindra Scorpio N Z8 L 4WD Diesel AT 7 STR,2022,2268363.0,33857,diesel,automatic,TN23,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",38628.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2018,559000.0,32608,petrol,manual,TS12,1,"Phoenix Trivium, Hafeezpet",9519.0
+Maruti Suzuki Celerio VXI,2022,524000.0,15186,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",8923.0
+Skoda Kushaq Style 1.5L TSI MT,2021,1362393.0,46332,petrol,manual,TS09,1,"Forum Sujana Mall, KPHB",23200.0
+Datsun Redi-GO T (O),2016,244000.0,19972,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",17434.0
+Hyundai Elite i20 Asta (O) CVT,2019,710000.0,64483,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",12090.0
+Renault Kwid RXT,2016,292000.0,25693,petrol,manual,AP31,1,"DSL Virtue Mall, Uppal",4972.0
+Maruti Suzuki Alto 800 Lxi CNG,2014,231000.0,81796,petrol+cng,manual,AP28,3,"DSL Virtue Mall, Uppal",5143.0
+Hyundai Elite i20 Asta 1.2,2016,518000.0,148320,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",8821.0
+Maruti Suzuki Swift VXI,2011,281000.0,76677,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",20078.0
+Maruti Suzuki Ciaz ZXi,2015,487000.0,119355,petrol,manual,TS08,1,"D-Mart, Madhapur",8864.0
+Hyundai Elite i20 Asta 1.4 CRDI,2014,503000.0,130455,diesel,manual,TS10,1,"Phoenix Trivium, Hafeezpet",10795.0
+Maruti Suzuki Ritz Vxi BS-IV,2014,317000.0,100294,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",6378.0
+Hyundai Elite i20 Asta 1.2,2015,486000.0,99510,petrol,manual,TN07,1,"The Ark, OMR, Sholinganallur",8846.0
+Tata Nexon XZA Plus Dualtone Roof AMT S,2023,1088683.0,3105,petrol,automatic,TN06,1,"The Ark, OMR, Sholinganallur",18539.0
+Hyundai Elite i20 Asta 1.2,2015,542000.0,55595,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",9865.0
+Maruti Suzuki Swift VXI,2014,405000.0,62778,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8692.0
+Maruti Suzuki Baleno Alpha 1.2,2018,607000.0,70675,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",10336.0
+Hyundai Elite i20 Asta 1.2 (O),2020,705000.0,52996,petrol,manual,TS13,1,"DSL Virtue Mall, Uppal",12005.0
+Mahindra Thar LX 4 STR Hard Top Petrol AT 4WD,2020,1251195.0,56315,petrol,automatic,TN70,1,"The Ark, OMR, Sholinganallur",21307.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2019,852000.0,32007,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",14509.0
+Maruti Suzuki Ignis Zeta AMT Petrol,2018,520000.0,69933,petrol,automatic,AP39,1,"Phoenix Trivium, Hafeezpet",8855.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,559000.0,29868,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",9519.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2014,414000.0,82125,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",8885.0
+Hyundai Elite i20 Sportz 1.2,2017,482000.0,62640,petrol,manual,AP31,3,"DSL Virtue Mall, Uppal",8208.0
+Mahindra XUV500 W6,2017,862000.0,96323,diesel,manual,AP31,1,"D-Mart, Madhapur",15406.0
+Hyundai Xcent SX CRDi,2018,568000.0,111593,diesel,manual,TN65,1,"Nexus Vijaya Mall, Vadapalani",9068.0
+Hyundai i10 Sportz 1.2 Kappa2,2013,271000.0,121623,petrol,manual,AP29,2,"Phoenix Trivium, Hafeezpet",7304.0
+Renault Kwid 1.0 RXT AMT Opt,2019,356000.0,48811,petrol,automatic,TN18,3,"Nexus Vijaya Mall, Vadapalani",6062.0
+Maruti Suzuki Celerio ZXi AMT,2016,350000.0,119501,petrol,automatic,TS15,1,"D-Mart, Madhapur",5960.0
+Ford Figo Duratec Petrol Titanium 1.2,2010,175000.0,104707,petrol,manual,AP11,1,"DSL Virtue Mall, Uppal",
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2017,459000.0,45905,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",7816.0
+Maruti Suzuki Baleno Alpha AT Petrol,2018,656000.0,52119,petrol,automatic,TS09,1,"D-Mart, Madhapur",11171.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2020,846000.0,51328,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",14406.0
+Maruti Suzuki Baleno Zeta 1.3,2019,665000.0,65964,diesel,manual,TN06,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",11324.0
+Renault Duster RXZ Turbo CVT Petrol,2021,998000.0,33549,petrol,automatic,TS10,2,"D-Mart, Madhapur",16995.0
+Ford Figo Aspire Titanium 1.5 Ti-VCT AT,2019,572000.0,56524,petrol,automatic,TS12,2,"Phoenix Trivium, Hafeezpet",9132.0
+Maruti Suzuki Vitara Brezza ZXi,2021,840000.0,43850,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",14304.0
+Kia Seltos GTX Plus DCT,2020,1350228.0,37735,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",22993.0
+Maruti Suzuki Swift Dzire ZXI,2015,523000.0,30189,petrol,manual,TN03,1,"The Ark, OMR, Sholinganallur",9519.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,472000.0,108962,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",8037.0
+Ford Freestyle Titanium 1.2,2021,519000.0,61018,petrol,manual,AP39,2,"Phoenix Trivium, Hafeezpet",8838.0
+Maruti Suzuki Swift VXI,2015,411000.0,91437,petrol,manual,AP16,1,"D-Mart, Madhapur",7481.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,492000.0,145034,diesel,manual,TS07,2,"Phoenix Trivium, Hafeezpet",8955.0
+Maruti Suzuki Alto K10 VXi (O),2017,292000.0,59682,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",4972.0
+Maruti Suzuki Swift VXI (O),2016,437000.0,97507,petrol,manual,AP03,1,"DSL Virtue Mall, Uppal",7441.0
+Hyundai i10 Sportz 1.2 AT Kappa2,2011,296000.0,62625,petrol,automatic,AP28,1,"Phoenix Trivium, Hafeezpet",21150.0
+Hyundai i10 Sportz 1.2 AT Kappa2,2011,288000.0,82082,petrol,automatic,AP29,1,"DSL Virtue Mall, Uppal",20578.0
+Maruti Suzuki S-Presso VXi (O),2022,429000.0,28541,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7305.0
+Renault Kiger RXZ Turbo CVT,2021,778000.0,29705,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",13248.0
+Maruti Suzuki Baleno Alpha Automatic,2021,725000.0,42065,petrol,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",12346.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2021,942000.0,45088,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",16041.0
+Nissan Magnite XV Premium,2021,646000.0,41991,petrol,manual,TS36,1,"Phoenix Trivium, Hafeezpet",11001.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2020,578000.0,29756,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",9843.0
+Maruti Suzuki Baleno Delta Automatic,2020,631000.0,51154,petrol,automatic,TN02,1,"The Ark, OMR, Sholinganallur",10745.0
+Renault Duster RXS 1.5 Petrol MT,2021,849000.0,24988,petrol,manual,TS02,1,"DSL Virtue Mall, Uppal",14457.0
+Tata Tiago Revotorq XZ,2018,429000.0,84204,diesel,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",7305.0
+Hyundai i10 Era Petrol,2010,180000.0,96170,petrol,manual,AP09,2,"D-Mart, Madhapur",
+Nissan Sunny XE,2012,272000.0,89604,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",9698.0
+Hyundai Elite i20 Asta CVT,2018,664000.0,48918,petrol,automatic,TN11,1,"The Ark, OMR, Sholinganallur",11307.0
+Mahindra XUV500 W8,2016,880000.0,100848,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",15727.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,576000.0,101602,diesel,manual,TS11,1,"Phoenix Trivium, Hafeezpet",10484.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,511000.0,132627,diesel,manual,TS06,2,"D-Mart, Madhapur",9301.0
+Hyundai i10 Sportz 1.2,2010,224000.0,106566,petrol,manual,AP09,2,"DSL Virtue Mall, Uppal",
+Hyundai i10 Magna 1.2 Petrol,2013,292000.0,78994,petrol,manual,AP11,1,"DSL Virtue Mall, Uppal",7870.0
+Maruti Suzuki Wagon R 1.2 ZXI,2022,564000.0,18686,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",9604.0
+Hyundai Exter SX 1.2 CNG MT,2024,861000.0,25457,petrol+cng,manual,TS07,1,"D-Mart, Madhapur",14662.0
+Maruti Suzuki Ignis Zeta MT Petrol,2022,622000.0,5710,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",10592.0
+Honda Amaze 1.2 VX i-VTEC,2017,468000.0,57163,petrol,manual,TN03,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7969.0
+Tata Tigor Revotron XZ+,2021,647000.0,22442,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",11018.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,557000.0,20073,petrol,automatic,TN06,2,"Nexus Vijaya Mall, Vadapalani",9485.0
+Maruti Suzuki Swift ZXI AMT,2023,780000.0,32387,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",13282.0
+Maruti Suzuki Wagon R 1.0 VXI CNG,2022,609000.0,25575,petrol+cng,manual,TS07,1,"DSL Virtue Mall, Uppal",10370.0
+Tata Nexon XZA+ HS  AMT Petrol,2022,978000.0,28447,petrol,automatic,TN14,1,"The Ark, OMR, Sholinganallur",16654.0
+Maruti Suzuki Dzire ZXI Plus,2023,749000.0,95712,petrol,manual,TS09,1,"D-Mart, Madhapur",12755.0
+Volkswagen Polo Comfortline Plus 1.0 (P),2020,582000.0,106606,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",9291.0
+Maruti Suzuki S-Cross Zeta 1.3,2019,799000.0,85341,diesel,manual,TS11,1,"D-Mart, Madhapur",13606.0
+Honda City SV CVT,2016,536000.0,97055,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",9127.0
+Hyundai Creta 1.6 SX Plus Petrol,2016,754000.0,131833,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",12840.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2015,370000.0,119857,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",6734.0
+Honda City VX CVT,2016,595000.0,122121,petrol,automatic,TS10,1,"DSL Virtue Mall, Uppal",10132.0
+Kia Sonet GTX Plus 1.0 DCT,2021,1049293.0,48093,petrol,automatic,TN14,2,"Nexus Vijaya Mall, Vadapalani",17868.0
+Renault Kwid RXT 1.0 SCE Special (O),2019,409000.0,17070,petrol,manual,TN93,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6965.0
+Maruti Suzuki Brezza ZXI PLUS,2023,1241193.0,12712,petrol,manual,TN99,1,"The Ark, OMR, Sholinganallur",21136.0
+Tata Altroz XZ 1.2,2022,651000.0,74450,petrol,manual,TS07,1,"D-Mart, Madhapur",11086.0
+Maruti Suzuki Celerio X ZXI (O) AMT,2018,432000.0,70816,petrol,automatic,TS10,1,"DSL Virtue Mall, Uppal",7238.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,607000.0,33723,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",10336.0
+Maruti Suzuki Celerio VXI AMT,2014,353000.0,62616,petrol,automatic,AP02,1,"Phoenix Trivium, Hafeezpet",7576.0
+Honda Jazz V Petrol,2018,537000.0,66439,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",8573.0
+Honda Brio VX MT,2018,536000.0,21038,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",8557.0
+Honda Jazz ZX,2022,829000.0,22723,petrol,manual,TN05,1,"Nexus Vijaya Mall, Vadapalani",13235.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2016,408000.0,105946,petrol,manual,AP16,1,"D-Mart, Madhapur",6948.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,489000.0,66373,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8327.0
+Hyundai Eon Magna +,2018,346000.0,37474,petrol,manual,TN19,2,"Nexus Vijaya Mall, Vadapalani",5523.0
+Hyundai i10 Era Petrol,2013,305000.0,53446,petrol,manual,TN69,1,"Nexus Vijaya Mall, Vadapalani",8221.0
+Maruti Suzuki Ciaz Zeta 1.3 Diesel,2017,619000.0,93138,diesel,manual,TS15,2,"Phoenix Trivium, Hafeezpet",10541.0
+Hyundai Verna SX Petrol,2021,961000.0,44336,petrol,manual,TN59,2,"Nexus Vijaya Mall, Vadapalani",16365.0
+Renault Kwid RXT 1.0 SCE Special (O),2018,343000.0,91107,petrol,manual,TN25,1,"Nexus Vijaya Mall, Vadapalani",5841.0
+Ford Figo Duratorq Diesel ZXI 1.4,2013,261000.0,110828,diesel,manual,AP28,1,"Phoenix Trivium, Hafeezpet",
+Renault Kwid 1.0 RXT AMT Opt,2018,368000.0,26482,petrol,automatic,TN13,2,"Nexus Vijaya Mall, Vadapalani",6266.0
+Tata Nexon XM Diesel,2022,858000.0,14753,diesel,manual,TN11,1,"The Ark, OMR, Sholinganallur",14611.0
+Renault Kwid RXT,2021,362000.0,46398,petrol,manual,TN21,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6164.0
+Maruti Suzuki Ciaz Alpha Petrol,2023,997000.0,18801,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",16978.0
+Maruti Suzuki Ignis Delta MT Petrol,2018,434000.0,75130,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",7390.0
+Maruti Suzuki Alto 800 LXi,2021,345000.0,30308,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",6166.0
+Kia Seltos GTX Plus DCT,2019,1274523.0,73293,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",21704.0
+Hyundai Grand i10 Nios Asta AMT 1.2 Kappa VTVT,2022,749000.0,24085,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",12755.0
+Maruti Suzuki Baleno Alpha Petrol,2022,829000.0,16332,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",14117.0
+Maruti Suzuki Wagon R 1.0 VXI,2015,304000.0,93339,petrol,manual,AP07,1,"D-Mart, Madhapur",5785.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2019,445000.0,89627,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",7578.0
+Honda City ZX,2020,849000.0,106783,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",14457.0
+Ford EcoSport Titanium 1.5 TDCi (Opt),2015,459000.0,143979,diesel,manual,TN14,3,"Nexus Vijaya Mall, Vadapalani",8354.0
+Renault Kwid RXT,2016,277000.0,80414,petrol,manual,TS07,1,"D-Mart, Madhapur",4717.0
+Mahindra XUV500 W7 AT,2019,1123023.0,94878,diesel,automatic,TS13,1,"Forum Sujana Mall, KPHB",20071.0
+Hyundai Xcent SX,2019,462000.0,96090,petrol,manual,TN77,1,"The Ark, OMR, Sholinganallur",7375.0
+Ford Figo Aspire Trend 1.5 TDCi,2019,539000.0,57294,diesel,manual,TN64,1,"Nexus Vijaya Mall, Vadapalani",8605.0
+Kia Sonet HTX Plus 1.5,2021,1067000.0,41826,diesel,manual,TS08,1,"Forum Sujana Mall, KPHB",18170.0
+Kia Sonet GTX Plus 1.5 AT,2021,1140148.0,89490,diesel,automatic,TS07,1,"D-Mart, Madhapur",19416.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2017,432000.0,42836,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",7356.0
+Tata Nexon XMA Plus (S),2023,990000.0,31709,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",16859.0
+Maruti Suzuki Celerio VXI (O) AMT,2017,392000.0,58895,petrol,automatic,TS08,1,"D-Mart, Madhapur",6675.0
+Honda Amaze 1.2 S i-VTEC,2018,539000.0,35020,petrol,manual,TN22,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",9178.0
+Hyundai Elite i20 Sportz 1.2,2018,547000.0,42351,petrol,manual,TN07,2,"The Ark, OMR, Sholinganallur",9315.0
+Maruti Suzuki S-Cross Zeta AT,2021,929000.0,30836,petrol,automatic,TS13,1,"DSL Virtue Mall, Uppal",15820.0
+Hyundai i10 Sportz 1.1 Petrol,2014,350000.0,46866,petrol,manual,TS09,1,"D-Mart, Madhapur",7511.0
+Hyundai Elite i20 Asta CVT,2018,649000.0,48960,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",11052.0
+Maruti Suzuki Swift VXI,2014,395000.0,105101,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8477.0
+Renault Triber RXT AMT,2020,558000.0,45560,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",9502.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2014,358000.0,75051,petrol,automatic,TN10,3,"Nexus Vijaya Mall, Vadapalani",7683.0
+Honda Amaze 1.2 VX AT i-VTEC,2013,417000.0,67689,petrol,automatic,TN09,2,"Nexus Vijaya Mall, Vadapalani",11240.0
+Nissan Sunny XL Diesel,2012,312000.0,126422,diesel,manual,AP28,1,"D-Mart, Madhapur",11124.0
+Renault Kwid 1.0 RXT AMT Opt,2018,328000.0,59017,petrol,automatic,TN23,2,"Nexus Vijaya Mall, Vadapalani",5585.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2017,768000.0,121853,petrol,automatic,TN23,1,"Nexus Vijaya Mall, Vadapalani",13078.0
+Maruti Suzuki Celerio VXI AMT,2016,419000.0,15583,petrol,automatic,AP31,1,"Phoenix Trivium, Hafeezpet",7135.0
+Kia Seltos HTX IVT G,2020,1097728.0,42383,petrol,automatic,TN07,2,"Nexus Vijaya Mall, Vadapalani",18693.0
+Renault Kwid CLIMBER 1.0 Opt,2021,446000.0,34450,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",7595.0
+Maruti Suzuki Baleno Zeta Automatic,2021,738000.0,28645,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",12567.0
+Honda Jazz V CVT,2016,542000.0,78697,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",8653.0
+Tata Tiago NRG XZ AMT,2023,712000.0,17348,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",12124.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,580000.0,53944,petrol,automatic,TN03,1,"Nexus Vijaya Mall, Vadapalani",9877.0
+Honda Jazz ZX,2022,768000.0,43556,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",12261.0
+Hyundai Verna 1.4 VTVT EX,2018,755000.0,23371,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",12857.0
+Hyundai Elite i20 Asta 1.4 CRDI (O),2016,514000.0,105018,diesel,manual,TN14,2,"Nexus Vijaya Mall, Vadapalani",8753.0
+Hyundai Creta 1.6 SX Plus Auto,2016,850000.0,120913,diesel,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",14475.0
+Maruti Suzuki Wagon R 1.0 LXI,2010,210000.0,51557,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",
+Ford EcoSport Ambiente 1.5 TDCi,2015,499000.0,108183,diesel,manual,TS10,1,"DSL Virtue Mall, Uppal",9083.0
+Kia Sonet GTX Plus 1.0 iMT,2020,902000.0,104133,petrol,manual,TN81,1,"Nexus Vijaya Mall, Vadapalani",15360.0
+Hyundai Elite i20 Asta 1.2,2015,474000.0,131830,petrol,manual,TN11,1,"The Ark, OMR, Sholinganallur",8627.0
+Maruti Suzuki Baleno Alpha 1.2,2017,493000.0,80234,petrol,manual,TN12,2,"The Ark, OMR, Sholinganallur",8395.0
+Renault Duster 85 PS RXL EXPLORE,2016,572000.0,116749,diesel,manual,TS10,1,"DSL Virtue Mall, Uppal",9740.0
+Maruti Suzuki Dzire VDi,2018,668000.0,74759,diesel,manual,AP21,1,"Phoenix Trivium, Hafeezpet",11375.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,443000.0,41782,petrol,automatic,TN04,2,"The Ark, OMR, Sholinganallur",8063.0
+Maruti Suzuki Baleno Alpha Petrol,2023,878000.0,16873,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",14951.0
+Tata Altroz XZ Plus 1.2 Turbo DT,2021,726000.0,47370,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",12363.0
+Mahindra Thar LX 4 STR Hard Top Petrol AT 4WD,2021,1290585.0,29533,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",21977.0
+Maruti Suzuki Baleno Zeta AT Petrol,2017,640000.0,29698,petrol,automatic,TS10,1,"D-Mart, Madhapur",10898.0
+Tata Tigor XZA Plus ICNG,2024,831000.0,2201,petrol+cng,automatic,TN10,2,"Nexus Vijaya Mall, Vadapalani",14151.0
+Maruti Suzuki Ignis Alpha AMT Petrol,2018,540000.0,20268,petrol,automatic,TN38,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",9195.0
+Maruti Suzuki S-Presso VXi Plus AMT,2022,512000.0,16197,petrol,automatic,AP39,1,"DSL Virtue Mall, Uppal",8719.0
+Maruti Suzuki Wagon R 1.0 VXI CNG,2022,546000.0,45063,petrol+cng,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",9298.0
+Renault Triber RXZ AMT,2020,561000.0,75438,petrol,automatic,TS08,2,"DSL Virtue Mall, Uppal",9553.0
+Maruti Suzuki Swift Dzire ZXI,2012,429000.0,45241,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",16316.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,274000.0,47695,petrol,manual,AP28,1,"DSL Virtue Mall, Uppal",19578.0
+Honda Amaze 1.2 VX i-VTEC,2014,359000.0,120182,petrol,manual,TS07,3,"Phoenix Trivium, Hafeezpet",7704.0
+Ford EcoSport Titanium 1.5 TDCi,2015,472000.0,144427,diesel,manual,TS07,2,"Phoenix Trivium, Hafeezpet",8591.0
+Hyundai i20 Active 1.4 SX,2016,548000.0,140200,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",9332.0
+Hyundai Grand i10 Sportz (O) AT 1.2 Kappa VTVT,2017,453000.0,105299,petrol,automatic,TN12,1,"Nexus Vijaya Mall, Vadapalani",7714.0
+Maruti Suzuki Celerio ZXI (O) AMT,2018,461000.0,46888,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",7850.0
+Hyundai New Santro 1.1 Asta MT,2018,447000.0,47053,petrol,manual,TN43,1,"The Ark, OMR, Sholinganallur",7136.0
+Hyundai i20 Active 1.2 SX,2018,629000.0,52820,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",10711.0
+Hyundai Venue SX 1.0  Turbo,2021,844000.0,40899,petrol,manual,TN11,1,"The Ark, OMR, Sholinganallur",14372.0
+Maruti Suzuki Ciaz Alpha Petrol,2021,849000.0,16340,petrol,manual,TS11,2,"DSL Virtue Mall, Uppal",14457.0
+Tata Nexon XMA AMT S,2023,924000.0,19242,petrol,automatic,TN11,1,"Nexus Vijaya Mall, Vadapalani",15735.0
+Hyundai Eon Era + SE,2018,341000.0,57327,petrol,manual,TN90,1,"Nexus Vijaya Mall, Vadapalani",5444.0
+Hyundai Elite i20 Asta (O) CVT,2019,727000.0,47406,petrol,automatic,TN01,1,"The Ark, OMR, Sholinganallur",12380.0
+Ford EcoSport Titanium 1.5L Ti-VCT AT,2017,665000.0,59258,petrol,automatic,TS08,2,"Phoenix Trivium, Hafeezpet",11324.0
+Mahindra XUV500 W7,2020,1058383.0,100480,diesel,manual,TS19,1,"Forum Sujana Mall, KPHB",18915.0
+Kia Sonet GTX Plus 1.5,2020,907000.0,113980,diesel,manual,TS31,1,"Forum Sujana Mall, KPHB",15445.0
+Maruti Suzuki S-Cross Zeta 1.3,2018,726000.0,103721,diesel,manual,TS08,2,"D-Mart, Madhapur",12363.0
+Hyundai i10 Sportz 1.2 AT Kappa2,2013,363000.0,40389,petrol,automatic,TN09,1,"The Ark, OMR, Sholinganallur",9784.0
+Honda City VX CVT,2019,764000.0,116765,petrol,automatic,TS09,2,"Phoenix Trivium, Hafeezpet",13010.0
+Hyundai Creta 1.6 SX Plus Auto,2016,829000.0,125730,diesel,automatic,TS10,1,"DSL Virtue Mall, Uppal",14117.0
+Nissan Sunny XV,2013,326000.0,73446,petrol,manual,AP40,2,"Phoenix Trivium, Hafeezpet",8238.0
+Renault Kwid 1.0 RXT AMT,2017,343000.0,79270,petrol,automatic,TN02,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",5841.0
+Maruti Suzuki Swift Dzire VDI (O),2015,485000.0,89166,diesel,manual,AP35,1,"DSL Virtue Mall, Uppal",8828.0
+Kia Sonet GTX Plus 1.5,2021,1139138.0,24395,diesel,manual,TN09,1,"The Ark, OMR, Sholinganallur",19398.0
+Skoda Rapid Elegance Diesel MT,2015,544000.0,81783,diesel,manual,TN22,1,"The Ark, OMR, Sholinganallur",9283.0
+Renault Kwid CLIMBER 1.0 Opt,2020,397000.0,47726,petrol,manual,TS06,1,"Phoenix Trivium, Hafeezpet",6760.0
+Tata Nexon XZA Plus Dualtone Roof AMT S,2022,1095753.0,23970,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",18660.0
+Hyundai Verna SX Petrol,2021,974000.0,46280,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",16586.0
+Datsun Go Plus T,2015,314000.0,25603,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",
+Renault Kwid RXT 1.0 SCE Special,2017,341000.0,35339,petrol,manual,TS07,1,"D-Mart, Madhapur",5807.0
+Renault Kwid RXL,2019,343000.0,32844,petrol,manual,TS09,1,"DSL Virtue Mall, Uppal",5841.0
+Volkswagen Vento 1.6L Highline Diesel,2013,421000.0,102680,diesel,manual,AP29,1,"DSL Virtue Mall, Uppal",10638.0
+MG Motors Hector Plus Sharp 2.0 Diesel Turbo MT 6-STR,2021,1391585.0,86805,diesel,manual,TS15,2,"Forum Sujana Mall, KPHB",23697.0
+Maruti Suzuki Alto K10 VXi,2015,247000.0,94452,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",4496.0
+Renault Kwid RXT,2016,285000.0,43497,petrol,manual,TN85,2,"Nexus Vijaya Mall, Vadapalani",4853.0
+Volkswagen Vento Highline 1.0L TSI,2020,697000.0,76413,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",11127.0
+Tata Tiago Revotron XZA AMT,2018,412000.0,43075,petrol,automatic,TN01,3,"The Ark, OMR, Sholinganallur",7016.0
+Maruti Suzuki S-Presso VXI Plus,2021,406000.0,18002,petrol,manual,TS15,2,"DSL Virtue Mall, Uppal",6913.0
+Nissan Micra XV CVT,2013,345000.0,66084,petrol,automatic,TN04,1,"Nexus Vijaya Mall, Vadapalani",8718.0
+Renault Kwid RXL,2019,320000.0,55621,petrol,manual,TS30,1,"D-Mart, Madhapur",5449.0
+Honda City VX,2018,797000.0,25676,petrol,manual,TS10,1,"D-Mart, Madhapur",13572.0
+Maruti Suzuki Celerio ZXI,2022,512000.0,35605,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",8719.0
+Mahindra KUV100 NXT K6+ 6 STR,2018,487000.0,28320,petrol,manual,TN09,1,"Nexus Vijaya Mall, Vadapalani",8293.0
+Honda Brio VX AT,2018,539000.0,44297,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",8605.0
+Hyundai Creta 1.6 SX Plus Petrol,2016,795000.0,79630,petrol,manual,TS08,1,"D-Mart, Madhapur",13538.0
+Renault Kiger RXZ AMT Dual Tone,2022,760000.0,28154,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",12942.0
+Maruti Suzuki Baleno Alpha AMT Petrol,2023,890000.0,32779,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",15156.0
+Tata Nexon XZA+ LUXS Kaziranga AMT,2023,1111955.0,11749,petrol,automatic,TS07,2,"Forum Sujana Mall, KPHB",19416.0
+Maruti Suzuki Alto 800 Lxi,2012,197000.0,59899,petrol,manual,AP07,2,"DSL Virtue Mall, Uppal",7641.0
+Honda City VX CVT,2017,718000.0,59008,petrol,automatic,TN22,2,"The Ark, OMR, Sholinganallur",12227.0
+Maruti Suzuki Eeco 5 STR AC (O),2022,517000.0,17622,petrol,manual,TN22,1,"The Ark, OMR, Sholinganallur",8253.0
+Hyundai i10 Sportz 1.1 Petrol,2014,321000.0,57957,petrol,manual,TN19,2,"Nexus Vijaya Mall, Vadapalani",6889.0
+Maruti Suzuki Swift VXI,2011,283000.0,83586,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",20221.0
+Hyundai i10 Magna 1.2,2010,210000.0,72956,petrol,manual,AP09,1,"D-Mart, Madhapur",
+Maruti Suzuki Alto 800 VXi,2019,304000.0,91915,petrol,manual,TS34,1,"D-Mart, Madhapur",5433.0
+Hyundai Eon Magna +,2016,262000.0,77255,petrol,manual,AP26,1,"D-Mart, Madhapur",4182.0
+Maruti Suzuki S-Presso VXI Plus,2021,441000.0,28273,petrol,manual,TN06,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7509.0
+Tata Altroz XT 1.5,2022,727000.0,25612,diesel,manual,TN84,1,"The Ark, OMR, Sholinganallur",12380.0
+Tata Tiago Revotron XZ Plus,2020,521000.0,41010,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",8872.0
+Volkswagen Ameo Comfortline 1.2L (P),2017,455000.0,68486,petrol,manual,TN20,1,"Nexus Vijaya Mall, Vadapalani",7264.0
+Tata Punch Creative AMT Dual Tone,2022,841000.0,11396,petrol,automatic,TN85,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",14321.0
+Ford EcoSport Titanium 1.5L Ti-VCT,2019,719000.0,53226,petrol,manual,TN72,1,"Nexus Vijaya Mall, Vadapalani",12244.0
+Hyundai Elite i20 Asta 1.2 (O),2017,525000.0,81578,petrol,manual,TN12,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8940.0
+Hyundai i20 Active 1.2 SX,2018,624000.0,81396,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",10626.0
+Renault Kwid CLIMBER 1.0 AMT Opt,2022,519000.0,14489,petrol,automatic,TS11,1,"DSL Virtue Mall, Uppal",8838.0
+Hyundai i10 Sportz 1.2,2010,198000.0,89827,petrol,manual,AP05,2,"Phoenix Trivium, Hafeezpet",
+Honda City V,2015,474000.0,107870,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",8627.0
+Volkswagen Polo Comfortline 1.2L (P),2012,373000.0,34397,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",13299.0
+Maruti Suzuki Swift VDi,2017,494000.0,110275,diesel,manual,TS15,1,"D-Mart, Madhapur",8412.0
+Volkswagen Ameo Comfortline 1.5L (D),2016,445000.0,95289,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",7104.0
+Maruti Suzuki Swift Dzire VDI,2012,432000.0,104438,diesel,manual,TN18,1,"Nexus Vijaya Mall, Vadapalani",16430.0
+Maruti Suzuki Dzire ZDi Plus AMT,2017,568000.0,114545,diesel,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",9672.0
+Hyundai New Santro 1.1 Asta AMT,2020,451000.0,79702,petrol,automatic,TN38,2,"Nexus Vijaya Mall, Vadapalani",7200.0
+Ford Freestyle Titanium Plus 1.2 Ti-VCT,2021,607000.0,43663,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",10336.0
+Hyundai Verna 1.6 VTVT SX,2019,878000.0,27761,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",14951.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2016,882000.0,79958,petrol,automatic,TS09,1,"DSL Virtue Mall, Uppal",15019.0
+Hyundai Elite i20 Sportz Plus 1.2,2020,630000.0,40731,petrol,manual,TN07,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",10728.0
+Toyota Etios VD,2016,698000.0,80503,diesel,manual,TN02,1,"The Ark, OMR, Sholinganallur",11143.0
+Hyundai Creta S Diesel,2020,1158328.0,60203,diesel,manual,TN04,1,"The Ark, OMR, Sholinganallur",19725.0
+MG Motors Hector Sharp 1.5 Petrol Turbo Hybrid MT,2021,1342148.0,5563,petrol,manual,TN99,2,"Nexus Vijaya Mall, Vadapalani",22855.0
+Renault Kwid 1.0L RXT (O) AMT SCE,2020,436000.0,37016,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",7424.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,559000.0,26103,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",9519.0
+Ford EcoSport Trend 1.5L TDCi,2017,552000.0,107974,diesel,manual,TS09,2,"D-Mart, Madhapur",9400.0
+Kia Seltos GTX Plus AT D,2022,1492683.0,50342,diesel,automatic,TN11,2,"Nexus Vijaya Mall, Vadapalani",25419.0
+Ford EcoSport Titanium 1.5L Ti-VCT AT,2016,612000.0,131499,petrol,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",10422.0
+Renault Triber RXZ AMT,2022,674914.0,35822,petrol,automatic,TN99,2,"The Ark, OMR, Sholinganallur",11493.0
+Maruti Suzuki Ciaz Zeta 1.4 AT,2018,642000.0,95883,petrol,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",10932.0
+Toyota Etios G,2011,306000.0,69866,petrol,manual,AP10,1,"DSL Virtue Mall, Uppal",20498.0
+Tata Tiago Revotron XZ Plus,2019,443000.0,118348,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",7544.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2020,561000.0,22280,petrol,manual,TN18,1,"Nexus Vijaya Mall, Vadapalani",9553.0
+Ford EcoSport Trend 1.5 TDCi,2015,528000.0,84492,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",9610.0
+Kia Seltos HTK Plus G,2020,1003000.0,55941,petrol,manual,TN05,1,"Nexus Vijaya Mall, Vadapalani",17080.0
+Honda WR-V i-DTEC VX,2021,928000.0,62116,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",15803.0
+Maruti Suzuki Eeco AC 5 STR,2021,489000.0,12048,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",7806.0
+Tata Tiago NRG XZ,2022,550000.0,75349,petrol,manual,TN45,1,"The Ark, OMR, Sholinganallur",9366.0
+Hyundai Xcent SX 1.2,2016,435000.0,57490,petrol,manual,AP31,2,"D-Mart, Madhapur",6944.0
+Honda City ZX Petrol,2021,1069493.0,68192,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",18212.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2020,868000.0,57388,petrol,automatic,TN13,1,"Nexus Vijaya Mall, Vadapalani",14781.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2019,770000.0,47604,petrol,automatic,TN14,2,"Nexus Vijaya Mall, Vadapalani",13112.0
+Hyundai i20 Sportz 1.4 CRDI,2012,343000.0,104410,diesel,manual,AP28,2,"DSL Virtue Mall, Uppal",13045.0
+Maruti Suzuki Swift Dzire ZDI,2013,525000.0,71191,diesel,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",14151.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2018,444000.0,27303,petrol,manual,TN23,3,"Nexus Vijaya Mall, Vadapalani",7561.0
+Hyundai Verna 1.6  VTVT  EX AT,2018,667000.0,46166,petrol,automatic,TN10,3,"Nexus Vijaya Mall, Vadapalani",11358.0
+Maruti Suzuki Wagon R 1.0 VXI,2011,257000.0,51860,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",18557.0
+Maruti Suzuki Swift Dzire ZDI,2012,481000.0,55008,diesel,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",18294.0
+Maruti Suzuki S-Cross Alpha 1.3,2018,815000.0,83851,diesel,manual,TS09,1,"Phoenix Trivium, Hafeezpet",13878.0
+Maruti Suzuki S-Cross Alpha 1.3,2015,568000.0,120408,diesel,manual,TN37,1,"Nexus Vijaya Mall, Vadapalani",10338.0
+Kia Sonet GTX Plus 1.0 DCT,2023,1251971.0,44570,petrol,automatic,TN13,1,"The Ark, OMR, Sholinganallur",21320.0
+Tata Altroz XZ Plus 1.2,2022,710000.0,14840,petrol,manual,TN05,2,"The Ark, OMR, Sholinganallur",12090.0
+Maruti Suzuki Swift VXI (O),2017,478000.0,68354,petrol,manual,AP05,1,"DSL Virtue Mall, Uppal",8140.0
+Maruti Suzuki Baleno Alpha 1.2,2018,645000.0,51887,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",10983.0
+Maruti Suzuki Ciaz Alpha 1.3 Diesel,2018,712000.0,83487,diesel,manual,TS13,1,"Phoenix Trivium, Hafeezpet",12124.0
+Renault Kwid RXT,2015,266000.0,85355,petrol,manual,TN11,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",4841.0
+Renault Kwid 1.0 RXT Opt,2021,418000.0,28569,petrol,manual,TN85,1,"The Ark, OMR, Sholinganallur",7118.0
+Tata Altroz XZA+ Dark Edition,2022,778000.0,58492,petrol,automatic,TS09,1,"DSL Virtue Mall, Uppal",13248.0
+Hyundai Grand i10 Sportz (O) AT 1.2 Kappa VTVT,2017,499000.0,40410,petrol,automatic,TS08,2,"Phoenix Trivium, Hafeezpet",8497.0
+Hyundai New Santro 1.1 Sportz AMT,2019,442000.0,104050,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",7056.0
+Honda Amaze 1.2 VX AT i-VTEC,2014,392000.0,73887,petrol,automatic,TN10,3,"The Ark, OMR, Sholinganallur",8413.0
+Volkswagen Vento 1.5L Highline Diesel AT,2016,605000.0,106506,diesel,automatic,TS02,2,"DSL Virtue Mall, Uppal",9658.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2018,460000.0,61848,petrol,manual,TS09,2,"D-Mart, Madhapur",7833.0
+Nissan Micra XV CVT,2015,376000.0,47733,petrol,automatic,TN07,2,"The Ark, OMR, Sholinganallur",6416.0
+Hyundai i10 Magna 1.2 Petrol,2011,274000.0,55465,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",19578.0
+Maruti Suzuki Alto 800 Lxi,2013,233000.0,31805,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",6461.0
+Kia Seltos GTX Plus AT D,2020,1352248.0,84244,diesel,automatic,TN02,1,"The Ark, OMR, Sholinganallur",23027.0
+Maruti Suzuki Dzire VDi AMT,2018,618000.0,87626,diesel,automatic,TN03,1,"Nexus Vijaya Mall, Vadapalani",10524.0
+Maruti Suzuki Swift Dzire VXI,2015,449000.0,56779,petrol,manual,AP16,1,"Phoenix Trivium, Hafeezpet",8172.0
+Maruti Suzuki Swift VXI,2014,402000.0,52638,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",8627.0
+Maruti Suzuki Swift VXI,2015,410000.0,81899,petrol,manual,AP05,1,"DSL Virtue Mall, Uppal",7463.0
+Hyundai i20 Active 1.2 SX,2018,627000.0,59772,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",10677.0
+Maruti Suzuki Vitara Brezza ZDi,2016,692000.0,55322,diesel,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",11784.0
+Hyundai Grand i10 Nios Sportz 1.2,2024,724000.0,6549,petrol,manual,TN11,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",12329.0
+Tata Tigor Revotron XZA plus AMT,2023,748000.0,36657,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",12738.0
+Maruti Suzuki Alto 800 LXI (O),2016,268000.0,53747,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",4789.0
+Hyundai New i20 Asta 1.0 Turbo IMT,2021,714000.0,99932,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",12159.0
+Maruti Suzuki Ritz Vxi BS-IV,2014,308000.0,109404,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",6197.0
+Nissan Micra XV Petrol,2011,258000.0,74004,petrol,manual,TN06,2,"Nexus Vijaya Mall, Vadapalani",17282.0
+Hyundai Elite i20 Asta 1.2 (O),2016,497000.0,136332,petrol,manual,TN30,1,"The Ark, OMR, Sholinganallur",8463.0
+Honda Amaze 1.2 VX i-VTEC,2013,369000.0,123656,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",9946.0
+Maruti Suzuki Dzire ZDi Plus AMT,2017,639000.0,93806,diesel,automatic,TN85,1,"The Ark, OMR, Sholinganallur",10881.0
+Maruti Suzuki Ritz Vdi BS-IV,2012,289000.0,148958,diesel,manual,TN02,1,"The Ark, OMR, Sholinganallur",10304.0
+Maruti Suzuki Alto 800 Lxi,2014,223000.0,69198,petrol,manual,TS07,2,"D-Mart, Madhapur",4965.0
+Maruti Suzuki Ciaz Alpha Petrol,2022,959000.0,22794,petrol,manual,TS07,1,"D-Mart, Madhapur",16331.0
+Tata Nexon XZA Plus Premium Dark Edition AMT,2022,1069448.0,37344,petrol,automatic,TS08,1,"Forum Sujana Mall, KPHB",18212.0
+Hyundai Elite i20 Asta 1.2,2017,619000.0,49275,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",10541.0
+Kia Sonet GTX Plus 1.5 AT,2021,1189638.0,56520,diesel,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",20258.0
+Renault Triber RXZ AMT,2022,721000.0,43101,petrol,automatic,TN68,1,"Nexus Vijaya Mall, Vadapalani",12278.0
+Maruti Suzuki Wagon R 1.0 VXI,2015,338000.0,43957,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",6432.0
+Renault Triber RXZ AMT,2021,642000.0,29753,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",10932.0
+Renault Kwid RXL Anniversary Edition,2017,291000.0,50184,petrol,manual,AP16,1,"DSL Virtue Mall, Uppal",4955.0
+Hyundai Venue SX 1.0 (O) Turbo iMT,2020,858000.0,27738,petrol,manual,AP39,2,"Forum Sujana Mall, KPHB",14611.0
+Hyundai Eon Era + (O),2016,256000.0,83014,petrol,manual,TN11,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",4087.0
+Maruti Suzuki Alto 800 VXi,2016,274000.0,44375,petrol,manual,TS07,2,"D-Mart, Madhapur",4897.0
+Maruti Suzuki Alto 800 Lxi,2014,233000.0,79626,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",5712.0
+Honda Jazz VX Diesel,2016,490000.0,110238,diesel,manual,TN14,2,"Nexus Vijaya Mall, Vadapalani",7822.0
+Renault Kwid 1.0 RXT AMT,2018,331000.0,91317,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",5636.0
+Maruti Suzuki Ciaz ZXI+,2016,543000.0,122944,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",9246.0
+Hyundai Elite i20 Asta 1.2,2016,491000.0,105457,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",8361.0
+Hyundai i20 Active 1.4 SX,2015,523000.0,121036,diesel,manual,AP21,2,"Phoenix Trivium, Hafeezpet",9519.0
+Renault Triber RXZ,2022,694000.0,24098,petrol,manual,TN19,1,"The Ark, OMR, Sholinganallur",11818.0
+Tata Nexon XZ Plus S,2023,1042223.0,14206,petrol,manual,TN18,1,"Nexus Vijaya Mall, Vadapalani",17748.0
+Hyundai Eon Sportz,2018,364000.0,30478,petrol,manual,TN18,2,"Nexus Vijaya Mall, Vadapalani",5811.0
+Renault Triber RXZ AMT,2020,652000.0,25041,petrol,automatic,TN18,1,"Nexus Vijaya Mall, Vadapalani",12278.0
+Maruti Suzuki Dzire ZXI,2021,689000.0,23874,petrol,manual,TN20,1,"The Ark, OMR, Sholinganallur",11733.0
+Hyundai Verna SX Opt Petrol,2022,1260045.0,22927,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",21457.0
+Ford Freestyle Titanium Plus 1.2 Ti-VCT,2021,640000.0,13514,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",10898.0
+Maruti Suzuki Celerio ZXI Plus,2023,598000.0,21438,petrol,manual,TS36,1,"Phoenix Trivium, Hafeezpet",10183.0
+Tata Nexon XZA Plus Dual Tone Roof AMT Petrol,2018,768000.0,71175,petrol,automatic,TS06,1,"Phoenix Trivium, Hafeezpet",13078.0
+Hyundai Elite i20 Asta 1.4 CRDI,2014,533000.0,135832,diesel,manual,TS08,1,"D-Mart, Madhapur",11439.0
+Honda Amaze 1.2L VX CVT,2016,454000.0,92016,petrol,automatic,TN19,1,"Nexus Vijaya Mall, Vadapalani",7731.0
+Maruti Suzuki Swift VDi,2014,425000.0,102308,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",9121.0
+Ford Figo Duratorq Diesel ZXI 1.4,2013,270000.0,100429,diesel,manual,AP29,1,"Phoenix Trivium, Hafeezpet",
+Honda City S,2014,405000.0,112701,petrol,manual,TS10,2,"Phoenix Trivium, Hafeezpet",8692.0
+Maruti Suzuki Dzire ZDi Plus AMT,2017,608000.0,102452,diesel,automatic,TN85,1,"Nexus Vijaya Mall, Vadapalani",10353.0
+Maruti Suzuki Alto 800 VXi,2016,277000.0,44678,petrol,manual,TN13,2,"Nexus Vijaya Mall, Vadapalani",4950.0
+Tata Nexon XZA Plus AMT Diesel,2018,752000.0,102867,diesel,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",12806.0
+Skoda Slavia Ambition 1.0L TSI MT,2022,1071484.0,42775,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",18246.0
+Maruti Suzuki Dzire VDi AMT,2019,689000.0,84845,diesel,automatic,TN48,1,"The Ark, OMR, Sholinganallur",11733.0
+Tata Tiago NRG XZ,2023,633000.0,26363,petrol,manual,TS08,1,"D-Mart, Madhapur",10779.0
+Ford EcoSport Trend 1.5L TDCi,2021,797000.0,85489,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",13572.0
+Hyundai Grand i10 Sportz (O) 1.2 kappa VTVT,2017,479000.0,48276,petrol,manual,TN45,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8157.0
+Tata Zest XM Petrol,2017,475000.0,33684,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",8088.0
+Hyundai Elite i20 Asta 1.4 CRDI (O),2019,659000.0,61003,diesel,manual,TN36,2,"Nexus Vijaya Mall, Vadapalani",11222.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,556000.0,74441,petrol,automatic,TN85,1,"The Ark, OMR, Sholinganallur",9468.0
+Maruti Suzuki Dzire ZDi Plus AMT,2017,678000.0,47565,diesel,automatic,TN19,1,"Nexus Vijaya Mall, Vadapalani",11545.0
+Maruti Suzuki Alto K10 VXi,2016,268000.0,56267,petrol,manual,TS08,3,"D-Mart, Madhapur",4563.0
+Kia Seltos HTX G,2021,1129045.0,100966,petrol,manual,TS15,1,"Forum Sujana Mall, KPHB",19226.0
+Maruti Suzuki Vitara Brezza ZDi,2019,730000.0,93387,diesel,manual,TN10,1,"The Ark, OMR, Sholinganallur",12431.0
+Volkswagen Ameo 1.0 Highline Petrol,2018,498000.0,100529,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",7950.0
+Maruti Suzuki Alto K10 VXi,2017,294000.0,80245,petrol,manual,AP07,1,"D-Mart, Madhapur",5006.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2016,797000.0,48248,petrol,automatic,TS10,3,"Forum Sujana Mall, KPHB",13572.0
+Renault Duster RXS Turbo,2021,878000.0,47408,petrol,manual,TS07,1,"D-Mart, Madhapur",14951.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2017,852000.0,91395,petrol,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",14509.0
+Maruti Suzuki Baleno Zeta AT Petrol,2017,577000.0,74897,petrol,automatic,TN10,1,"The Ark, OMR, Sholinganallur",9825.0
+Tata Nexon XMA Plus (S),2022,795000.0,60561,petrol,automatic,TN02,1,"The Ark, OMR, Sholinganallur",13538.0
+Renault Kwid RXT,2016,309000.0,56603,petrol,manual,TN49,1,"The Ark, OMR, Sholinganallur",5262.0
+Maruti Suzuki Alto 800 Lxi,2015,259000.0,34819,petrol,manual,TS08,1,"D-Mart, Madhapur",4929.0
+Hyundai Elite i20 Asta 1.2,2017,605000.0,68626,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",10302.0
+Mahindra TUV300 T8,2016,672000.0,73075,diesel,manual,TS13,1,"Phoenix Trivium, Hafeezpet",11443.0
+Maruti Suzuki Ignis Alpha MT Petrol,2023,679000.0,19542,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",11562.0
+Maruti Suzuki Baleno Alpha Petrol,2022,795000.0,31981,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",13538.0
+Hyundai New Santro 1.1 Sportz MT,2019,459000.0,52849,petrol,manual,TN85,1,"Nexus Vijaya Mall, Vadapalani",7327.0
+Renault Kwid CLIMBER 1.0 AMT,2019,370000.0,97406,petrol,automatic,TS02,1,"Phoenix Trivium, Hafeezpet",6300.0
+Maruti Suzuki Swift ZXI,2013,427000.0,62259,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",11509.0
+Hyundai Eon Magna +,2014,271000.0,41594,petrol,manual,TS09,1,"D-Mart, Madhapur",5452.0
+Maruti Suzuki Alto 800 LXi,2017,272000.0,105630,petrol,manual,TN63,1,"Nexus Vijaya Mall, Vadapalani",4861.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,537000.0,132074,diesel,manual,TS13,2,"D-Mart, Madhapur",9774.0
+Maruti Suzuki Estilo LXI,2010,160000.0,103593,petrol,manual,AP13,1,"D-Mart, Madhapur",
+Nissan Micra Active XV Safety Pack,2016,343000.0,42053,petrol,manual,TN01,2,"Nexus Vijaya Mall, Vadapalani",5841.0
+Hyundai i10 Sportz 1.1 Petrol,2015,302000.0,92324,petrol,manual,AP35,2,"Phoenix Trivium, Hafeezpet",5497.0
+Maruti Suzuki Ignis Alpha MT Petrol,2018,535000.0,40251,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",9110.0
+Maruti Suzuki S-Presso VXI Plus,2021,462000.0,17665,petrol,manual,TN81,1,"Nexus Vijaya Mall, Vadapalani",7867.0
+Maruti Suzuki Alto K10 VXi (O),2018,337000.0,48641,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",5738.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2017,454000.0,38251,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",7731.0
+Volkswagen Polo Comfortline 1.5 (D),2015,421000.0,89791,diesel,manual,TS15,2,"DSL Virtue Mall, Uppal",7184.0
+Maruti Suzuki Wagon R 1.0 VXI,2018,386000.0,65455,petrol,manual,AP16,1,"Phoenix Trivium, Hafeezpet",6898.0
+Maruti Suzuki Alto 800 Lxi,2015,268000.0,27480,petrol,manual,AP16,1,"DSL Virtue Mall, Uppal",5100.0
+Maruti Suzuki Swift ZXI,2014,469000.0,42459,petrol,manual,TS08,1,"D-Mart, Madhapur",10065.0
+Honda Amaze 1.2 VX i-VTEC,2015,476000.0,54280,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",8664.0
+Kia Seltos HTX Plus AT Diesel DT,2020,1170955.0,120104,diesel,automatic,TN12,1,"The Ark, OMR, Sholinganallur",19940.0
+Hyundai i10 Sportz 1.2 Kappa2,2012,297000.0,62768,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",11295.0
+Honda City 1.5 V MT,2012,374000.0,75204,petrol,manual,AP29,2,"D-Mart, Madhapur",14224.0
+Maruti Suzuki Alto 800 Lxi,2013,233000.0,45698,petrol,manual,AP28,1,"D-Mart, Madhapur",6461.0
+Maruti Suzuki Alto 800 Lxi,2015,246000.0,53087,petrol,manual,TS07,2,"D-Mart, Madhapur",4681.0
+Maruti Suzuki Swift ZXI,2012,396000.0,68940,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",15061.0
+Maruti Suzuki Alto 800 LXi,2017,254000.0,43288,petrol,manual,TS13,3,"D-Mart, Madhapur",4539.0
+Volkswagen Polo Comfortline 1.2L (P),2016,417000.0,98001,petrol,manual,TN10,2,"Nexus Vijaya Mall, Vadapalani",6657.0
+Hyundai New Santro 1.1 Sportz MT,2020,467000.0,8233,petrol,manual,TN13,2,"The Ark, OMR, Sholinganallur",7455.0
+Hyundai Aura SX 1.2 (O) Petrol,2020,599000.0,66234,petrol,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",10200.0
+Maruti Suzuki Baleno Zeta AT Petrol,2018,634000.0,63680,petrol,automatic,TN01,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",10796.0
+Renault Kwid RXT 1.0 SCE Special (O),2019,321000.0,84488,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",6965.0
+Honda Amaze 1.2 VX CVT i-VTEC,2022,872000.0,5182,petrol,automatic,TN22,1,"Nexus Vijaya Mall, Vadapalani",14849.0
+Renault Kwid 1.0 RXT Opt,2019,368000.0,26264,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",6266.0
+Toyota Rumion V 1.5l Petrol MT,2023,1138128.0,29697,petrol,manual,TS30,1,"Forum Sujana Mall, KPHB",19381.0
+Maruti Suzuki Swift Dzire ZDI AMT,2016,603000.0,73029,diesel,automatic,TS07,1,"DSL Virtue Mall, Uppal",10268.0
+Tata Nexon XZ Plus Petrol,2021,812000.0,47810,petrol,manual,TN31,1,"Nexus Vijaya Mall, Vadapalani",13827.0
+Hyundai Eon Era +,2017,274000.0,99993,petrol,manual,TN30,2,"Nexus Vijaya Mall, Vadapalani",4374.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2016,392000.0,116962,petrol,manual,TS15,1,"D-Mart, Madhapur",6675.0
+Hyundai Elite i20 Asta 1.2,2017,556000.0,48132,petrol,manual,TN10,2,"The Ark, OMR, Sholinganallur",8791.0
+Maruti Suzuki Celerio ZXI (O) AMT,2017,366000.0,108475,petrol,automatic,TN11,2,"Nexus Vijaya Mall, Vadapalani",6232.0
+Renault Triber RXZ,2021,583000.0,50134,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",9928.0
+Hyundai New i20 Asta (O) 1.5 MT Diesel,2020,776000.0,111986,diesel,manual,TS08,1,"D-Mart, Madhapur",13214.0
+Maruti Suzuki Alto K10 VXi,2011,186000.0,70269,petrol,manual,AP29,1,"D-Mart, Madhapur",13290.0
+Maruti Suzuki Swift VXI,2012,338000.0,88038,petrol,manual,AP11,1,"DSL Virtue Mall, Uppal",12855.0
+Hyundai Verna SX Petrol,2021,997000.0,45538,petrol,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",16978.0
+Maruti Suzuki Swift ZXI Plus AMT,2023,839000.0,24798,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",14287.0
+Hyundai Grand i10 Nios Asta 1.2 Kappa VTVT,2022,689000.0,20119,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",11733.0
+Renault Kwid 1.0 RXT,2019,336000.0,40029,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",5721.0
+Toyota Glanza V AMT,2023,897000.0,23252,petrol,automatic,TN30,1,"The Ark, OMR, Sholinganallur",15275.0
+Kia Seltos GTX Plus DCT,2020,1311955.0,74345,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",22341.0
+Hyundai i10 Sportz 1.1 Petrol,2015,373000.0,44169,petrol,manual,TS07,1,"D-Mart, Madhapur",6789.0
+Maruti Suzuki Alto 800 LXi,2017,297000.0,22221,petrol,manual,TS11,2,"DSL Virtue Mall, Uppal",5308.0
+Hyundai Elite i20 Asta (O) CVT,2019,732000.0,44549,petrol,automatic,TN85,1,"Nexus Vijaya Mall, Vadapalani",12465.0
+Honda City V 4th Gen,2019,700000.0,105009,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",11920.0
+Renault Triber RXZ AMT,2021,578000.0,75671,petrol,automatic,TS06,2,"Phoenix Trivium, Hafeezpet",10098.0
+Honda Jazz VX Diesel,2015,489000.0,126059,diesel,manual,TN25,1,"The Ark, OMR, Sholinganallur",8344.0
+Maruti Suzuki S-Presso VXI Plus,2021,432000.0,20720,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",7356.0
+Ford Figo Duratorq Diesel Titanium 1.4,2011,222000.0,95217,diesel,manual,AP09,2,"D-Mart, Madhapur",
+Maruti Suzuki Alto 800 LXi,2017,249000.0,115924,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",4450.0
+Maruti Suzuki Swift Dzire VXI,2014,404000.0,94768,petrol,manual,TS10,1,"D-Mart, Madhapur",8670.0
+Hyundai i10 Magna 1.2,2010,225000.0,60173,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",
+Tata Tigor Revotron XZ+ CNG,2022,763000.0,20512,petrol+cng,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",12993.0
+Hyundai Elite i20 Asta 1.2,2015,520000.0,59347,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",9465.0
+Renault Kwid CLIMBER 1.0 AMT,2019,426000.0,32572,petrol,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",7254.0
+Renault Kwid Climber 1.0l SCE Petrol MT,2022,469000.0,24710,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",7986.0
+Maruti Suzuki Alto 800 LXi,2016,273000.0,43468,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",4879.0
+Skoda Kushaq Style 1.5L TSI MT,2022,1391638.0,39236,petrol,manual,TN45,1,"Nexus Vijaya Mall, Vadapalani",23698.0
+Renault Kiger RXZ 1.0 Turbo MT Dual Tone,2021,759000.0,27830,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",12925.0
+Maruti Suzuki Alto 800 LXi,2019,337000.0,35789,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",6023.0
+Maruti Suzuki Alto 800 VXi,2021,350000.0,26936,petrol,manual,AP39,1,"D-Mart, Madhapur",6255.0
+Hyundai Eon Sportz,2017,309000.0,71114,petrol,manual,TS08,1,"D-Mart, Madhapur",4933.0
+Tata Nexon XZA Plus AMT Diesel S,2020,878000.0,93824,diesel,automatic,TN12,1,"The Ark, OMR, Sholinganallur",14951.0
+Hyundai Aura SX Plus 1.2 AMT CRDI,2020,637000.0,114894,diesel,automatic,TN12,1,"The Ark, OMR, Sholinganallur",10847.0
+Maruti Suzuki Alto 800 Lxi,2014,239000.0,56891,petrol,manual,TN25,3,"The Ark, OMR, Sholinganallur",5321.0
+Ford EcoSport Titanium 1.0 Ecoboost (Opt),2013,446000.0,64955,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",12022.0
+Hyundai i10 Magna 1.2,2010,190000.0,76643,petrol,manual,AP05,2,"D-Mart, Madhapur",
+Tata Altroz XZ Plus 1.2 Dual Tone,2023,797000.0,14800,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",13572.0
+Maruti Suzuki Alto 800 Lxi,2012,206000.0,51571,petrol,manual,AP10,1,"DSL Virtue Mall, Uppal",7990.0
+Renault Kwid 1.0 RXT,2022,484000.0,7042,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",8242.0
+Maruti Suzuki Fronx Delta Plus 1.0 Turbo MT,2023,868000.0,7830,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",14781.0
+Honda WR-V VX i-VTEC,2017,645000.0,41460,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",10983.0
+Maruti Suzuki Ciaz ZXI+,2015,517000.0,71035,petrol,manual,TN91,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",9410.0
+Maruti Suzuki Alto 800 VXi,2019,332000.0,56950,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",5933.0
+Maruti Suzuki S-Cross Alpha 1.3,2019,959000.0,51356,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",16331.0
+Maruti Suzuki Baleno Zeta 1.2,2016,529000.0,54108,petrol,manual,AP31,1,"DSL Virtue Mall, Uppal",9008.0
+Maruti Suzuki Alto 800 VXi,2018,336000.0,29407,petrol,manual,AP07,1,"Phoenix Trivium, Hafeezpet",6005.0
+Renault Duster RXZ Turbo Petrol,2020,863000.0,45736,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",14696.0
+Maruti Suzuki Baleno Alpha 1.2,2017,521000.0,121064,petrol,manual,AP03,1,"Phoenix Trivium, Hafeezpet",8872.0
+Maruti Suzuki Swift LXI,2011,309000.0,63967,petrol,manual,AP29,1,"DSL Virtue Mall, Uppal",22079.0
+Honda WR-V i-DTEC VX,2017,678000.0,104827,diesel,manual,AP21,1,"Phoenix Trivium, Hafeezpet",11545.0
+Honda CR-V 2.0L 2WD AT,2014,674000.0,131684,petrol,automatic,AP28,2,"Phoenix Trivium, Hafeezpet",14465.0
+Hyundai i10 Magna 1.2 Petrol,2011,223000.0,92001,petrol,manual,AP29,2,"D-Mart, Madhapur",15934.0
+Datsun GO T,2017,275000.0,40907,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",5902.0
+Honda Amaze 1.2 SX i-VTEC,2016,434000.0,70726,petrol,manual,TS09,2,"DSL Virtue Mall, Uppal",7390.0
+Hyundai i20 Sportz 1.4 CRDI,2014,439000.0,101715,diesel,manual,AP13,1,"DSL Virtue Mall, Uppal",9421.0
+Honda Amaze 1.2 VX i-VTEC,2017,544000.0,27553,petrol,manual,TN19,1,"Nexus Vijaya Mall, Vadapalani",9264.0
+Hyundai Eon Era,2015,289000.0,48317,petrol,manual,TN59,1,"The Ark, OMR, Sholinganallur",4931.0
+Maruti Suzuki Ciaz Alpha Petrol,2022,945000.0,39439,petrol,manual,TS13,1,"DSL Virtue Mall, Uppal",16092.0
+Maruti Suzuki Celerio ZXI (O) AMT,2021,548000.0,56539,petrol,automatic,TN10,1,"The Ark, OMR, Sholinganallur",9332.0
+Renault Triber RXT AMT,2022,655000.0,43659,petrol,automatic,TS09,1,"DSL Virtue Mall, Uppal",11154.0
+Hyundai Verna SX Opt Petrol,2021,1166955.0,37328,petrol,manual,TN91,1,"Nexus Vijaya Mall, Vadapalani",19872.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2020,885000.0,43684,petrol,automatic,TN05,1,"The Ark, OMR, Sholinganallur",15071.0
+Maruti Suzuki Baleno Zeta 1.2,2016,539000.0,65857,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",9178.0
+Ford EcoSport Ambiente 1.5L TDCi,2016,567000.0,51762,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",9655.0
+Hyundai i20 Sportz 1.4 CRDI,2014,390000.0,142625,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8370.0
+Maruti Suzuki Alto 800 Vxi,2013,255000.0,35869,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",7071.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2017,391000.0,39771,petrol,manual,TS05,3,"D-Mart, Madhapur",6658.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2016,399000.0,101652,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",5970.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2016,401000.0,103816,petrol,manual,TS07,1,"D-Mart, Madhapur",6828.0
+Tata Tiago Revotron XZ Plus,2021,494000.0,117341,petrol,manual,TN64,1,"Nexus Vijaya Mall, Vadapalani",8412.0
+Maruti Suzuki Swift VDi,2013,332000.0,97173,diesel,manual,AP31,3,"Phoenix Trivium, Hafeezpet",8949.0
+Maruti Suzuki S-Cross Zeta AT,2021,815000.0,54577,petrol,automatic,AP39,1,"DSL Virtue Mall, Uppal",13878.0
+Maruti Suzuki Wagon R 1.0 VXI,2015,353000.0,62791,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",6718.0
+Maruti Suzuki Ignis Alpha MT Petrol,2017,498000.0,75393,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",8480.0
+Tata Tiago XZA Plus Dual Tone Roof AMT,2019,544000.0,55895,petrol,automatic,TN49,1,"Nexus Vijaya Mall, Vadapalani",9264.0
+Renault Kwid 1.0 RXT(O) SCE,2019,339000.0,80363,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",5772.0
+Hyundai Venue SX 1.0  Turbo,2021,818000.0,40528,petrol,manual,TN19,1,"The Ark, OMR, Sholinganallur",13930.0
+Maruti Suzuki Swift ZXI Plus,2018,622000.0,51697,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",10592.0
+Maruti Suzuki Baleno Alpha,2020,673000.0,49283,petrol,manual,TS16,1,"DSL Virtue Mall, Uppal",11460.0
+Mahindra TUV300 T8 mHAWK100,2017,685000.0,35959,diesel,manual,TS08,2,"Phoenix Trivium, Hafeezpet",11665.0
+Maruti Suzuki Alto 800 VXi,2017,316000.0,29435,petrol,manual,TN04,1,"The Ark, OMR, Sholinganallur",5647.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2020,821000.0,110389,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",13981.0
+Hyundai Xcent SX AT (O) Petrol,2014,408000.0,100939,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",8209.0
+Maruti Suzuki Vitara Brezza ZXi Plus,2022,898000.0,33254,petrol,manual,TS12,2,"Forum Sujana Mall, KPHB",15292.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2018,449000.0,67402,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",7646.0
+Hyundai Grand i10 Sportz (O) AT 1.2 Kappa VTVT,2017,409000.0,103167,petrol,automatic,TN11,2,"The Ark, OMR, Sholinganallur",6965.0
+Nissan Micra Active XV Safety Pack,2015,330000.0,64166,petrol,manual,AP21,2,"Phoenix Trivium, Hafeezpet",6006.0
+Hyundai i10 Magna 1.2,2010,195000.0,101677,petrol,manual,AP11,2,"D-Mart, Madhapur",
+Hyundai Eon Magna +,2018,347000.0,49915,petrol,manual,TN10,2,"Nexus Vijaya Mall, Vadapalani",5539.0
+Hyundai i20 N Line N8 1.0 Turbo iMT,2022,960000.0,12527,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",16348.0
+Maruti Suzuki Ciaz ZXi,2016,561000.0,65451,petrol,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",9553.0
+Maruti Suzuki Celerio ZXI,2021,451000.0,58159,petrol,manual,TS12,1,"Phoenix Trivium, Hafeezpet",7680.0
+Hyundai Elite i20 Sportz 1.2,2017,560000.0,68895,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",9536.0
+Hyundai Creta 1.6 SX AT VTVT,2018,1042125.0,81881,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",17746.0
+Maruti Suzuki Wagon R 1.0 VXI,2014,302000.0,59672,petrol,manual,TS07,2,"D-Mart, Madhapur",6723.0
+Honda Brio S(O)MT,2018,459000.0,41888,petrol,manual,TS15,1,"Phoenix Trivium, Hafeezpet",7327.0
+Renault Kwid Climber 1.0l SCE Petrol MT Dual Tone,2023,522000.0,18956,petrol,manual,TN73,1,"The Ark, OMR, Sholinganallur",8889.0
+Tata Tigor Revotron XZA plus AMT,2022,701000.0,30634,petrol,automatic,TN06,1,"Nexus Vijaya Mall, Vadapalani",11937.0
+Hyundai New Santro 1.1 Sportz CNG,2019,442000.0,45842,petrol+cng,manual,TS02,2,"Phoenix Trivium, Hafeezpet",7056.0
+Maruti Suzuki Ritz Vxi BS-IV,2014,281000.0,105641,petrol,manual,TS09,2,"Phoenix Trivium, Hafeezpet",5653.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2018,413000.0,93779,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",7033.0
+Tata Zest XT Petrol,2015,363000.0,96553,petrol,manual,TN19,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6607.0
+Maruti Suzuki Swift VXI,2013,375000.0,74677,petrol,manual,AP28,1,"DSL Virtue Mall, Uppal",10108.0
+Honda Amaze 1.2 VX AT i-VTEC,2014,422000.0,85151,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",9056.0
+Maruti Suzuki Alto 800 Vxi,2014,224000.0,67413,petrol,manual,AP13,2,"Phoenix Trivium, Hafeezpet",4987.0
+Honda Amaze 1.2 VX i-VTEC,2015,424000.0,93943,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",7717.0
+Volkswagen Vento Highline 1.0L TSI,2021,775000.0,61400,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",11127.0
+Kia Seltos GTX Plus AT D,2022,1698723.0,38804,diesel,automatic,TS08,1,"Forum Sujana Mall, KPHB",28928.0
+Hyundai Venue SX 1.0  Turbo,2021,824000.0,42989,petrol,manual,AP39,1,"Forum Sujana Mall, KPHB",14032.0
+Maruti Suzuki Dzire VDi AMT,2018,674000.0,45156,diesel,automatic,TS08,1,"D-Mart, Madhapur",11477.0
+Renault Kwid 1.0 RXT SCE,2023,491000.0,13618,petrol,manual,TN23,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8361.0
+Renault Kwid 1.0 RXT AMT SCE,2020,429000.0,27247,petrol,automatic,TN12,1,"Nexus Vijaya Mall, Vadapalani",7305.0
+Hyundai Eon Era + (O),2018,331000.0,17675,petrol,manual,TN14,2,"The Ark, OMR, Sholinganallur",5284.0
+Hyundai Verna 1.6 VTVT SX + AT,2019,895000.0,67128,petrol,automatic,TN09,1,"The Ark, OMR, Sholinganallur",15241.0
+Maruti Suzuki Alto 800 Vxi,2015,298000.0,33184,petrol,manual,TN30,1,"The Ark, OMR, Sholinganallur",5671.0
+Maruti Suzuki Alto 800 VXi (O),2017,281000.0,60689,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",5022.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,394000.0,105852,petrol,automatic,TN07,2,"Nexus Vijaya Mall, Vadapalani",7171.0
+Maruti Suzuki Alto K10 VXi,2015,265000.0,53735,petrol,manual,AP31,2,"DSL Virtue Mall, Uppal",4823.0
+Ford Figo Duratorq Diesel Titanium 1.4,2012,232000.0,101858,diesel,manual,AP29,1,"Phoenix Trivium, Hafeezpet",
+Volkswagen Polo Comfortline 1.2 (D),2013,358000.0,104436,diesel,manual,AP10,1,"D-Mart, Madhapur",9046.0
+Hyundai Verna SX Opt Petrol,2021,1012967.0,90984,petrol,manual,TN13,1,"The Ark, OMR, Sholinganallur",17250.0
+Maruti Suzuki Ciaz Alpha 1.4 AT,2018,697000.0,110821,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",11869.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,422000.0,66173,petrol,automatic,TS09,3,"DSL Virtue Mall, Uppal",7681.0
+Renault Kwid 1.0 RXT AMT Opt,2019,398000.0,26867,petrol,automatic,TN11,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6777.0
+Maruti Suzuki Grand Vitara Alpha Smart Hybrid AllGrip,2022,1513000.0,25218,petrol,manual,TN04,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",25765.0
+Tata Tiago NRG XZ,2022,619000.0,13103,petrol,manual,TN46,1,"The Ark, OMR, Sholinganallur",10541.0
+Honda Jazz V CVT Petrol,2019,608000.0,41307,petrol,automatic,TN14,2,"Nexus Vijaya Mall, Vadapalani",9706.0
+Kia Sonet GTX Plus 1.0 DCT,2020,978000.0,33922,petrol,automatic,TN14,2,"Nexus Vijaya Mall, Vadapalani",16654.0
+Tata Tigor Revotron XZ+,2021,651000.0,23765,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",11086.0
+Maruti Suzuki S-Presso VXI Plus,2022,453000.0,31790,petrol,manual,TS09,1,"D-Mart, Madhapur",7918.0
+Maruti Suzuki Celerio ZXI Plus,2022,587000.0,10415,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",9996.0
+Hyundai Elite i20 Asta 1.4 CRDI (O),2018,707000.0,65934,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",12039.0
+Volkswagen Polo Trendline 1.0 (P),2020,541000.0,124442,petrol,manual,TN06,1,"The Ark, OMR, Sholinganallur",8637.0
+Hyundai i10 Sportz 1.1 Petrol + CNG (Outside Fitted),2015,325000.0,93902,petrol+cng,manual,AP05,1,"DSL Virtue Mall, Uppal",5915.0
+Maruti Suzuki Dzire ZXi AMT,2018,567000.0,116800,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",9655.0
+Maruti Suzuki Ignis Zeta MT Petrol,2017,418000.0,121365,petrol,manual,TN22,1,"The Ark, OMR, Sholinganallur",7118.0
+Hyundai i10 Magna 1.2 Petrol,2011,261000.0,80302,petrol,manual,TN22,1,"Nexus Vijaya Mall, Vadapalani",18649.0
+Volkswagen Polo Highline 1.5 (D),2015,415000.0,118203,diesel,manual,TS08,3,"Phoenix Trivium, Hafeezpet",7081.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,508000.0,70064,petrol,automatic,TN06,2,"The Ark, OMR, Sholinganallur",8650.0
+Hyundai i10 Sportz 1.2 Kappa2,2011,215000.0,112876,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",15362.0
+Hyundai Grand i10 Nios Sportz 1.0 Turbo GDI,2022,695000.0,14419,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",11835.0
+Renault Triber RXZ,2020,597000.0,27150,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",10166.0
+Maruti Suzuki Alto 800 VXi,2021,388000.0,12161,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",6934.0
+MG Motors Astor Sharp 1.5 CVT,2022,1362348.0,25595,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",23199.0
+Hyundai Verna 1.6 VTVT SX (O) AT,2018,815000.0,54172,petrol,automatic,TN09,1,"The Ark, OMR, Sholinganallur",13878.0
+Honda WR-V VX i-VTEC Petrol+cng(Outside Fitted),2019,749000.0,46170,petrol+cng,manual,TS07,1,"DSL Virtue Mall, Uppal",12755.0
+Honda Amaze 1.2 VX i-VTEC,2015,463000.0,52260,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",8427.0
+Maruti Suzuki Eeco AC 5 STR,2020,462000.0,18945,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",7375.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,873000.0,36707,petrol,manual,TS10,1,"Forum Sujana Mall, KPHB",14866.0
+Hyundai i10 Magna 1.2 Petrol,2011,221000.0,84865,petrol,manual,AP16,2,"Phoenix Trivium, Hafeezpet",15791.0
+Maruti Suzuki Swift VDi,2013,439000.0,90618,diesel,manual,TN75,1,"Nexus Vijaya Mall, Vadapalani",11833.0
+Maruti Suzuki Swift Dzire ZDI AMT,2016,565000.0,121510,diesel,automatic,TN70,1,"Nexus Vijaya Mall, Vadapalani",9621.0
+Maruti Suzuki Alto 800 VXi,2021,323000.0,14798,petrol,manual,AP39,3,"D-Mart, Madhapur",5772.0
+Hyundai Creta 1.6 SX Plus Auto,2015,798000.0,138018,diesel,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",14525.0
+Volkswagen Ameo Highline Plus 1.5L AT (D),2017,552000.0,90214,diesel,automatic,TN07,1,"Nexus Vijaya Mall, Vadapalani",8812.0
+Maruti Suzuki Baleno Zeta AT Petrol,2018,530000.0,123709,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",9025.0
+Renault Kwid RXT 1.0 SCE Special (O),2018,312000.0,57430,petrol,manual,TN88,2,"Nexus Vijaya Mall, Vadapalani",5313.0
+Maruti Suzuki Baleno Alpha AMT Petrol,2023,926000.0,17420,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",15769.0
+Maruti Suzuki Swift VXI,2014,405000.0,47286,petrol,manual,WB02,1,"D-Mart, Madhapur",8692.0
+Hyundai i20 N Line N8 1.0 Turbo DCT,2021,905000.0,30564,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",15411.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,528000.0,55016,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",8991.0
+Maruti Suzuki S-Presso VXI Plus,2020,356000.0,80689,petrol,manual,TS08,1,"D-Mart, Madhapur",6062.0
+Maruti Suzuki Ciaz Alpha 1.4 AT,2018,745000.0,68041,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",12686.0
+Maruti Suzuki Alto 800 Vxi Plus,2020,362000.0,18065,petrol,manual,TS07,1,"D-Mart, Madhapur",6469.0
+Renault Kwid 1.0 RXT SCE,2022,449000.0,24821,petrol,manual,TN31,1,"The Ark, OMR, Sholinganallur",7646.0
+Renault Kwid 1.0 RXT AMT,2019,407000.0,42045,petrol,automatic,TN19,1,"Nexus Vijaya Mall, Vadapalani",6930.0
+Hyundai Aura SX Plus 1.2 AMT CRDI,2021,659000.0,91460,diesel,automatic,TN05,1,"The Ark, OMR, Sholinganallur",11222.0
+Nissan Micra Active XV,2015,340000.0,37515,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",6188.0
+Renault Kwid RXT,2016,275000.0,71375,petrol,manual,TS03,1,"Phoenix Trivium, Hafeezpet",4683.0
+Renault Duster RXZ Petrol,2021,792000.0,44068,petrol,manual,TS21,2,"DSL Virtue Mall, Uppal",13487.0
+Maruti Suzuki Alto K10 VXi,2013,207000.0,82295,petrol,manual,AP28,2,"Phoenix Trivium, Hafeezpet",5579.0
+Tata Altroz XZA+ Dark Edition,2023,875000.0,35457,petrol,automatic,TS13,1,"Phoenix Trivium, Hafeezpet",14900.0
+Hyundai New i20 Asta (O) 1.0 Turbo DCT,2021,833000.0,103406,petrol,automatic,TN60,1,"Nexus Vijaya Mall, Vadapalani",14185.0
+Tata Tigor Revotron XZ+ CNG,2022,715000.0,33795,petrol+cng,manual,TN49,1,"Nexus Vijaya Mall, Vadapalani",12176.0
+Maruti Suzuki Eeco AC 5 STR,2020,479000.0,15062,petrol,manual,TN05,1,"The Ark, OMR, Sholinganallur",7647.0
+Renault Kiger RXZ Turbo CVT Dual Tone,2022,885000.0,12520,petrol,automatic,TN03,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",15071.0
+Skoda Kushaq Style 1.0L TSI MT,2021,1231000.0,21533,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",20963.0
+Maruti Suzuki S-Presso VXI Plus,2023,461000.0,17934,petrol,manual,TS15,2,"D-Mart, Madhapur",7850.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2015,438000.0,26322,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",7972.0
+Hyundai Venue S+ 1.2,2022,849000.0,23299,petrol,manual,TS08,1,"D-Mart, Madhapur",14457.0
+Hyundai New i20 Sportz 1.0 Turbo IMT,2021,721000.0,32535,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",12278.0
+Renault Kwid 1.0L RXT(O) AMT,2021,436000.0,43527,petrol,automatic,TS36,1,"Phoenix Trivium, Hafeezpet",7424.0
+Ford Freestyle Titanium Plus 1.2 Ti-VCT,2021,644000.0,22065,petrol,manual,TN68,1,"Nexus Vijaya Mall, Vadapalani",10966.0
+Maruti Suzuki Alto K10 VXi,2016,257000.0,128429,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",4376.0
+Honda Amaze 1.2 SX i-VTEC,2017,460000.0,64784,petrol,manual,TS07,2,"D-Mart, Madhapur",7833.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,572000.0,104724,diesel,manual,TS09,2,"Phoenix Trivium, Hafeezpet",10411.0
+Maruti Suzuki Dzire ZDi Plus,2019,751000.0,94882,diesel,manual,TS15,1,"Phoenix Trivium, Hafeezpet",12789.0
+Datsun GO T,2016,227000.0,129849,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",6118.0
+Maruti Suzuki Dzire ZDi Plus AMT,2017,604000.0,79908,diesel,automatic,TN07,2,"Nexus Vijaya Mall, Vadapalani",10285.0
+Kia Seltos HTX Plus 1.5 Diesel iMT,2023,1698678.0,21176,diesel,manual,TS08,2,"Forum Sujana Mall, KPHB",28927.0
+Hyundai Verna SX Opt Diesel,2021,1043188.0,109272,diesel,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",17764.0
+Tata Nexon XZ Plus S,2021,920000.0,44827,petrol,manual,TS05,1,"DSL Virtue Mall, Uppal",15667.0
+Renault Duster RXS Turbo,2021,937000.0,24418,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",15956.0
+Hyundai Venue S (O) 1.0 Turbo iMT,2022,902000.0,13833,petrol,manual,TN09,1,"Nexus Vijaya Mall, Vadapalani",15360.0
+Maruti Suzuki Alto K10 VXi,2015,278000.0,54571,petrol,manual,TS13,1,"D-Mart, Madhapur",5060.0
+Maruti Suzuki Baleno Zeta 1.2,2017,579000.0,37551,petrol,manual,TS08,1,"D-Mart, Madhapur",9860.0
+Maruti Suzuki Alto 800 VXi (O),2016,264000.0,81194,petrol,manual,TS11,1,"D-Mart, Madhapur",4718.0
+Maruti Suzuki Ignis Delta AMT Petrol,2019,515000.0,21029,petrol,automatic,AP39,2,"Phoenix Trivium, Hafeezpet",8770.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2016,494000.0,45665,petrol,automatic,AP31,1,"DSL Virtue Mall, Uppal",8412.0
+Renault Kwid RXT Opt,2018,330000.0,64065,petrol,manual,TN48,2,"The Ark, OMR, Sholinganallur",5619.0
+Honda Amaze 1.2 S i-VTEC,2014,358000.0,80533,petrol,manual,TN01,2,"The Ark, OMR, Sholinganallur",7683.0
+Hyundai i10 Sportz 1.2,2010,220000.0,42051,petrol,manual,AP39,2,"DSL Virtue Mall, Uppal",
+Maruti Suzuki Swift Dzire VXI AT,2016,494000.0,93846,petrol,automatic,TN03,1,"The Ark, OMR, Sholinganallur",8412.0
+Hyundai Tucson GLS 4WD AT Diesel,2021,1755902.0,66444,diesel,automatic,TN06,2,"Nexus Vijaya Mall, Vadapalani",29901.0
+Honda WR-V VX i-VTEC,2019,609000.0,125337,petrol,manual,TN13,1,"The Ark, OMR, Sholinganallur",10370.0
+Ford EcoSport Titanium 1.5L Ti-VCT,2016,547000.0,111328,petrol,manual,TS07,1,"D-Mart, Madhapur",9315.0
+Maruti Suzuki Wagon R 1.0 VXI,2015,288000.0,137055,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",5481.0
+Maruti Suzuki Alto K10 LXi,2013,210000.0,40103,petrol,manual,AP28,1,"D-Mart, Madhapur",5660.0
+Maruti Suzuki Ciaz Alpha 1.3 Diesel,2018,817000.0,70128,diesel,manual,TS10,1,"Phoenix Trivium, Hafeezpet",13913.0
+Honda Brio VX MT,2014,403000.0,34412,petrol,manual,TN07,1,"The Ark, OMR, Sholinganallur",8108.0
+Maruti Suzuki S-Cross Zeta 1.3,2016,637000.0,64326,diesel,manual,TN10,1,"The Ark, OMR, Sholinganallur",10847.0
+Renault Kwid CLIMBER 1.0 Opt,2021,461000.0,2720,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",7850.0
+Renault Triber RXZ,2020,573000.0,36548,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",9757.0
+Maruti Suzuki Alto 800 LXi,2019,329000.0,24850,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",5880.0
+Hyundai Creta SX OPT IVT Petrol,2022,1529043.0,41727,petrol,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",26038.0
+Mahindra XUV500 W5,2019,1011977.0,41473,diesel,manual,TS09,1,"Forum Sujana Mall, KPHB",18086.0
+Maruti Suzuki Fronx Alpha 1.0L Turbo MT,2024,1170464.0,11192,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",19932.0
+Honda Jazz V Petrol,2016,432000.0,146864,petrol,manual,TN07,1,"The Ark, OMR, Sholinganallur",6896.0
+Ford EcoSport Ambiente 1.5 TDCi,2013,415000.0,106114,diesel,manual,AP16,1,"Phoenix Trivium, Hafeezpet",11186.0
+Ford Figo Duratorq Diesel EXI 1.4,2013,253000.0,113980,diesel,manual,AP29,1,"DSL Virtue Mall, Uppal",
+Ford EcoSport Trend 1.5 TDCi,2014,435000.0,100198,diesel,manual,AP10,2,"Phoenix Trivium, Hafeezpet",9335.0
+Honda City V Diesel,2015,559000.0,113654,diesel,manual,,1,"DSL Virtue Mall, Uppal",10175.0
+Maruti Suzuki Wagon R 1.0 LXI CNG,2011,262000.0,52897,petrol+cng,manual,AP29,1,"Phoenix Trivium, Hafeezpet",18720.0
+Hyundai i20 Active 1.4 SX,2016,578000.0,102958,diesel,manual,TS07,2,"Phoenix Trivium, Hafeezpet",9843.0
+Hyundai Elite i20 Asta 1.2,2016,526000.0,125784,petrol,manual,AP30,1,"Phoenix Trivium, Hafeezpet",8957.0
+Nissan Magnite XV Premium Turbo CVT (O) Dual Tone,2021,874000.0,47726,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",14883.0
+Maruti Suzuki S-Presso VXI Plus,2019,390000.0,36316,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",6641.0
+Honda Amaze 1.2 VX i-VTEC,2022,759000.0,32595,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",12925.0
+Renault Kwid RXT 1.0 SCE Special,2017,343000.0,52920,petrol,manual,TN48,1,"The Ark, OMR, Sholinganallur",5841.0
+Hyundai Creta SX+ SE,2018,957000.0,54183,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",16297.0
+Tata Tiago XZA+ AMT,2022,658000.0,28149,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",11205.0
+Honda City VX Petrol,2021,1078955.0,31021,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",18373.0
+Ford Figo Aspire Titanium 1.5 Ti-VCT AT,2018,528000.0,73839,petrol,automatic,TS10,2,"Phoenix Trivium, Hafeezpet",8429.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2018,510000.0,46995,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",8685.0
+Maruti Suzuki Swift VXI,2014,387000.0,138557,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",8305.0
+Hyundai Elite i20 Asta 1.2,2015,484000.0,101087,petrol,manual,TS10,2,"DSL Virtue Mall, Uppal",8809.0
+Toyota Etios GD,2012,348000.0,142137,diesel,manual,AP09,2,"Phoenix Trivium, Hafeezpet",12408.0
+Volkswagen Polo Highline 1.5 (D),2015,468000.0,128624,diesel,manual,TS08,2,"Phoenix Trivium, Hafeezpet",7986.0
+Hyundai Grand i10 Sportz 1.1 CRDi,2016,368000.0,144193,diesel,manual,TN22,1,"The Ark, OMR, Sholinganallur",6266.0
+Hyundai Elite i20 Asta 1.2,2015,480000.0,91352,petrol,manual,TN19,1,"Nexus Vijaya Mall, Vadapalani",7208.0
+Maruti Suzuki Ignis Alpha AMT Petrol,2017,461000.0,91589,petrol,automatic,TN12,2,"Nexus Vijaya Mall, Vadapalani",7850.0
+Ford EcoSport Trend 1.5 TDCi,2013,438000.0,119622,diesel,manual,AP09,1,"DSL Virtue Mall, Uppal",11806.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2018,512000.0,45119,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",8719.0
+Ford Figo Aspire Titanium 1.2 Ti-VCT,2019,544000.0,43418,petrol,manual,AP39,2,"DSL Virtue Mall, Uppal",8685.0
+Kia Sonet HTX 1.0 iMT,2021,968000.0,12509,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",16484.0
+Maruti Suzuki Swift ZXI,2015,472000.0,64236,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",8591.0
+Renault Kwid CLIMBER 1.0,2017,330000.0,61632,petrol,manual,TS08,1,"D-Mart, Madhapur",5619.0
+Honda City V Petrol,2021,989000.0,23089,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",16842.0
+Maruti Suzuki Brezza ZXI AT Dual Tone,2023,1217918.0,17059,petrol,automatic,TS08,1,"Forum Sujana Mall, KPHB",20740.0
+Tata Tiago Revotron XT,2021,498000.0,33802,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",8480.0
+Mahindra XUV 300 W8 AMT (O) Diesel,2020,983000.0,66594,diesel,automatic,TS08,1,"Forum Sujana Mall, KPHB",16739.0
+Hyundai i10 Magna 1.2 Petrol,2011,266000.0,61887,petrol,manual,TN06,1,"The Ark, OMR, Sholinganallur",19006.0
+Ford EcoSport Titanium 1.5L Ti-VCT AT,2015,530000.0,66667,petrol,automatic,TS07,3,"DSL Virtue Mall, Uppal",9647.0
+Renault Kwid 1.0 RXT AMT,2018,322000.0,40173,petrol,automatic,TN01,3,"Nexus Vijaya Mall, Vadapalani",5483.0
+Ford Figo Titanium Petrol,2021,531000.0,52542,petrol,manual,TN64,2,"Nexus Vijaya Mall, Vadapalani",9042.0
+Renault Kwid CLIMBER 1.0 AMT,2018,339000.0,55010,petrol,automatic,TN09,2,"The Ark, OMR, Sholinganallur",5772.0
+Maruti Suzuki Baleno Delta 1.2 AT,2016,503000.0,64031,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",8565.0
+Datsun Redi-GO S 1.0,2019,264000.0,110770,petrol,manual,TN68,1,"Nexus Vijaya Mall, Vadapalani",5665.0
+Toyota Yaris J,2019,595000.0,89554,petrol,manual,AP39,2,"Phoenix Trivium, Hafeezpet",9499.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2020,809000.0,67960,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",13776.0
+Hyundai Venue SX 1.0  Turbo iMT,2022,846000.0,50812,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",14406.0
+Maruti Suzuki S-Presso VXi (O),2021,418000.0,20358,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",7118.0
+Hyundai Tucson GLS 2WD AT Diesel,2021,1835000.0,69439,diesel,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",31248.0
+MG Motors Astor Savvy 1.3 Turbo AT S Red,2022,1496678.0,35389,petrol,automatic,TS08,1,"Forum Sujana Mall, KPHB",25487.0
+Maruti Suzuki Alto 800 LXi,2017,326000.0,27566,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",5826.0
+Hyundai Creta SX (O) AT Diesel,2022,1698678.0,33109,diesel,automatic,TN01,1,"The Ark, OMR, Sholinganallur",28927.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2017,897000.0,74711,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",15275.0
+Honda WR-V Edge Edition i-VTEC S,2018,545000.0,78064,petrol,manual,TS09,1,"D-Mart, Madhapur",9281.0
+Maruti Suzuki Ritz Vdi BS-IV,2014,389000.0,102644,diesel,manual,TN33,1,"Nexus Vijaya Mall, Vadapalani",7826.0
+Hyundai i10 Magna 1.2 Petrol,2011,262000.0,38661,petrol,manual,TS09,1,"D-Mart, Madhapur",18720.0
+Tata Zest XMA Diesel,2014,429000.0,94029,diesel,automatic,TS07,1,"D-Mart, Madhapur",9207.0
+Maruti Suzuki Alto 800 LXi,2016,257000.0,34891,petrol,manual,TS09,2,"D-Mart, Madhapur",4593.0
+Nissan Micra Active XV Safety Pack,2018,397000.0,54907,petrol,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",6760.0
+Maruti Suzuki Baleno Alpha AT Petrol,2018,583000.0,105181,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",9928.0
+Kia Seltos GTX Plus,2022,1250000.0,30970,petrol,manual,TS10,3,"Forum Sujana Mall, KPHB",21286.0
+Honda City ZX Petrol,2021,969000.0,93869,petrol,manual,TS09,1,"Forum Sujana Mall, KPHB",16501.0
+Maruti Suzuki XL6 Alpha AT Petrol,2020,953000.0,61544,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",16229.0
+Kia Seltos HTK Plus G,2020,1051955.0,28704,petrol,manual,TN13,1,"The Ark, OMR, Sholinganallur",17914.0
+Maruti Suzuki Alto K10 VXI AMT,2016,336000.0,57252,petrol,automatic,TN11,1,"Nexus Vijaya Mall, Vadapalani",5721.0
+Maruti Suzuki Ignis Alpha MT Petrol,2022,638000.0,25156,petrol,manual,TN73,1,"Nexus Vijaya Mall, Vadapalani",10864.0
+Renault Kwid CLIMBER 1.0,2019,384000.0,41189,petrol,manual,TS08,1,"D-Mart, Madhapur",6539.0
+Tata Nexon XZA Plus Dualtone Roof (O) AMT,2020,778000.0,88440,petrol,automatic,TN31,1,"Nexus Vijaya Mall, Vadapalani",13248.0
+Tata Nexon XZ+ 1.2l LUXS Petrol MT,2023,1087955.0,5334,petrol,manual,TN09,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",18527.0
+Maruti Suzuki Swift ZXI,2015,499000.0,43817,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",9083.0
+Honda City ZX CVT,2018,871000.0,54528,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",14832.0
+Nissan Micra XL Petrol,2013,288000.0,96376,petrol,manual,TN22,1,"Nexus Vijaya Mall, Vadapalani",7277.0
+Hyundai i20 Asta 1.4 CRDI,2014,440000.0,133510,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",9443.0
+Hyundai Eon Magna,2013,280000.0,100577,petrol,manual,TN37,1,"Nexus Vijaya Mall, Vadapalani",7075.0
+Volkswagen T-Roc 1.5 TSI DSG,2021,1593683.0,111578,petrol,automatic,TN21,1,"The Ark, OMR, Sholinganallur",27139.0
+Maruti Suzuki Alto 800 LXi,2018,269000.0,74755,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",4807.0
+Maruti Suzuki Alto 800 LXi,2018,248000.0,98966,petrol,manual,TS10,2,"Phoenix Trivium, Hafeezpet",4432.0
+Tata Harrier XZA,2021,1510098.0,72134,diesel,automatic,TN85,1,"Nexus Vijaya Mall, Vadapalani",25716.0
+Maruti Suzuki Estilo VXI,2011,201000.0,70641,petrol,manual,AP10,2,"D-Mart, Madhapur",14362.0
+Honda Jazz VX CVT,2022,829000.0,24249,petrol,automatic,TN07,1,"Nexus Vijaya Mall, Vadapalani",13235.0
+Maruti Suzuki Alto 800 LXi,2021,328000.0,36643,petrol,manual,TS08,1,"D-Mart, Madhapur",5862.0
+Ford EcoSport Titanium+ 1.0 MT Sports,2019,769000.0,59628,petrol,manual,TS09,1,"DSL Virtue Mall, Uppal",13095.0
+Maruti Suzuki S-Presso VXI Plus,2020,397000.0,28810,petrol,manual,WB26,1,"Phoenix Trivium, Hafeezpet",6760.0
+Renault Kiger RXZ 1.0 Turbo MT,2022,678000.0,73556,petrol,manual,TN48,1,"The Ark, OMR, Sholinganallur",11545.0
+Maruti Suzuki Swift VXI,2017,512000.0,24706,petrol,manual,AP31,1,"DSL Virtue Mall, Uppal",8719.0
+Renault Kwid CLIMBER 1.0 AMT,2019,408000.0,36795,petrol,automatic,TS11,1,"D-Mart, Madhapur",6948.0
+Tata Nexon XZA Plus AMT S,2021,955000.0,32236,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",16263.0
+Hyundai i10 Sportz 1.1 Petrol,2014,362000.0,44477,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",7769.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,394000.0,118148,petrol,automatic,TN11,1,"Nexus Vijaya Mall, Vadapalani",7171.0
+Ford Freestyle Titanium 1.5 TDCI,2018,528000.0,113785,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",11331.0
+Honda Jazz V Petrol,2015,443000.0,97655,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7559.0
+Tata Punch Creative AMT Dual Tone,2023,829000.0,16395,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",14117.0
+Tata Nexon XZ Plus Diesel,2019,657000.0,107294,diesel,manual,TN06,1,"The Ark, OMR, Sholinganallur",11188.0
+Ford Figo Duratorq Diesel EXI 1.4,2012,224000.0,79597,diesel,manual,AP29,2,"DSL Virtue Mall, Uppal",
+Honda City V Petrol,2021,921000.0,32746,petrol,manual,TS03,2,"DSL Virtue Mall, Uppal",15684.0
+Maruti Suzuki Alto 800 LXi,2017,236000.0,121705,petrol,manual,TS10,2,"Phoenix Trivium, Hafeezpet",4217.0
+Volkswagen Polo Trendline 1.0 (P),2019,499000.0,88758,petrol,manual,TN95,1,"The Ark, OMR, Sholinganallur",7966.0
+Renault Kwid RXL,2021,383000.0,31617,petrol,manual,TN85,1,"The Ark, OMR, Sholinganallur",6522.0
+Maruti Suzuki Brezza ZXI AT Dual Tone,2023,1160393.0,44400,petrol,automatic,TN64,1,"Nexus Vijaya Mall, Vadapalani",19760.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2019,825000.0,63542,petrol,automatic,AP39,1,"DSL Virtue Mall, Uppal",14049.0
+Renault Triber RXZ AMT,2022,727000.0,16457,petrol,automatic,TN13,1,"The Ark, OMR, Sholinganallur",12380.0
+Tata Nexon XZ Plus Dual Tone Roof Optional Diesel,2021,1024045.0,67854,diesel,manual,AP39,1,"DSL Virtue Mall, Uppal",17438.0
+Skoda Kushaq Style 1.5L TSI MT,2021,1298000.0,60698,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",22104.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,811000.0,43491,petrol,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",13810.0
+Maruti Suzuki Dzire VXI AMT,2022,705000.0,25656,petrol,automatic,TS13,1,"DSL Virtue Mall, Uppal",12005.0
+Honda City VX Diesel,2015,621000.0,106964,diesel,manual,AP26,1,"D-Mart, Madhapur",11303.0
+Maruti Suzuki Swift Dzire ZXI,2016,527000.0,45598,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",8974.0
+Maruti Suzuki Alto 800 VXi (O),2016,265000.0,92763,petrol,manual,TN64,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",4736.0
+Renault Pulse RxL Petrol,2014,229000.0,67356,petrol,manual,TN09,3,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",4607.0
+Maruti Suzuki Wagon R 1.0 VXI,2016,310000.0,44203,petrol,manual,AP31,3,"DSL Virtue Mall, Uppal",5540.0
+Nissan Micra XV CVT,2015,347000.0,93450,petrol,automatic,TN13,1,"Nexus Vijaya Mall, Vadapalani",5921.0
+Hyundai i10 Sportz 1.2 Kappa2,2012,287000.0,41095,petrol,manual,AP28,1,"DSL Virtue Mall, Uppal",10915.0
+Renault Kwid CLIMBER 1.0 AMT,2018,363000.0,51459,petrol,automatic,TN09,2,"Nexus Vijaya Mall, Vadapalani",6181.0
+Maruti Suzuki Baleno Zeta AT Petrol,2016,567000.0,50888,petrol,automatic,AP30,1,"DSL Virtue Mall, Uppal",9655.0
+Maruti Suzuki Dzire VXi AMT,2018,597000.0,49525,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",10166.0
+Nissan Micra XV CVT,2018,450000.0,62150,petrol,automatic,TN12,1,"Nexus Vijaya Mall, Vadapalani",7184.0
+Skoda Kushaq Style 1.0L TSI MT,2021,1223000.0,25189,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",20826.0
+Hyundai Elite i20 Asta CVT,2018,697000.0,33693,petrol,automatic,TN01,1,"Nexus Vijaya Mall, Vadapalani",11869.0
+Tata Altroz XZA Petrol DCT,2022,789000.0,25066,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",13436.0
+Tata Tiago Revotron XZ Plus,2021,538000.0,57313,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",9161.0
+Maruti Suzuki Alto 800 VXi,2018,290000.0,58371,petrol,manual,TS13,2,"Phoenix Trivium, Hafeezpet",5183.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2018,766000.0,57480,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",13044.0
+Hyundai Eon Magna,2013,231000.0,91804,petrol,manual,TN02,2,"The Ark, OMR, Sholinganallur",5837.0
+Hyundai Grand i10 Nios Sportz U2 1.2 CRDI,2022,595000.0,99831,diesel,manual,TN22,1,"Nexus Vijaya Mall, Vadapalani",10132.0
+Maruti Suzuki Swift Dzire ZDI,2013,459000.0,86747,diesel,manual,AP37,1,"DSL Virtue Mall, Uppal",12372.0
+Maruti Suzuki Wagon R 1.0 VXI,2013,266000.0,104538,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",7376.0
+Honda Jazz VX Petrol,2017,478000.0,57051,petrol,manual,TS07,3,"DSL Virtue Mall, Uppal",7631.0
+Hyundai i10 Sportz 1.2 Kappa2,2013,276000.0,87850,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",7439.0
+Honda Jazz VX Diesel,2016,501000.0,116300,diesel,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",7998.0
+Maruti Suzuki S-Cross Alpha 1.6,2016,690000.0,101429,diesel,manual,TS33,1,"DSL Virtue Mall, Uppal",11750.0
+Honda Amaze 1.2 VX CVT i-VTEC,2022,740000.0,72980,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",12601.0
+Honda Amaze 1.2 VX i-VTEC,2021,733000.0,30923,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",12482.0
+Maruti Suzuki Celerio VXI,2021,465000.0,23806,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",7918.0
+Maruti Suzuki Alto 800 VXi (O),2018,285000.0,71747,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",5093.0
+Tata Nexon XM Diesel,2021,749000.0,65714,diesel,manual,TN22,1,"The Ark, OMR, Sholinganallur",12755.0
+Renault Kwid RXT 1.0 SCE Special (O),2019,352000.0,44858,petrol,manual,WB20,1,"Phoenix Trivium, Hafeezpet",5994.0
+Tata Nexon XMA AMT S,2023,909000.0,9944,petrol,automatic,TN14,1,"The Ark, OMR, Sholinganallur",15479.0
+Honda Amaze 1.2 VX i-VTEC,2022,772000.0,14051,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",13146.0
+Maruti Suzuki Ciaz Alpha Petrol,2022,874000.0,52511,petrol,manual,TS09,1,"Forum Sujana Mall, KPHB",14883.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,365000.0,96677,petrol,automatic,TN13,2,"Nexus Vijaya Mall, Vadapalani",6643.0
+Honda City V Diesel,2014,541000.0,100275,diesel,manual,AP28,1,"D-Mart, Madhapur",11610.0
+Maruti Suzuki Swift VDi,2012,360000.0,107400,diesel,manual,AP10,1,"DSL Virtue Mall, Uppal",13692.0
+Ford EcoSport Titanium 1.5L TDCi,2016,485000.0,139187,diesel,manual,TN14,2,"Nexus Vijaya Mall, Vadapalani",8259.0
+Volkswagen Polo Trendline 1.0 (P),2019,498000.0,120796,petrol,manual,TN81,1,"Nexus Vijaya Mall, Vadapalani",7950.0
+Toyota Etios VX,2011,313000.0,108906,petrol,manual,AP29,2,"D-Mart, Madhapur",20967.0
+Maruti Suzuki Baleno Zeta AT Petrol,2016,477000.0,126626,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",8123.0
+Maruti Suzuki S-Presso VXI Plus,2021,380000.0,96596,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",6471.0
+Maruti Suzuki Ciaz Alpha Petrol,2022,934000.0,30230,petrol,manual,TN87,1,"The Ark, OMR, Sholinganallur",15905.0
+Maruti Suzuki Dzire VDi,2018,639000.0,70576,diesel,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",10881.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,499000.0,49574,petrol,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",9083.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,519000.0,62574,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",8838.0
+Mahindra XUV700 AX 5 Diesel AT 7 STR,2022,2031925.0,18337,diesel,automatic,TN22,1,"The Ark, OMR, Sholinganallur",34602.0
+Skoda Kushaq Style 1.0L TSI MT,2022,1251000.0,38448,petrol,manual,TN10,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",21303.0
+Maruti Suzuki Alto 800 VXi,2018,302000.0,37044,petrol,manual,TS07,2,"Phoenix Trivium, Hafeezpet",5397.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2021,926000.0,32203,petrol,automatic,TS09,1,"DSL Virtue Mall, Uppal",15769.0
+Nissan Magnite XV Premium,2023,711000.0,43547,petrol,manual,TN06,1,"The Ark, OMR, Sholinganallur",12107.0
+Kia Seltos GTX Plus,2020,1201046.0,103029,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",20453.0
+Hyundai Grand i10 Sportz 1.1 CRDi,2014,361000.0,95588,diesel,manual,AP12,1,"Phoenix Trivium, Hafeezpet",7747.0
+Hyundai Eon Era +,2017,283000.0,70086,petrol,manual,TN21,1,"Nexus Vijaya Mall, Vadapalani",4518.0
+Hyundai Elite i20 Asta 1.2 Dual Tone,2018,549000.0,113680,petrol,manual,TN22,1,"The Ark, OMR, Sholinganallur",9349.0
+Maruti Suzuki S-Cross Zeta 1.3,2018,722000.0,106058,diesel,manual,TS09,1,"DSL Virtue Mall, Uppal",12295.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,531000.0,103750,diesel,manual,TS02,2,"DSL Virtue Mall, Uppal",9665.0
+Hyundai Elite i20 Asta CVT,2018,558000.0,82167,petrol,automatic,TN91,2,"Nexus Vijaya Mall, Vadapalani",9502.0
+Honda WR-V i-DTEC VX,2018,707000.0,111842,diesel,manual,TS07,1,"DSL Virtue Mall, Uppal",12039.0
+Hyundai New Santro 1.1 Sportz MT,2020,478000.0,12994,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",7631.0
+Honda Amaze 1.5 VX CVT i-DTEC,2019,713000.0,86363,diesel,automatic,TS08,1,"DSL Virtue Mall, Uppal",12141.0
+Maruti Suzuki Eeco 5 STR WITH A/C+HTR,2019,478000.0,28151,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",7631.0
+Maruti Suzuki Ciaz Alpha AT Petrol,2019,830000.0,20432,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",14134.0
+Maruti Suzuki Ciaz Alpha Petrol,2019,669000.0,71382,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",11392.0
+Renault Kwid RXL 1.0 SCE,2022,432000.0,15189,petrol,manual,RJ45,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7356.0
+Honda City V CVT Petrol,2021,1024000.0,58658,petrol,automatic,TN11,1,"The Ark, OMR, Sholinganallur",17438.0
+Skoda Slavia Ambition 1.0L TSI MT,2022,1095724.0,40183,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",18659.0
+Renault Kwid CLIMBER 1.0 Opt,2022,435000.0,58977,petrol,manual,TN02,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7407.0
+Honda City V Petrol,2022,929000.0,49893,petrol,manual,TS08,2,"Forum Sujana Mall, KPHB",15820.0
+Hyundai Xcent SX,2019,442000.0,115684,petrol,manual,TN20,1,"The Ark, OMR, Sholinganallur",7056.0
+Renault Kwid CLIMBER 1.0 AMT,2017,333000.0,56072,petrol,automatic,TN12,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",5670.0
+Maruti Suzuki Swift VXI,2013,339000.0,132146,petrol,manual,AP29,2,"Phoenix Trivium, Hafeezpet",9137.0
+Maruti Suzuki A-Star VXI,2012,231000.0,52619,petrol,manual,AP28,3,"Phoenix Trivium, Hafeezpet",8236.0
+Hyundai i10 magna 1.1,2012,274000.0,53984,petrol,manual,AP29,1,"Phoenix Trivium, Hafeezpet",10421.0
+MG Motors Hector 2.0 Sharp,2020,1346098.0,84865,diesel,manual,TS05,1,"Forum Sujana Mall, KPHB",22923.0
+Maruti Suzuki Vitara Brezza VDi,2019,665000.0,82917,diesel,manual,AP39,2,"D-Mart, Madhapur",11324.0
+Maruti Suzuki Eeco AC 5 STR,2021,472000.0,28686,petrol,manual,TN18,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7535.0
+Maruti Suzuki Alto 800 VXi,2022,368000.0,22532,petrol,manual,TS35,1,"Phoenix Trivium, Hafeezpet",6577.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,805000.0,41134,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",13708.0
+Hyundai New i20 Asta (O) 1.0 Turbo DCT,2021,925000.0,30914,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",15752.0
+Mahindra KUV100 NXT K8 6 STR,2018,454000.0,48824,petrol,manual,TN45,2,"Nexus Vijaya Mall, Vadapalani",7731.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2017,452000.0,107949,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",7697.0
+Renault Kwid 1.0 RXT Opt,2022,432000.0,24828,petrol,manual,TN31,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7356.0
+Maruti Suzuki Vitara Brezza ZDi,2017,701000.0,95967,diesel,manual,AP07,1,"Phoenix Trivium, Hafeezpet",11937.0
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,2019,460000.0,37655,petrol,manual,TN58,2,"The Ark, OMR, Sholinganallur",7833.0
+Honda Jazz ZX CVT,2021,822000.0,44034,petrol,automatic,TN95,1,"Nexus Vijaya Mall, Vadapalani",13123.0
+Hyundai New i20 Asta 1.0 Turbo IMT,2021,786000.0,46670,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",13385.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,532000.0,59875,petrol,manual,TS15,1,"Phoenix Trivium, Hafeezpet",9059.0
+Maruti Suzuki S-Presso VXI Plus,2021,363000.0,79798,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",6181.0
+Renault Kwid 1.0 RXT AMT Opt,2019,407000.0,18580,petrol,automatic,TN60,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6930.0
+Maruti Suzuki Dzire ZXi Plus AMT,2018,620000.0,47729,petrol,automatic,AP35,2,"D-Mart, Madhapur",10558.0
+Maruti Suzuki Wagon R 1.0 LXI CNG,2012,261000.0,77810,petrol+cng,manual,AP29,2,"Phoenix Trivium, Hafeezpet",9926.0
+Nissan Micra XV CVT,2014,329000.0,35810,petrol,automatic,TN09,3,"Nexus Vijaya Mall, Vadapalani",6619.0
+Kia Seltos GTX Plus,2021,1348045.0,50278,petrol,manual,TN15,1,"Nexus Vijaya Mall, Vadapalani",22956.0
+Hyundai Venue SX Plus 1.0 Turbo DCT,2019,820000.0,51518,petrol,automatic,TN07,1,"The Ark, OMR, Sholinganallur",13964.0
+Renault Triber RXZ,2020,570000.0,50844,petrol,manual,TS06,1,"DSL Virtue Mall, Uppal",9706.0
+Kia Seltos HTX G,2020,1122955.0,9382,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",19123.0
+Hyundai Creta 1.6 SX (O),2017,939000.0,87831,diesel,manual,TS08,1,"Forum Sujana Mall, KPHB",15990.0
+Renault Kwid 1.0 RXT(O) SCE,2021,389000.0,53845,petrol,manual,TS08,1,"D-Mart, Madhapur",6624.0
+Hyundai Venue S+ 1.2,2021,717000.0,46151,petrol,manual,TN19,1,"The Ark, OMR, Sholinganallur",12210.0
+Maruti Suzuki S-Cross Alpha 1.3,2016,608000.0,135350,diesel,manual,AP16,1,"Phoenix Trivium, Hafeezpet",10353.0
+Maruti Suzuki Swift ZXI,2021,595000.0,99681,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",10132.0
+Hyundai Verna SX Opt Turbo Petrol,2022,1342000.0,33408,petrol,automatic,TN12,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",22853.0
+Hyundai Creta 1.6 SX Plus Auto Petrol,2017,856000.0,90539,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",14577.0
+Maruti Suzuki Ritz Vxi BS-IV,2015,359560.0,51958,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",6135.0
+Tata Nexon XZA Plus Dual Tone Roof AMT Petrol,2019,737000.0,49138,petrol,automatic,TN07,1,"The Ark, OMR, Sholinganallur",12550.0
+Skoda Rapid New Ambition TDI,2017,629000.0,93012,diesel,manual,TN25,1,"Nexus Vijaya Mall, Vadapalani",10711.0
+Kia Seltos HTX IVT G,2021,1214000.0,102852,petrol,automatic,TS22,1,"Forum Sujana Mall, KPHB",20673.0
+Hyundai Santro Xing GLS,2014,241000.0,127577,petrol,manual,TS07,1,"D-Mart, Madhapur",4849.0
+Maruti Suzuki Vitara Brezza LDi (O),2016,582000.0,97547,diesel,manual,AP26,1,"D-Mart, Madhapur",9911.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2014,412000.0,54586,petrol,manual,AP12,1,"Phoenix Trivium, Hafeezpet",8842.0
+Hyundai Creta 1.6 SX Plus Petrol,2017,712000.0,61807,petrol,manual,TN10,2,"The Ark, OMR, Sholinganallur",12124.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,454000.0,54264,petrol,automatic,TN01,1,"The Ark, OMR, Sholinganallur",8263.0
+Maruti Suzuki Baleno Zeta 1.2,2016,542000.0,37524,petrol,manual,TN11,1,"The Ark, OMR, Sholinganallur",9229.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT (O),2014,377000.0,69949,petrol,manual,DL12,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8091.0
+Mahindra XUV500 W11 AT,2018,1227000.0,100663,diesel,automatic,TS07,2,"Forum Sujana Mall, KPHB",21929.0
+Tata Tigor Revotron XZA plus AMT,2021,653000.0,22034,petrol,automatic,TN11,1,"Nexus Vijaya Mall, Vadapalani",11120.0
+Hyundai Grand i10 Asta AT 1.2 Kappa VTVT,2015,392000.0,127027,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",7135.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2015,342000.0,136051,petrol,manual,TS07,1,"D-Mart, Madhapur",6225.0
+Maruti Suzuki Wagon R 1.0 VXI,2013,318000.0,62907,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",8818.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2019,514000.0,27035,petrol,manual,TN01,2,"Nexus Vijaya Mall, Vadapalani",8753.0
+Hyundai i10 Magna 1.2 Petrol,2010,210000.0,45094,petrol,manual,AP29,1,"DSL Virtue Mall, Uppal",
+Ford EcoSport Trend+ 1.5L TDCi,2016,576000.0,103236,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",9808.0
+Hyundai Eon Magna + (O) 1.0,2018,310000.0,82147,petrol,manual,TS28,1,"DSL Virtue Mall, Uppal",4949.0
+Toyota Etios Liva VX D,2018,668000.0,60062,diesel,manual,TS13,1,"Phoenix Trivium, Hafeezpet",10664.0
+Maruti Suzuki Dzire ZDi Plus AMT,2018,755000.0,78962,diesel,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",12857.0
+Hyundai Xcent SX,2017,522000.0,30006,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",8333.0
+Toyota Etios VX,2015,489000.0,73248,petrol,manual,TN01,2,"Nexus Vijaya Mall, Vadapalani",8344.0
+Honda City ZX Petrol,2020,972000.0,62187,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",16552.0
+Maruti Suzuki Swift ZDi,2015,479000.0,119219,diesel,manual,AP16,1,"D-Mart, Madhapur",8718.0
+Renault Kwid 1.0 RXT Opt,2021,406000.0,39577,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",6913.0
+Nissan Micra XL,2015,317000.0,30254,petrol,manual,WB74,1,"Phoenix Trivium, Hafeezpet",5409.0
+Honda Amaze 1.2 VX i-VTEC,2013,374000.0,115324,petrol,manual,AP10,1,"DSL Virtue Mall, Uppal",10081.0
+Hyundai New i20 Asta 1.0 Turbo DCT,2021,850000.0,29236,petrol,automatic,AP39,2,"DSL Virtue Mall, Uppal",14475.0
+Honda Jazz VX CVT,2018,591000.0,102033,petrol,automatic,TS19,1,"Phoenix Trivium, Hafeezpet",9435.0
+Maruti Suzuki Wagon R 1.0 LXI CNG,2012,244000.0,114204,petrol+cng,manual,AP09,1,"D-Mart, Madhapur",9280.0
+Hyundai Verna SX Opt Turbo Petrol,2020,1099971.0,24994,petrol,automatic,TN09,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",18731.0
+Renault Kiger RXZ Turbo CVT,2021,814000.0,25357,petrol,automatic,TN21,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",13861.0
+Hyundai New Santro 1.1 Sportz Executive CNG,2021,557000.0,37634,petrol+cng,manual,TS07,1,"DSL Virtue Mall, Uppal",8892.0
+Renault Triber RXZ AMT,2022,727000.0,13645,petrol,automatic,TN22,1,"Nexus Vijaya Mall, Vadapalani",12380.0
+Tata Tiago Revotron XZ Plus,2023,625000.0,23533,petrol,manual,TN05,1,"The Ark, OMR, Sholinganallur",10643.0
+Tata Nexon XZA Plus Dark Edition AMT Diesel,2022,1145894.0,18125,diesel,automatic,TN09,1,"The Ark, OMR, Sholinganallur",19513.0
+Skoda Kushaq Style 1.5L TSI DSG (6 Airbags),2022,1418955.0,49625,petrol,automatic,TN11,1,"The Ark, OMR, Sholinganallur",24163.0
+Honda City V CVT Petrol,2022,1190000.0,14619,petrol,automatic,TN02,1,"Nexus Vijaya Mall, Vadapalani",20265.0
+Maruti Suzuki S-Presso VXI Plus,2020,365000.0,61444,petrol,manual,TS32,2,"Phoenix Trivium, Hafeezpet",6215.0
+Hyundai Grand i10 Sportz 1.1 CRDi,2015,361000.0,141534,diesel,manual,AP21,1,"D-Mart, Madhapur",6571.0
+Volkswagen Polo Highline 1.5 (D),2016,475000.0,116293,diesel,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",7583.0
+Maruti Suzuki Baleno RS Petrol,2016,511000.0,27898,petrol,manual,HR26,2,"DSL Virtue Mall, Uppal",8702.0
+Tata Nano Twist XT Petrol,2014,150000.0,36162,petrol,manual,TS16,2,"Phoenix Trivium, Hafeezpet",3018.0
+Ford EcoSport Titanium 1.5 Ti-VCT,2014,425000.0,98351,petrol,manual,TS08,2,"D-Mart, Madhapur",9121.0
+Skoda Rapid Style Plus AT Diesel,2016,510000.0,128177,diesel,automatic,TN02,1,"Nexus Vijaya Mall, Vadapalani",8142.0
+Nissan Sunny XE,2012,311000.0,40468,petrol,manual,TN02,1,"The Ark, OMR, Sholinganallur",11089.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2016,412000.0,46894,petrol,manual,AP05,1,"Phoenix Trivium, Hafeezpet",7016.0
+Ford Figo Aspire Titanium 1.2 Ti-VCT,2020,612000.0,34147,petrol,manual,AP39,1,"D-Mart, Madhapur",9770.0
+Volkswagen Taigun GT 1.5 TSI MT,2022,1266000.0,30287,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",21559.0
+Maruti Suzuki Celerio VXI (O) AMT,2018,412000.0,62422,petrol,automatic,TN01,2,"Nexus Vijaya Mall, Vadapalani",7016.0
+Nissan Magnite XV Premium Turbo CVT,2021,854000.0,26443,petrol,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",14543.0
+Maruti Suzuki Alto 800 LXi,2021,320000.0,35573,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",5719.0
+Hyundai Creta 1.6 SX AT,2018,1035902.0,80711,diesel,automatic,TS09,2,"Forum Sujana Mall, KPHB",17640.0
+Hyundai Elite i20 Sportz 1.2,2017,511000.0,88705,petrol,manual,TS27,1,"D-Mart, Madhapur",8702.0
+Tata Harrier XZ,2022,1617902.0,29166,diesel,manual,TN14,1,"The Ark, OMR, Sholinganallur",27551.0
+Nissan Kicks XL Diesel,2019,673000.0,123411,diesel,manual,TN09,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",11460.0
+Hyundai Elite i20 Asta 1.4 CRDI,2015,557000.0,114560,diesel,manual,TS03,1,"Phoenix Trivium, Hafeezpet",10138.0
+Renault Kwid RXT,2016,271000.0,81503,petrol,manual,TN92,2,"Nexus Vijaya Mall, Vadapalani",4614.0
+Hyundai Elite i20 Sportz 1.4 (O) CRDI,2014,475000.0,145297,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",10194.0
+Hyundai i10 Magna 1.2 Petrol,2011,232000.0,39368,petrol,manual,AP11,2,"Phoenix Trivium, Hafeezpet",16577.0
+Mahindra XUV 300 W8 (O) Petrol,2020,813000.0,46529,petrol,manual,TN07,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",13844.0
+Volkswagen Vento 1.5L Highline Diesel AT,2016,550000.0,127829,diesel,automatic,TN06,1,"Nexus Vijaya Mall, Vadapalani",8780.0
+Hyundai Xcent SX,2019,521000.0,69753,petrol,manual,TN07,1,"The Ark, OMR, Sholinganallur",8317.0
+Maruti Suzuki Alto 800 LXi (O),2019,310000.0,58658,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",5665.0
+Hyundai Xcent SX AT (O) Petrol,2015,454000.0,65496,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",7747.0
+MG Motors Astor Savvy CVT S Red,2022,1466000.0,21453,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",24965.0
+Renault Kwid RXT,2017,276000.0,86104,petrol,manual,TN67,2,"Nexus Vijaya Mall, Vadapalani",4700.0
+Ford EcoSport Trend 1.5L TDCi,2016,609000.0,58894,diesel,manual,TS07,1,"DSL Virtue Mall, Uppal",10370.0
+Maruti Suzuki Baleno Alpha,2021,714000.0,41095,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",12159.0
+Renault Triber RXZ AMT,2022,710000.0,26918,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",12090.0
+Honda Amaze 1.2 VX i-VTEC,2022,737000.0,31537,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",12550.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2019,539000.0,21375,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",9178.0
+Kia Sonet GTX Plus 1.5 AT,2020,990000.0,101233,diesel,automatic,TS07,1,"Forum Sujana Mall, KPHB",16859.0
+Hyundai Verna SX Opt IVT Petrol,2021,1046955.0,99582,petrol,automatic,TS13,1,"Phoenix Trivium, Hafeezpet",17829.0
+Hyundai Creta 1.6 SX AT,2018,1044902.0,103365,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",17794.0
+Maruti Suzuki Alto 800 VXi,2021,315000.0,51887,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",5629.0
+Ford Figo Aspire Titanium 1.2 Ti-VCT,2017,429000.0,105998,petrol,manual,TS08,1,"D-Mart, Madhapur",6849.0
+Maruti Suzuki Wagon R 1.0 LXI,2012,238000.0,75632,petrol,manual,WB06,1,"D-Mart, Madhapur",9231.0
+Maruti Suzuki Baleno Zeta AT Petrol,2018,482000.0,80031,petrol,automatic,TN14,3,"The Ark, OMR, Sholinganallur",8208.0
+Datsun Redi-GO S 1.0,2019,273000.0,71118,petrol,manual,TS07,1,"D-Mart, Madhapur",5859.0
+MG Motors Hector 2.0 Sharp,2021,1400902.0,76669,diesel,manual,TN01,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",23856.0
+Maruti Suzuki Swift ZXI Plus,2022,729000.0,30783,petrol,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",12414.0
+Maruti Suzuki Swift VXI (O),2016,457000.0,72066,petrol,manual,TS10,1,"D-Mart, Madhapur",7782.0
+Ford EcoSport Trend + 1.5L TDCi,2018,722000.0,67086,diesel,manual,AP27,1,"D-Mart, Madhapur",12295.0
+Hyundai Grand i10 Sportz (O) 1.2 kappa VTVT,2018,495000.0,54110,petrol,manual,AP31,1,"Phoenix Trivium, Hafeezpet",8429.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,795000.0,67118,petrol,manual,TS04,1,"D-Mart, Madhapur",13538.0
+Nissan Sunny XV Diesel,2020,761000.0,52871,diesel,manual,TN11,1,"The Ark, OMR, Sholinganallur",12149.0
+Volkswagen Tiguan AllSpace 2.0 TSI AT,2020,2480167.0,56813,petrol,automatic,TS36,1,"Forum Sujana Mall, KPHB",42235.0
+Tata Altroz XZ Plus 1.2 Dark Edition,2022,795000.0,26331,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",13538.0
+Hyundai Eon Magna +,2017,277000.0,35640,petrol,manual,TN09,3,"The Ark, OMR, Sholinganallur",4422.0
+Honda WR-V i-DTEC VX,2018,742000.0,66008,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",12635.0
+Hyundai i10 magna 1.1,2014,266000.0,70899,petrol,manual,TS09,3,"Phoenix Trivium, Hafeezpet",5708.0
+Maruti Suzuki Wagon R 1.0 VXI,2011,196000.0,125659,petrol,manual,AP10,1,"D-Mart, Madhapur",14152.0
+Honda Amaze 1.2 VX i-VTEC,2015,402000.0,137626,petrol,manual,TS07,1,"D-Mart, Madhapur",7317.0
+Hyundai Elite i20 Sportz 1.2,2016,488000.0,109300,petrol,manual,TS10,1,"Phoenix Trivium, Hafeezpet",8310.0
+Maruti Suzuki S-Presso VXI Plus,2021,364000.0,81393,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",6198.0
+Volkswagen Vento 1.5L Highline Diesel,2019,845000.0,101576,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",13490.0
+Mahindra Thar LX 4 STR Convertible Diesel AT 4WD,2022,1478902.0,24031,diesel,automatic,TS07,1,"Forum Sujana Mall, KPHB",25184.0
+Mahindra XUV500 W9,2020,1367902.0,60518,diesel,manual,TS15,1,"Forum Sujana Mall, KPHB",24447.0
+Mahindra XUV700 AX 5 Petrol AT 5 STR,2022,1746000.0,29635,petrol,automatic,TN02,1,"Nexus Vijaya Mall, Vadapalani",29733.0
+Hyundai Grand i10 Sportz AT 1.2 Kappa VTVT,2019,610000.0,39769,petrol,automatic,TS12,1,"D-Mart, Madhapur",10387.0
+Mahindra Thar LX 4 STR Convertible Petrol AT 4WD,2021,1262902.0,31935,petrol,automatic,AP39,1,"Forum Sujana Mall, KPHB",21506.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2018,543000.0,16945,petrol,manual,AP31,1,"Phoenix Trivium, Hafeezpet",9246.0
+Hyundai Creta SX OPT Turbo DCT Petrol,2020,1274000.0,77641,petrol,automatic,TN64,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",21695.0
+Maruti Suzuki Dzire ZDi AMT,2018,735000.0,60305,diesel,automatic,TS10,1,"Phoenix Trivium, Hafeezpet",12516.0
+Hyundai Xcent S,2019,509000.0,60693,petrol,manual,WB20,1,"Phoenix Trivium, Hafeezpet",8126.0
+Maruti Suzuki Ritz Vxi BS-IV,2013,259000.0,82083,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",6545.0
+Maruti Suzuki Dzire VDi AMT,2018,629000.0,96568,diesel,automatic,TS08,1,"DSL Virtue Mall, Uppal",10711.0
+Hyundai Santa Fe 2 WD AT,2016,997000.0,134141,diesel,automatic,TN05,1,"The Ark, OMR, Sholinganallur",16705.0
+Skoda Rapid Elegance Diesel MT,2014,439000.0,142885,diesel,manual,TS07,1,"DSL Virtue Mall, Uppal",8832.0
+Skoda Rapid Style Plus AT Diesel,2016,561000.0,118222,diesel,automatic,TN03,1,"Nexus Vijaya Mall, Vadapalani",8956.0
+Volkswagen Polo Highline Plus 1.2L (P),2018,512000.0,35238,petrol,manual,TN29,3,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",8174.0
+Skoda Octavia Style Plus 1.8 TSI AT,2016,1095000.0,64173,petrol,automatic,TN13,2,"Nexus Vijaya Mall, Vadapalani",18647.0
+Honda Brio S MT,2013,270000.0,78588,petrol,manual,TN11,2,"The Ark, OMR, Sholinganallur",6823.0
+Volkswagen Vento 1.6L Highline Diesel,2014,454000.0,88244,diesel,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",9134.0
+Maruti Suzuki Swift VXI,2018,484000.0,57046,petrol,manual,TS08,1,"D-Mart, Madhapur",8242.0
+Maruti Suzuki Ciaz Delta 1.4 MT,2017,576000.0,32610,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",9808.0
+Volkswagen Virtus Topline 1.0 TSI AT,2022,1343174.0,40283,petrol,automatic,TN30,1,"Nexus Vijaya Mall, Vadapalani",22873.0
+Maruti Suzuki Vitara Brezza ZDi Plus,2016,734000.0,39614,diesel,manual,TN14,1,"The Ark, OMR, Sholinganallur",12499.0
+Maruti Suzuki Baleno Alpha Petrol,2022,839000.0,4707,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",14287.0
+Hyundai Elite i20 Magna Executive 1.2,2017,510000.0,44158,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",8685.0
+Maruti Suzuki Swift VXI,2021,621000.0,23686,petrol,manual,TS13,1,"DSL Virtue Mall, Uppal",10575.0
+Kia Sonet HTK Plus 1.2,2022,859000.0,8246,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",14628.0
+Maruti Suzuki Swift VXI,2014,355000.0,54615,petrol,manual,TN01,3,"Nexus Vijaya Mall, Vadapalani",7619.0
+Renault Kwid CLIMBER 1.0 AMT,2018,340000.0,90474,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",5790.0
+Skoda Octavia Style Plus 1.8 TSI AT,2016,1053739.0,78226,petrol,automatic,TN06,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",17944.0
+Volkswagen Vento 1.5L Highline Diesel AT,2016,534000.0,118513,diesel,automatic,TN14,1,"Nexus Vijaya Mall, Vadapalani",8525.0
+Datsun GO T,2017,238000.0,92563,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",5107.0
+Ford Figo Aspire Titanium Plus 1.2 Ti-VCT,2020,588000.0,90539,petrol,manual,HR92,1,"D-Mart, Madhapur",9387.0
+Honda City SV Diesel,2015,496000.0,141494,diesel,manual,TS09,1,"D-Mart, Madhapur",9028.0
+Maruti Suzuki Dzire VDi AMT,2018,597000.0,55478,diesel,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",10166.0
+Maruti Suzuki Swift VXI,2015,411000.0,73278,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",7481.0
+Mahindra Thar LX 4 STR Hard Top Petrol MT 4WD,2021,1095655.0,17863,petrol,manual,TN12,2,"Nexus Vijaya Mall, Vadapalani",18658.0
+Honda City V,2015,584000.0,6992,petrol,manual,TS09,1,"DSL Virtue Mall, Uppal",10630.0
+Maruti Suzuki Baleno Zeta,2019,629000.0,17324,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",10711.0
+Maruti Suzuki Brezza ZXI PLUS,2023,1152313.0,40398,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",19623.0
+Maruti Suzuki Alto 800 VXi,2020,339000.0,14188,petrol,manual,TS15,2,"D-Mart, Madhapur",6058.0
+Hyundai i20 N Line N8 1.0 Turbo iMT,2022,997000.0,4003,petrol,manual,TS09,1,"Forum Sujana Mall, KPHB",16978.0
+Hyundai Grand i10 Nios Sportz AMT 1.2 Kappa VTVT,2020,621000.0,19823,petrol,automatic,TN22,1,"Nexus Vijaya Mall, Vadapalani",10575.0
+Tata Punch Creative Dual Tone,2024,878000.0,2523,petrol,manual,TN09,1,"Nexus Vijaya Mall, Vadapalani",14951.0
+Maruti Suzuki Dzire VDi AMT,2019,676000.0,99623,diesel,automatic,TS15,1,"Phoenix Trivium, Hafeezpet",11511.0
+Maruti Suzuki Dzire VXi AMT,2019,637000.0,28212,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",10847.0
+Renault Kwid 1.0 RXT AMT,2016,304000.0,86020,petrol,automatic,TN57,1,"The Ark, OMR, Sholinganallur",5176.0
+Maruti Suzuki Swift ZXI,2023,705000.0,22248,petrol,manual,TS07,2,"D-Mart, Madhapur",12005.0
+Maruti Suzuki Grand Vitara Alpha Plus Intelligent Hybrid eCVT,2022,1597678.0,36165,hybrid,automatic,TS09,2,"DSL Virtue Mall, Uppal",
+Hyundai New i20 Magna 1.2 MT,2022,582000.0,30271,petrol,manual,TN85,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",9911.0
+MG Motors Hector 1.5 Sharp DCT,2020,1175543.0,55810,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",20018.0
+Honda City ZX CVT,2017,661000.0,62333,petrol,automatic,TS10,3,"DSL Virtue Mall, Uppal",11256.0
+Maruti Suzuki Vitara Brezza ZDi Plus,2016,770000.0,58388,diesel,manual,TS10,1,"Phoenix Trivium, Hafeezpet",13112.0
+Maruti Suzuki Ignis Zeta AMT Petrol,2020,570000.0,29046,petrol,automatic,TS07,1,"D-Mart, Madhapur",9706.0
+Maruti Suzuki Celerio ZXI Plus AMT,2021,559000.0,43381,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",9519.0
+Mahindra XUV700 AX 7 Petrol AT Luxury Pack 7 STR,2021,2081415.0,41364,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",35445.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa AMT,2023,729000.0,10031,petrol,automatic,TN12,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",12414.0
+Ford Freestyle Flair Edition Diesel,2020,644000.0,49990,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",10966.0
+Toyota Etios Liva V,2015,365000.0,47659,petrol,manual,TN10,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6228.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2015,399000.0,68255,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",7262.0
+Kia Seltos GTX Plus,2019,1278563.0,50938,petrol,manual,AP39,1,"Forum Sujana Mall, KPHB",21773.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2014,360000.0,51295,petrol,manual,TS07,2,"D-Mart, Madhapur",7726.0
+Mahindra Thar LX 4 STR Hard Top Petrol AT 4WD,2021,1271493.0,41736,petrol,automatic,TN85,1,"The Ark, OMR, Sholinganallur",21652.0
+Renault Kwid RXL,2018,329000.0,5263,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",5602.0
+Hyundai New i20 Asta (O) 1.5 MT Diesel,2020,868000.0,50871,diesel,manual,TN68,1,"The Ark, OMR, Sholinganallur",14781.0
+Tata Bolt XE Diesel,2015,367000.0,54968,diesel,manual,TN09,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6548.0
+Renault Kwid 1.0L RXT(O) AMT,2021,456000.0,32841,petrol,automatic,TN59,1,"Nexus Vijaya Mall, Vadapalani",7765.0
+Maruti Suzuki XL6 Alpha MT Petrol,2021,1000000.0,27680,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",17029.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2016,415000.0,46721,petrol,manual,TN22,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7067.0
+Honda City V,2014,507000.0,50261,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",10881.0
+Maruti Suzuki Dzire VDi,2018,614000.0,91374,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",10456.0
+Maruti Suzuki Swift ZXI,2021,668000.0,30271,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",11375.0
+Toyota Innova Crysta 2.4 G,2016,1443193.0,100634,diesel,manual,TS11,1,"Forum Sujana Mall, KPHB",24576.0
+Maruti Suzuki Dzire VXi,2019,601000.0,13617,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",10234.0
+Volkswagen Ameo Comfortline 1.2L (P),2017,405000.0,43731,petrol,manual,AP03,3,"Phoenix Trivium, Hafeezpet",6465.0
+Nissan Micra Active XV Safety Pack,2015,325000.0,39894,petrol,manual,TS09,2,"Phoenix Trivium, Hafeezpet",5915.0
+Renault Kwid CLIMBER 1.0 AMT Opt,2020,409000.0,22861,petrol,automatic,TN13,2,"The Ark, OMR, Sholinganallur",6965.0
+Volkswagen Polo 1.2L GT TSI,2016,568000.0,97911,petrol,automatic,TN02,1,"The Ark, OMR, Sholinganallur",9068.0
+Tata Tiago Revotron XZ,2017,387000.0,60443,petrol,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",6590.0
+Maruti Suzuki Eeco 5 STR AC (O) CNG,2022,572000.0,29721,petrol+cng,manual,TS08,1,"DSL Virtue Mall, Uppal",9740.0
+Hyundai Creta EX Petrol,2021,992000.0,25310,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",16893.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2017,493000.0,50963,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",8395.0
+Ford Freestyle Titanium 1.2,2019,520000.0,46232,petrol,manual,TN11,1,"The Ark, OMR, Sholinganallur",8855.0
+Maruti Suzuki Dzire VXI,2021,589000.0,24865,petrol,manual,TN09,2,"The Ark, OMR, Sholinganallur",10030.0
+Hyundai Creta 1.6 SX OPT VTVT,2018,1128073.0,36428,petrol,manual,TS11,1,"Forum Sujana Mall, KPHB",19210.0
+Kia Sonet HTE 1.5 Diesel IMT,2023,932000.0,10967,diesel,manual,TS08,1,"Phoenix Trivium, Hafeezpet",15871.0
+Mahindra XUV700 AX 5 Petrol MT 5 STR,2021,1542173.0,26720,petrol,manual,TS11,1,"Forum Sujana Mall, KPHB",26262.0
+Tata Punch Creative AMT Dual Tone,2021,727730.0,21618,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",12392.0
+Hyundai Fluidic Verna 4S 1.6 VTVT S AT,2016,489000.0,60824,petrol,automatic,TS10,2,"DSL Virtue Mall, Uppal",8327.0
+Renault Duster RXZ Turbo CVT Petrol,2020,834000.0,70811,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",14202.0
+Renault Kwid 1.0 RXL AMT,2017,314000.0,45834,petrol,automatic,AP31,2,"DSL Virtue Mall, Uppal",5347.0
+Nissan Micra XV CVT,2013,349000.0,49725,petrol,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",8819.0
+Maruti Suzuki Wagon R 1.2 ZXI Plus Dual Tone,2023,609000.0,33011,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",10370.0
+Toyota Glanza V,2022,730000.0,39112,petrol,manual,TS12,2,"D-Mart, Madhapur",12431.0
+Kia Seltos GTX Plus AT D,2020,1297753.0,96641,diesel,automatic,AP39,1,"DSL Virtue Mall, Uppal",22099.0
+Tata Tiago Revotron XM,2017,387000.0,19965,petrol,manual,TN59,2,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",6590.0
+Maruti Suzuki S-Cross Zeta AT,2021,977000.0,7582,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",16637.0
+Ford Figo Aspire Trend 1.2 Ti-VCT,2015,380000.0,61086,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",6484.0
+Maruti Suzuki Dzire VXi,2017,527000.0,2700,petrol,manual,TS08,2,"DSL Virtue Mall, Uppal",8974.0
+Kia Sonet HTX 1.0 iMT,2021,872000.0,29938,petrol,manual,TN09,2,"The Ark, OMR, Sholinganallur",14849.0
+Volkswagen Virtus Topline 1.0 TSI MT,2023,1362364.0,9322,petrol,manual,TG09,1,"Forum Sujana Mall, KPHB",23200.0
+Toyota Innova Crysta 2.4 GX AT 8 STR,2021,2041812.0,52757,diesel,automatic,AP39,1,"DSL Virtue Mall, Uppal",34770.0
+Kia Seltos HTX Plus D,2021,1391683.0,39391,diesel,manual,TN11,1,"The Ark, OMR, Sholinganallur",23699.0
+Hyundai Creta 1.4 EX,2019,942000.0,48020,diesel,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",16041.0
+Tata Hexa XT 4x2 6 STR,2017,875000.0,125009,diesel,manual,AP26,2,"Phoenix Trivium, Hafeezpet",13969.0
+Hyundai i20 Magna 1.4 CRDI,2012,290000.0,85700,diesel,manual,AP13,3,"D-Mart, Madhapur",11029.0
+Renault Kwid CLIMBER 1.0 AMT,2017,348000.0,59162,petrol,automatic,TN13,2,"The Ark, OMR, Sholinganallur",5926.0
+Renault Kwid CLIMBER 1.0,2019,363000.0,47127,petrol,manual,TS07,2,"D-Mart, Madhapur",6181.0
+Honda City VX CVT,2015,606000.0,122215,petrol,automatic,TS02,1,"Phoenix Trivium, Hafeezpet",11030.0
+Hyundai Xcent S (O) Petrol,2014,349000.0,91151,petrol,manual,TN11,1,"The Ark, OMR, Sholinganallur",7022.0
+Skoda Slavia Style 1.0L TSI AT,2022,1253313.0,40203,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",21343.0
+Maruti Suzuki Ignis Zeta 1.3 AMT Diesel,2017,467000.0,80535,diesel,automatic,TS08,3,"D-Mart, Madhapur",7952.0
+Hyundai New i20 Asta (O) 1.2 IVT,2023,994000.0,17952,petrol,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",16927.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2021,611000.0,31620,petrol,manual,TS13,1,"Phoenix Trivium, Hafeezpet",9723.0
+Ford Figo Aspire Titanium 1.2 Ti-VCT,2019,562000.0,65443,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",8972.0
+Maruti Suzuki Vitara Brezza ZXi Plus,2021,870000.0,30926,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",14815.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2015,439000.0,45274,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",7990.0
+Maruti Suzuki Dzire VXi,2019,623000.0,29317,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",10609.0
+Maruti Suzuki Alto 800 LXi,2021,364000.0,16992,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",6505.0
+Hyundai New i20 Sportz 1.2 MT,2021,646000.0,42304,petrol,manual,AP39,1,"DSL Virtue Mall, Uppal",11001.0
+Renault Kwid 1.0 RXT AMT Opt,2018,398000.0,13159,petrol,automatic,TS08,1,"D-Mart, Madhapur",6777.0
+Tata Nexon XZ Plus Petrol,2019,712000.0,84705,petrol,manual,TS08,1,"D-Mart, Madhapur",12124.0
+Honda City VX CVT,2014,470000.0,117332,petrol,automatic,AP16,3,"Phoenix Trivium, Hafeezpet",10087.0
+Volkswagen Polo Highline1.2L (P),2014,376000.0,48955,petrol,manual,TS10,2,"Phoenix Trivium, Hafeezpet",7565.0
+Maruti Suzuki Swift ZXI,2014,427000.0,67845,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",9164.0
+Hyundai Elite i20 Asta 1.2 (O),2020,674000.0,56770,petrol,manual,TS07,2,"D-Mart, Madhapur",11477.0
+Maruti Suzuki S-Presso VXi Plus AMT,2021,423000.0,54436,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",7203.0
+Maruti Suzuki Ignis Zeta AMT Petrol,2019,507000.0,29078,petrol,automatic,TN85,2,"Nexus Vijaya Mall, Vadapalani",8633.0
+Honda City V,2016,527000.0,103006,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",8974.0
+Tata Nexon XE Petrol,2020,589000.0,44539,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",10030.0
+Renault Kwid RXT,2018,338000.0,29110,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",5755.0
+Kia Seltos GTX Plus DCT,2020,1372493.0,36826,petrol,automatic,TN06,1,"The Ark, OMR, Sholinganallur",23372.0
+Kia Carens Prestige Plus 1.4 Petrol 7 STR,2022,1290638.0,17942,petrol,manual,TS12,1,"Forum Sujana Mall, KPHB",21978.0
+Maruti Suzuki Baleno Alpha 1.2,2016,555000.0,38221,petrol,manual,TS09,1,"D-Mart, Madhapur",9451.0
+Ford EcoSport Titanium + 1.5L TDCi,2017,768000.0,55936,diesel,manual,AP03,1,"Phoenix Trivium, Hafeezpet",13078.0
+Tata Nexon XM Petrol,2018,559000.0,66946,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",9519.0
+Renault Kwid 1.0L RXT(O) AMT,2021,446000.0,22995,petrol,automatic,TN14,1,"Nexus Vijaya Mall, Vadapalani",7595.0
+Volkswagen Polo Highline1.2L (P),2017,541000.0,62182,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",8637.0
+Hyundai Elite i20 Asta (O) CVT,2019,699000.0,43450,petrol,automatic,TS07,2,"Phoenix Trivium, Hafeezpet",11903.0
+Maruti Suzuki Swift ZDi,2016,505000.0,99394,diesel,manual,TS07,1,"DSL Virtue Mall, Uppal",8599.0
+Maruti Suzuki Celerio ZXi AMT,2016,394000.0,28575,petrol,automatic,TN14,2,"Nexus Vijaya Mall, Vadapalani",6709.0
+Honda Brio S MT,2012,312000.0,19831,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",11124.0
+Tata Punch Creative Dual Tone,2022,697000.0,39139,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",11869.0
+Maruti Suzuki Swift ZDi,2015,479000.0,106748,diesel,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",8718.0
+Honda Brio S(O)MT,2012,275000.0,78755,petrol,manual,AP09,1,"D-Mart, Madhapur",9805.0
+Maruti Suzuki Swift Dzire VXI (O),2016,432000.0,146195,petrol,manual,TS07,1,"D-Mart, Madhapur",7356.0
+Ford Freestyle Titanium 1.5 TDCI,2018,557000.0,42536,diesel,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",11954.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2022,657000.0,11662,petrol,manual,TN14,1,"The Ark, OMR, Sholinganallur",11188.0
+Hyundai New Santro 1.1 Sportz AMT,2019,474000.0,49070,petrol,automatic,TN14,1,"Nexus Vijaya Mall, Vadapalani",7567.0
+Nissan Magnite XV Premium Turbo CVT Dual Tone,2023,997000.0,4083,petrol,automatic,TS07,1,"D-Mart, Madhapur",16978.0
+Toyota Glanza V CVT,2021,851000.0,4019,petrol,automatic,TS09,1,"Phoenix Trivium, Hafeezpet",14492.0
+Hyundai New Santro 1.1 Sportz AMT,2019,484000.0,31882,petrol,automatic,TN10,1,"The Ark, OMR, Sholinganallur",7727.0
+Volkswagen Polo Highline1.2L (P),2015,470000.0,84225,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",8020.0
+Hyundai New Santro 1.1 Sportz MT,2021,494000.0,62378,petrol,manual,TN31,1,"Nexus Vijaya Mall, Vadapalani",7886.0
+Renault Triber RXZ,2022,678000.0,32195,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",11545.0
+Hyundai Eon Magna,2013,285000.0,13202,petrol,manual,TN11,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7202.0
+Maruti Suzuki Wagon R 1.0 VXI,2012,298000.0,74556,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",11559.0
+Hyundai i10 Era Petrol,2011,255000.0,13251,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",18220.0
+Hyundai i10 Sportz 1.2 AT Kappa2,2012,323000.0,51536,petrol,automatic,TN10,1,"The Ark, OMR, Sholinganallur",12284.0
+Maruti Suzuki Swift ZXI AMT,2019,634000.0,43209,petrol,automatic,TS09,1,"DSL Virtue Mall, Uppal",10796.0
+MG Motors Hector Plus Sharp 2.0 Diesel Turbo MT 6-STR,2021,1432902.0,66997,diesel,manual,TS16,2,"Forum Sujana Mall, KPHB",24401.0
+Nissan Micra Active XV,2013,256000.0,42436,petrol,manual,AP28,3,"Phoenix Trivium, Hafeezpet",6900.0
+Nissan Micra Active XL,2013,215000.0,137430,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",5795.0
+Renault Kwid CLIMBER 1.0 AMT Opt,2021,445000.0,21305,petrol,automatic,TS10,2,"D-Mart, Madhapur",7578.0
+Hyundai Creta SX Diesel,2023,1555258.0,27644,diesel,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",26485.0
+Tata Harrier XZA Plus,2020,1499753.0,48345,diesel,automatic,TN85,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",25539.0
+Maruti Suzuki S-Cross Zeta 1.3,2016,622000.0,86018,diesel,manual,TS10,1,"Phoenix Trivium, Hafeezpet",10592.0
+Hyundai Verna SX Opt Petrol,2020,1064398.0,53086,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",18126.0
+Maruti Suzuki Swift ZXI,2023,749000.0,30254,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",12755.0
+Hyundai Grand i10 Nios Sportz 1.2,2024,721000.0,2889,petrol,manual,TN11,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",12278.0
+Renault Kwid CLIMBER 1.0 AMT Opt,2020,420000.0,37604,petrol,automatic,AP39,2,"D-Mart, Madhapur",7152.0
+Hyundai Aura S 1.2 Petrol,2020,560000.0,19885,petrol,manual,TN04,1,"The Ark, OMR, Sholinganallur",9536.0
+Honda BR-V S Petrol,2018,587000.0,118607,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",9996.0
+Nissan Micra XV CVT,2016,362000.0,52327,petrol,automatic,TS07,2,"DSL Virtue Mall, Uppal",5779.0
+Maruti Suzuki S-Presso VXi Plus AMT,2020,389000.0,96304,petrol,automatic,TN12,1,"The Ark, OMR, Sholinganallur",6624.0
+Volkswagen Vento 1.5L Highline Diesel AT,2016,542000.0,123673,diesel,automatic,TN19,2,"Nexus Vijaya Mall, Vadapalani",8653.0
+Hyundai i10 Magna 1.2 Petrol,2011,236000.0,81355,petrol,manual,AP28,1,"Phoenix Trivium, Hafeezpet",16863.0
+Tata Altroz XT 1.5,2021,630000.0,94350,diesel,manual,AP39,1,"Phoenix Trivium, Hafeezpet",10728.0
+Hyundai Venue S 1.5 CRDI,2020,619000.0,104785,diesel,manual,TS08,3,"DSL Virtue Mall, Uppal",10541.0
+Honda Jazz VX Diesel,2019,659000.0,106070,diesel,manual,TN59,1,"Nexus Vijaya Mall, Vadapalani",10520.0
+Hyundai i20 N Line N8 1.0 Turbo DCT Dual Tone,2022,1071971.0,19657,petrol,automatic,TN59,1,"The Ark, OMR, Sholinganallur",18255.0
+Hyundai i20 N Line N8 1.0 Turbo DCT Dual Tone,2024,1229971.0,5724,petrol,automatic,TN04,1,"The Ark, OMR, Sholinganallur",20945.0
+Hyundai New Santro 1.1 Magna AMT,2018,439000.0,46994,petrol,automatic,TN12,1,"The Ark, OMR, Sholinganallur",7008.0
+Renault Kiger RXT MT,2021,540000.0,49169,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",9195.0
+Hyundai Elite i20 Asta 1.2,2018,596000.0,71853,petrol,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",10149.0
+Maruti Suzuki Celerio ZXI (O) AMT,2017,418000.0,65644,petrol,automatic,TN09,2,"Nexus Vijaya Mall, Vadapalani",7118.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2022,670000.0,6140,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",11409.0
+Hyundai i10 Sportz 1.1 Petrol,2016,385000.0,64118,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",6556.0
+Hyundai Grand i10 Magna AT 1.2 Kappa VTVT,2018,530000.0,39827,petrol,automatic,TN45,1,"The Ark, OMR, Sholinganallur",9025.0
+Nissan Magnite XL Turbo CVT,2021,644000.0,58398,petrol,automatic,TS10,1,"D-Mart, Madhapur",10966.0
+Hyundai i10 Magna 1.2,2010,185000.0,77434,petrol,manual,AP29,2,"D-Mart, Madhapur",
+Mahindra Scorpio S5,2018,935000.0,87528,diesel,manual,TS07,2,"Forum Sujana Mall, KPHB",15922.0
+Maruti Suzuki Wagon R 1.2 ZXI Plus,2023,593000.0,29222,petrol,manual,TS08,1,"D-Mart, Madhapur",10098.0
+Maruti Suzuki XL6 Alpha MT Petrol,2022,1088638.0,45488,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",18538.0
+Honda Brio VX MT,2014,326000.0,120903,petrol,manual,TN07,1,"The Ark, OMR, Sholinganallur",6559.0
+Hyundai i10 Sportz 1.2 Kappa2,2012,294000.0,57616,petrol,manual,AP09,1,"Phoenix Trivium, Hafeezpet",11181.0
+Hyundai Verna 1.6 CRDI SX (O),2017,778000.0,79703,diesel,manual,TS08,1,"DSL Virtue Mall, Uppal",13248.0
+Renault Kiger RXZ Turbo CVT,2021,812000.0,34498,petrol,automatic,TN13,1,"Nexus Vijaya Mall, Vadapalani",13827.0
+Maruti Suzuki Dzire VXI AMT,2022,735000.0,17023,petrol,automatic,TS08,1,"D-Mart, Madhapur",12516.0
+Maruti Suzuki Wagon R 1.0 VXI CNG,2023,627000.0,24155,petrol+cng,manual,TN19,1,"Nexus Vijaya Mall, Vadapalani",10677.0
+Tata Nexon XZA Plus Dualtone Roof AMT S,2021,1042223.0,20269,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",17748.0
+Ford Freestyle Titanium 1.5 TDCI,2019,604000.0,37067,diesel,manual,TN22,1,"Nexus Vijaya Mall, Vadapalani",10994.0
+Maruti Suzuki Wagon R 1.0 VXI,2024,615000.0,5148,petrol,manual,TN22,1,"Nexus Vijaya Mall, Vadapalani",10991.0
+Maruti Suzuki Celerio VXI AMT,2017,376000.0,56335,petrol,automatic,TN13,2,"Nexus Vijaya Mall, Vadapalani",6403.0
+Tata Zest XT Petrol,2017,419000.0,59581,petrol,manual,TS09,2,"Phoenix Trivium, Hafeezpet",7135.0
+Hyundai Creta 1.6 SX Plus Petrol,2016,748000.0,54523,petrol,manual,TN01,1,"Nexus Vijaya Mall, Vadapalani",12738.0
+Renault Duster 110 PS RXZ 4X4 MT,2016,614000.0,109587,diesel,manual,TS09,1,"DSL Virtue Mall, Uppal",10456.0
+Honda Amaze 1.5 V CVT i-DTEC,2018,592000.0,104525,diesel,automatic,TN01,1,"Nexus Vijaya Mall, Vadapalani",10081.0
+Renault Kwid RXL,2018,322000.0,30899,petrol,manual,TN67,1,"The Ark, OMR, Sholinganallur",5483.0
+Maruti Suzuki Alto K10 VXI Plus,2023,453000.0,24400,petrol,manual,TS06,1,"DSL Virtue Mall, Uppal",7714.0
+Volkswagen Polo Highline Plus 1.0 MPI,2018,552000.0,102313,petrol,manual,AP35,1,"DSL Virtue Mall, Uppal",8812.0
+Ford Figo Aspire Titanium1.5 TDCi,2018,449000.0,32449,diesel,manual,TS07,2,"Phoenix Trivium, Hafeezpet",7168.0
+Volkswagen Polo Highline1.2L (P),2014,339000.0,86407,petrol,manual,AP28,3,"Phoenix Trivium, Hafeezpet",6820.0
+Tata Altroz XT 1.5,2021,697000.0,39295,diesel,manual,TN12,1,"Nexus Vijaya Mall, Vadapalani",11869.0
+Maruti Suzuki Swift VXI,2021,612000.0,20740,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",10422.0
+Hyundai Xcent S (O) Diesel,2014,409000.0,75413,diesel,manual,TN04,1,"Nexus Vijaya Mall, Vadapalani",8229.0
+Maruti Suzuki Baleno Alpha Petrol,2023,868000.0,14090,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",14781.0
+Ford EcoSport Titanium 1.5L Ti-VCT AT,2016,647000.0,42460,petrol,automatic,TS08,2,"DSL Virtue Mall, Uppal",11018.0
+Kia Carens Luxury Plus 1.5 Diesel AT 7 STR,2022,1645148.0,35777,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",28015.0
+Hyundai Verna 1.6 VTVT SX (O) AT,2018,737000.0,75188,petrol,automatic,TN09,2,"The Ark, OMR, Sholinganallur",12550.0
+Honda WR-V VX i-VTEC,2018,695000.0,30446,petrol,manual,TN02,1,"Nexus Vijaya Mall, Vadapalani",11835.0
+Maruti Suzuki S-Cross Zeta 1.3,2020,978000.0,56909,diesel,manual,TS07,1,"Phoenix Trivium, Hafeezpet",16654.0
+Maruti Suzuki Eeco 5 STR AC (O),2022,513000.0,25999,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",8190.0
+Volkswagen Vento Highline Plus 1.0L TSI Petrol AT,2020,792000.0,114823,petrol,automatic,TS07,1,"Phoenix Trivium, Hafeezpet",12644.0
+Maruti Suzuki Baleno Zeta Automatic,2021,626000.0,51353,petrol,automatic,TS33,2,"DSL Virtue Mall, Uppal",10660.0
+Hyundai Creta 1.6 SX,2016,612000.0,125836,diesel,manual,TN18,3,"Nexus Vijaya Mall, Vadapalani",10422.0
+Toyota Etios G,2012,306000.0,103729,petrol,manual,AP13,1,"D-Mart, Madhapur",10910.0
+Maruti Suzuki Alto K10 VXi,2012,207000.0,69056,petrol,manual,AP28,1,"DSL Virtue Mall, Uppal",7872.0
+Tata Nexon XZA Plus AMT Diesel,2019,651000.0,98835,diesel,automatic,TN11,2,"Nexus Vijaya Mall, Vadapalani",11086.0
+Mahindra TUV300 T6 Plus,2016,570000.0,90022,diesel,manual,TS08,2,"D-Mart, Madhapur",9706.0
+Volkswagen Ameo Comfortline Plus 1.5 (D),2017,461000.0,90725,diesel,manual,TN50,1,"The Ark, OMR, Sholinganallur",7359.0
+Maruti Suzuki Dzire VXI AMT,2023,759000.0,10909,petrol,automatic,TN01,1,"Nexus Vijaya Mall, Vadapalani",12925.0
+Hyundai Verna 1.6 VTVT SX,2018,765000.0,24736,petrol,manual,TN06,1,"Nexus Vijaya Mall, Vadapalani",13027.0
+Maruti Suzuki Swift VDi,2015,507000.0,52183,diesel,manual,TN09,1,"Nexus Vijaya Mall, Vadapalani",9228.0
+Maruti Suzuki Vitara Brezza ZDi,2018,784000.0,85219,diesel,manual,TS34,1,"DSL Virtue Mall, Uppal",13351.0
+Honda Amaze 1.2 VX i-VTEC,2022,729000.0,26094,petrol,manual,TN36,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",12414.0
+Renault Kwid 1.0L RXT(O) AMT,2022,499000.0,21096,petrol,automatic,TN85,1,"Nexus Vijaya Mall, Vadapalani",8497.0
+Hyundai Grand i10 Asta 1.2 Kappa VTVT,2016,487000.0,10441,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",8293.0
+Maruti Suzuki Swift ZDI AMT,2018,638000.0,73904,diesel,automatic,TS07,1,"DSL Virtue Mall, Uppal",10864.0
+Hyundai New i20 Sportz 1.2 IVT,2023,845000.0,32167,petrol,automatic,TS04,1,"DSL Virtue Mall, Uppal",14389.0
+Hyundai i20 Active 1.2 S,2017,598000.0,50925,petrol,manual,TS07,1,"DSL Virtue Mall, Uppal",10183.0
+Hyundai Elite i20 Magna Plus 1.2,2019,559000.0,48940,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",9519.0
+Ford Figo Aspire Trend 1.2 Ti-VCT,2016,384000.0,52684,petrol,manual,TS07,2,"DSL Virtue Mall, Uppal",6130.0
+Volkswagen Virtus Topline 1.0 TSI AT,2023,1445213.0,27318,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",24611.0
+Tata Tiago Revotron XM,2017,411000.0,21843,petrol,manual,TS07,1,"D-Mart, Madhapur",6999.0
+Maruti Suzuki Swift VXI AMT,2018,581000.0,25325,petrol,automatic,TN06,1,"Nexus Vijaya Mall, Vadapalani",9894.0
+Kia Seltos GTX Plus DCT,2020,1496678.0,35322,petrol,automatic,TS09,1,"Forum Sujana Mall, KPHB",25487.0
+Hyundai Venue SX (O) 1.0 Turbo DCT,2023,1233113.0,18208,petrol,automatic,TN85,1,"The Ark, OMR, Sholinganallur",20999.0
+Maruti Suzuki Ignis Sigma MT Petrol,2022,514000.0,15653,petrol,manual,TS22,1,"DSL Virtue Mall, Uppal",8753.0
+Skoda Slavia Style 1.0L TSI AT,2022,1117845.0,47810,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",19036.0
+Tata Nexon XZ Plus Dual Tone Roof Diesel,2017,598000.0,67393,diesel,manual,TN18,2,"Nexus Vijaya Mall, Vadapalani",10183.0
+Tata Tigor Revotron XZA,2018,558000.0,24508,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",9502.0
+Hyundai Grand i10 Nios Sportz AMT 1.2 CRDI,2020,668000.0,29331,diesel,automatic,TN87,2,"The Ark, OMR, Sholinganallur",11375.0
+Maruti Suzuki Swift ZDi Plus,2018,723000.0,40743,diesel,manual,TS09,1,"DSL Virtue Mall, Uppal",12312.0
+Renault Kwid 1.0 RXT AMT Opt,2018,357000.0,50913,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",6079.0
+Maruti Suzuki Ciaz Alpha Petrol,2020,784000.0,37861,petrol,manual,TS09,1,"DSL Virtue Mall, Uppal",13351.0
+Hyundai Aura SX Plus 1.2 AMT Petrol,2022,711000.0,43880,petrol,automatic,TN12,1,"Nexus Vijaya Mall, Vadapalani",12107.0
+Renault Kwid CLIMBER 1.0 AMT,2017,394000.0,8806,petrol,automatic,TS07,1,"DSL Virtue Mall, Uppal",6709.0
+Hyundai New Santro 1.1 Sportz AMT,2022,582000.0,14626,petrol,automatic,TS08,1,"Phoenix Trivium, Hafeezpet",9291.0
+Hyundai Grand i10 Sportz 1.2 Kappa VTVT,2018,475000.0,61989,petrol,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",8088.0
+Volkswagen Ameo Highline Plus 1.5L AT (D),2018,596000.0,72860,diesel,automatic,AP21,1,"Phoenix Trivium, Hafeezpet",9515.0
+Maruti Suzuki New Ertiga VXi (O),2023,880000.0,27861,petrol,manual,TS03,1,"Forum Sujana Mall, KPHB",14985.0
+Hyundai Grand i10 Sportz (O) 1.2 kappa VTVT,2018,498000.0,35028,petrol,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",8480.0
+Hyundai New Santro 1.1 Sportz MT,2019,468000.0,18967,petrol,manual,TN85,1,"The Ark, OMR, Sholinganallur",7471.0
+Maruti Suzuki Swift ZXI CNG,2024,865000.0,28835,petrol+cng,manual,TS08,1,"D-Mart, Madhapur",14730.0
+Maruti Suzuki Wagon R 1.2 ZXI AMT,2019,470000.0,69699,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",8003.0
+Maruti Suzuki Baleno Alpha AMT Petrol,2023,872000.0,31424,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",14849.0
+Mahindra Thar LX 4 STR Hard Top Diesel AT 4WD,2022,1529043.0,14706,diesel,automatic,TS09,1,"Forum Sujana Mall, KPHB",26038.0
+Honda Amaze 1.2 VX CVT i-VTEC,2019,698000.0,38147,petrol,automatic,TN09,1,"Nexus Vijaya Mall, Vadapalani",11886.0
+Maruti Suzuki Ignis Delta MT Petrol,2017,418000.0,64436,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7118.0
+Renault Kiger RXT MT,2022,609000.0,20024,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",10370.0
+Maruti Suzuki Ciaz Alpha 1.3 Diesel,2017,735000.0,59595,diesel,manual,TS10,1,"DSL Virtue Mall, Uppal",12516.0
+Volkswagen Taigun Topline 1.0 TSI MT,2022,1245204.0,44677,petrol,manual,TS09,1,"Forum Sujana Mall, KPHB",21205.0
+Maruti Suzuki Wagon R 1.0 VXI (O) AMT,2017,420000.0,61618,petrol,automatic,TS07,1,"D-Mart, Madhapur",7506.0
+Maruti Suzuki Ignis Zeta MT Petrol,2021,545000.0,32314,petrol,manual,TS08,1,"Phoenix Trivium, Hafeezpet",9281.0
+Renault Kwid 1.0 RXL AMT,2021,450000.0,11537,petrol,automatic,TN07,1,"The Ark, OMR, Sholinganallur",7663.0
+Maruti Suzuki Ignis Zeta AMT Petrol Dual Tone,2017,539000.0,24694,petrol,automatic,TS08,1,"DSL Virtue Mall, Uppal",9178.0
+Maruti Suzuki Ertiga ZDI SHVS,2016,749000.0,80855,diesel,manual,TS09,1,"Phoenix Trivium, Hafeezpet",12755.0
+Hyundai Venue SX 1.5 CRDI,2021,872000.0,70893,diesel,manual,TN13,1,"Nexus Vijaya Mall, Vadapalani",14849.0
+Hyundai Grand i10 Nios Sportz 1.2 Kappa VTVT,2020,595000.0,11922,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",10132.0
+Nissan Magnite XE,2022,521000.0,20922,petrol,manual,TS15,1,"DSL Virtue Mall, Uppal",8872.0
+Renault Kiger RXT AMT,2023,698000.0,10119,petrol,automatic,TS16,1,"DSL Virtue Mall, Uppal",11886.0
+Tata Curvv Pure Plus S 1.5 Kryojet Diesel 6MT,2024,1398753.0,4255,diesel,manual,TG07,1,"Forum Sujana Mall, KPHB",
+Maruti Suzuki Baleno Alpha 1.2,2017,578000.0,72131,petrol,manual,TN14,1,"Nexus Vijaya Mall, Vadapalani",9843.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,871000.0,9738,petrol,manual,TN10,1,"The Ark, OMR, Sholinganallur",14832.0
+Maruti Suzuki Baleno Zeta 1.2,2016,544000.0,41550,petrol,manual,TS09,1,"Phoenix Trivium, Hafeezpet",9264.0
+Maruti Suzuki Swift ZXI AMT,2018,635000.0,32561,petrol,automatic,TN03,1,"The Ark, OMR, Sholinganallur",10813.0
+Hyundai New Santro 1.1 Asta MT,2019,483000.0,7500,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",7711.0
+Maruti Suzuki Swift VXI (O),2017,481000.0,76257,petrol,manual,TS11,1,"Phoenix Trivium, Hafeezpet",8191.0
+Maruti Suzuki Celerio VXI,2014,311000.0,72646,petrol,manual,TS10,1,"DSL Virtue Mall, Uppal",6674.0
+Maruti Suzuki Wagon R 1.0 VXI,2015,379000.0,23792,petrol,manual,TN09,1,"The Ark, OMR, Sholinganallur",7213.0
+Maruti Suzuki Celerio VXI AMT,2015,394000.0,26478,petrol,automatic,TN09,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7171.0
+Hyundai Verna SX Opt Turbo Petrol,2021,1219971.0,28043,petrol,automatic,TS07,2,"Forum Sujana Mall, KPHB",20775.0
+Volkswagen Vento 1.6L Highline plus,2016,532000.0,79321,petrol,manual,TN06,2,"The Ark, OMR, Sholinganallur",8493.0
+Hyundai i20 Active 1.2 SX,2019,661000.0,56510,petrol,manual,TN05,1,"The Ark, OMR, Sholinganallur",11256.0
+Maruti Suzuki Dzire ZXi Plus,2019,711000.0,30477,petrol,manual,AP39,1,"Phoenix Trivium, Hafeezpet",12107.0
+Skoda Octavia Style 1.8 TSI AT,2017,1069395.0,78542,petrol,automatic,TS07,1,"Forum Sujana Mall, KPHB",18211.0
+Hyundai Elite i20 Sportz Plus CVT,2019,663000.0,49958,petrol,automatic,TN05,1,"Nexus Vijaya Mall, Vadapalani",11290.0
+Kia Sonet GTX Plus 1.5 Dual Tone,2020,973000.0,56474,diesel,manual,TN10,1,"Nexus Vijaya Mall, Vadapalani",16569.0
+Hyundai Venue SX 1.0  Turbo iMT,2021,864000.0,25602,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",15088.0
+MG Motors Hector Plus Sharp 2.0 Diesel Turbo MT 6-STR,2020,1443095.0,83059,diesel,manual,TS07,1,"Forum Sujana Mall, KPHB",24575.0
+Renault Duster 110 PS RXZ 4X2 AMT,2018,751000.0,45122,diesel,automatic,TN10,1,"Nexus Vijaya Mall, Vadapalani",12789.0
+Hyundai New i20 Asta (O) 1.2 IVT,2023,972000.0,22301,petrol,automatic,TN13,1,"Nexus Vijaya Mall, Vadapalani",16552.0
+Maruti Suzuki S-Presso VXI Opt CNG,2022,472000.0,15812,petrol+cng,manual,TN09,2,"The Ark, OMR, Sholinganallur",8037.0
+Tata Nexon XMA AMT S,2023,949000.0,14369,petrol,automatic,TN07,1,"Nexus Vijaya Mall, Vadapalani",16160.0
+Mahindra XUV500 W9 AT,2019,1398655.0,43740,diesel,automatic,TS08,1,"Forum Sujana Mall, KPHB",24997.0
+Mahindra XUV500 W8 AT,2017,1049293.0,62983,diesel,automatic,TN19,2,"The Ark, OMR, Sholinganallur",18753.0
+Maruti Suzuki Celerio ZXi AMT,2016,412000.0,44570,petrol,automatic,AP31,1,"Phoenix Trivium, Hafeezpet",7016.0
+Maruti Suzuki Alto 800 LXi,2017,302000.0,29125,petrol,manual,TN11,1,"Nexus Vijaya Mall, Vadapalani",5397.0
+Renault Kwid CLIMBER 1.0 AMT Opt,2022,466000.0,22428,petrol,automatic,TS17,2,"Phoenix Trivium, Hafeezpet",7935.0
+Hyundai i10 Sportz 1.1 Petrol,2014,352000.0,44561,petrol,manual,TN07,1,"Nexus Vijaya Mall, Vadapalani",7554.0
+Volkswagen Polo Trendline 1.0 (P),2021,595000.0,31268,petrol,manual,TS08,1,"DSL Virtue Mall, Uppal",9499.0
+Honda WR-V VX i-VTEC,2019,768000.0,22929,petrol,manual,TS07,1,"Phoenix Trivium, Hafeezpet",13078.0
+Nissan Magnite XV Premium Turbo (O),2021,783000.0,10567,petrol,manual,TS11,1,"DSL Virtue Mall, Uppal",13334.0
+Hyundai Venue SX 1.0  Turbo,2021,891000.0,15157,petrol,manual,AP39,1,"Forum Sujana Mall, KPHB",15173.0
+Maruti Suzuki Alto 800 LXI Opt S-CNG,2022,410000.0,37124,petrol+cng,manual,TN19,1,"Spinny Car Hub, Near Airport, Pallavaram, Chennai",7327.0
+Mahindra KUV100 NXT K8 6 STR Dual Tone,2018,403000.0,71063,petrol,manual,TS08,2,"Phoenix Trivium, Hafeezpet",6862.0
+Tata Altroz XZ Turbo 1.2,2021,609000.0,37417,petrol,manual,TN09,2,"The Ark, OMR, Sholinganallur",10370.0
+Volkswagen Polo Highline Plus 1.0 MPI,2018,626000.0,47917,petrol,manual,TN12,1,"The Ark, OMR, Sholinganallur",9994.0
+Skoda Karoq Style AT,2020,1888000.0,45879,petrol,automatic,TS08,1,"Forum Sujana Mall, KPHB",32151.0
+Maruti Suzuki Baleno Alpha Petrol,2022,837000.0,9513,petrol,manual,TN01,1,"The Ark, OMR, Sholinganallur",14253.0
+Renault Kiger RXT AMT,2022,645000.0,14658,petrol,automatic,TN22,1,"The Ark, OMR, Sholinganallur",10983.0
+Tata Altroz XT 1.2,2022,671000.0,16814,petrol,manual,TN04,1,"The Ark, OMR, Sholinganallur",11426.0
+Hyundai Creta 1.6 EX VTVT,2019,885000.0,47366,petrol,manual,TS08,1,"Forum Sujana Mall, KPHB",15071.0
+Hyundai Verna SX Petrol,2022,1069045.0,24847,petrol,manual,TN18,1,"Nexus Vijaya Mall, Vadapalani",18205.0
+Skoda Kushaq Style 1.0L TSI MT,2021,1258971.0,28343,petrol,manual,TS07,1,"Forum Sujana Mall, KPHB",21439.0
+Toyota Innova Crysta Touring Sport Diesel AT,2018,1656000.0,53679,diesel,automatic,DL10,2,"Forum Sujana Mall, KPHB",28200.0
